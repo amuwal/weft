@@ -88,6 +88,17 @@
    are measuring started. If the window predates it, the report cannot answer your question —
    say so and stop.**
 
+1d-bis. **Every GSC report prints its own data date — read it before comparing numbers.**
+   Added 2026-08-19, and it is the general form of rule 1d. The **Page indexing** report shows
+   `Last update: <date>` in the top right. On 08-19 it read **`8/14/26`** — five days stale and
+   two days *before* the 08-16 indexing event. Six runs had explained its `Indexed 1` as a "2–3
+   day lag behind URL Inspection" and predicted a catch-up date from that assumption. There was
+   no contradiction to explain: the report was accurately describing August 14.
+
+   **Do not infer a report's freshness from an assumed lag when the report states its own date.**
+   Performance carries the same information in its chart caption (rule 1d) and in `Last update`.
+   Two of the last three methodology errors on this project were unread date captions.
+
 1e. **On GSC, trust the SCREENSHOT, not `get_page_text`.** Added 2026-08-18, second occurrence.
    `get_page_text` repeatedly returned the *previous* page's body under the new page's URL — on
    08-18 the Links page body came back after navigating into URL Inspection. The 08-17 note

@@ -4,6 +4,164 @@ Newest entries at the top. One entry per run. Be specific and be honest about fl
 
 ---
 
+## 2026-08-19 — THE MEASUREMENT LANDED: the new pages earn impressions. Small, real, and not what a dead page looks like.
+
+The question two runs have been waiting on is answered, and the answer is **yes — marginally, on
+one day of data.** Separately, the Page indexing report turned out not to be "lagging" at all;
+it is showing genuinely pre-event data, which is a different thing and changes how to read it.
+
+### 🟢 THE ANSWER: two of the nine pages earned their first impressions
+
+Performance → PAGES, 90 days. **The table went from 3 rows to 5.**
+
+| Page | Clicks | Impressions |
+|---|---|---|
+| `https://getweft.xyz/` | 5 | 96 |
+| `https://getweft.xyz/?lang=ja` | 0 | 2 |
+| `http://getweft.xyz/` | 0 | 2 |
+| **`https://getweft.xyz/52-weeks`** | **0** | **1** ← new |
+| **`https://getweft.xyz/vs/clay`** | **0** | **1** ← new |
+
+**These are the first non-homepage impressions in the site's recorded history.**
+
+The window check that mattered on 08-18 now passes: **DAYS confirms data through Aug 16, 2026**
+(top row, sorted descending). The nine pages were indexed on 08-16, so the window contains
+**exactly one eligible day** — and on that day the site logged **3 impressions total**, of which
+**two came from the newly indexed pages.** The arithmetic is consistent: 1 homepage + 1
+`/52-weeks` + 1 `/vs/clay` = 3.
+
+**And it cross-checks against yesterday's read, which is what makes it trustworthy rather than a
+coincidence.** Site totals went **98 → 101 (+3)**; the homepage row went **95 → 96 (+1)**; the two
+new rows contribute **+1 each**. The +3 decomposes exactly, from two independently-read reports.
+Neither new page could have earned an impression before 08-16, because neither was indexed.
+
+**What this does and does not establish.** It rules out the bad branch. The 08-18 backlog framed
+the decision as *impressions ⇒ the pages have merit; a genuine zero over a real window ⇒ indexed
+but worthless.* A genuine zero did **not** happen. These pages are being served to real queries,
+not sitting inert in an index.
+
+**It is still two impressions on one day, from two of nine pages.** That is not evidence of
+merit, traffic, or ranking. Seven of the nine earned nothing. Do not read it as a green light to
+resume writing — read it as the removal of a reason to stop. The real read comes when the window
+covers 5–7 post-indexing days, i.e. **~08-22 onward.**
+
+### 🔴 CORRECTED: the Page indexing report is not "lagging." Its data is dated 8/14/26.
+
+Six runs have recorded `Indexed 1 / Not indexed 4` and explained it as a 2–3 day display lag
+behind URL Inspection, with a predicted catch-up on 08-18/19. **Today the report carries its own
+data date in the top-right: `Last update: 8/14/26`.**
+
+That is **five days stale**, and — the part that matters — it is **two days before the 08-16
+indexing event.** The report is not showing a stale rendering of a newer truth. It is showing an
+accurate picture of **August 14**, a date on which exactly one page *was* indexed. There is no
+contradiction between "Indexed 1" and "10 indexed" and there never was; they describe different
+days.
+
+So the 08-17 prediction ("expect it to jump ~08-18/19") was built on an **assumed** 2–3 day lag
+that the report itself contradicts. **The catch-up cannot happen until the report's `Last update`
+advances past 8/16, and that has not happened in five days.**
+
+**New standing rule — same family as the Performance-window rule added 08-18.** Both errors are
+"a report that cannot yet contain the answer is not evidence about the answer," and both are
+solved by reading the date the report prints on itself:
+
+> **Read the `Last update` date on the Page indexing report before comparing its numbers to
+> anything. Do not predict a catch-up date from an assumed lag — the report states its own data
+> date, so use that.**
+
+This is the sixth time an inherited belief on this project dissolved on a second look, and the
+second time in three runs that the culprit was a date caption nobody had read.
+
+### 🟡 Totals moved, and position got worse — honestly, that is probably fine
+
+**101 impressions / 5 clicks / 5% CTR / position 12.4** (98 / 5 / 5.1% / 11.6 on 08-18).
+
+Impressions +3, clicks flat, **average position 11.6 → 12.4, i.e. worse.** Worth stating plainly
+rather than burying: this is the largest single-day position move recorded. The mechanical
+explanation is that two pages entered the average at deep positions for the first time, which
+drags a mean computed over very few impressions. That is a hypothesis, not a finding — if
+position keeps sliding once the new pages have several days in the window, it needs a real look.
+
+### 🟢 The query table moved for the first time in eight runs
+
+Four rows now, up from three: `weft app` 16, `w0yft` 7, `welft` 1, **`weft` 1 (new)**.
+
+Still **100% brand and typos of it, zero generic category terms.** A bare-brand row is not
+progress toward the category. But the table had been byte-identical for seven consecutive runs,
+so any movement is worth marking.
+
+### 🔴 Natural discovery: still dead, third consecutive day
+
+`/support` (the deliberately unrequested control), inspected one-URL-per-round-trip with the
+header verified against the screenshot:
+
+```
+URL is not on Google — URL is unknown to Google
+Sitemaps:       No referring sitemaps detected
+Referring page: None detected
+Last crawl:     N/A
+```
+
+**72 hours after the deploy that made all 298 internal hrefs root-absolute**, Google has still
+registered no internal link to this page. GSC → Links agrees: **internal links = 1**, unchanged.
+The control holds and the conclusion hardens: **Request Indexing remains the only working
+discovery path on this site.** Any genuinely new or changed page must be filed manually.
+
+### 🔴 Links: unchanged for an eighth run — this is still the entire story
+
+**33 external / 3 domains / 1 internal.** apple.com 28, reddit.com 3 (our own self-posts),
+appagg.com 2. **Zero third-party referring domains.**
+
+Ten indexed pages, two of which now surface in search, and not one external site links here.
+Everything in `LAUNCH-KIT.md` is written and owner-gated, untouched for **eight** runs.
+
+### 🟢 Housekeeping cleared by the owner
+
+- **Both stale git locks are gone.** `index.lock` (ours, from 08-12, reported for seven straight
+  runs) and `refs/heads/seo/2026-08-17.lock` are both absent. Nothing to report this run.
+- **The 08-18 work is merged.** GitHub `main` = `716d524`, and the owner's local `main` matches —
+  no repeat of the 08-16 stale-local-ref problem. The push pipeline is working.
+
+### Re-verified this run
+
+- `check-live-urls.sh` — **15/15 return 200, zero redirects.**
+- `favicon.ico` → 200; the deploy is live.
+- App Store (iTunes Lookup): `Weft: Personal CRM Journal` · v1.0.2 · **`userRatingCount: 0`** ·
+  free · min iOS 26.0. Current-version release date **2026-08-04**. **Still zero ratings at ~3
+  months.**
+- `www.getweft.xyz` — **still no DNS record.** Owner/DNS item, low impact, unchanged.
+
+Competitor facts not re-verified — next due **2026-09-11**, per schedule.
+
+### Bing: deliberately not read
+
+The technical thread was closed 08-18 with every testable check green and zero pages crawled in
+13 days. Nothing on our side has changed since, so re-reading it today would produce a number to
+write down rather than a decision. **Skipped on purpose**, per the closure. Next state read
+~08-22, or immediately if anything about Bing changes.
+
+### Content
+
+**None, and the measurement is now the reason rather than a placeholder.** Two impressions across
+one day from two of nine pages does not justify a tenth page. The honest position: the pages are
+alive, seven of nine have yet to surface, and a fifth `/vs` page would be guessing again. Reassess
+~08-22 when the window holds several post-indexing days.
+
+### Nothing was shipped to the site
+
+No page changes, so **no IndexNow ping** (pinging unchanged URLs is the documented throttle risk)
+and **no re-request** of pages inspection already shows as indexed. Only `seo/` memory changed.
+
+### 🔴 Still blocked on the owner — unchanged, ninth run
+
+**Distribution.** `LAUNCH-KIT.md` is written, fact-checked and ready: AlternativeTo, the crm.org
+correction email, SaaSHub, Indie Hackers, the three directory/roundup inclusion targets found on
+08-17, indie iOS press. Every item needs an account created, mail sent, or a post made **as the
+owner**. No agent run can clear it. Ten indexed pages with zero third-party links still rank ~12
+on the site's own name, and that number will not move until this list does.
+
+---
+
 ## 2026-08-18 — Bing's technical investigation CLOSES; the impressions question is not yet answerable (and nearly became a false negative)
 
 No traffic change, and none was possible. Two of the three questions this run was set to answer

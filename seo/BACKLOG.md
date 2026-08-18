@@ -4,17 +4,12 @@ Ordered by value. Move items to `LOG.md` when done.
 
 ## Blocked on the owner (highest value, cannot be agent-executed)
 
-- [ ] 🔴 **Remove the stale git lock — do this before anything else.**
-      ```
-      rm -f ~/Developer/weft/.git/index.lock
-      ```
-      0 bytes, dated **Aug 12 11:48**, left by our own 08-12 run. Still present on 2026-08-18,
-      **~143 hours old**. **Seventh consecutive run reporting it.** A second stranded lock,
-      `refs/heads/seo/2026-08-17.lock`, is also still there (see LOG 08-17). The sandbox cannot delete it —
-      the mount refuses a cross-user unlink even though our own uid owns the file.
-      **Note: the push happened anyway**, so the lock was never the reason nothing shipped —
-      that inference (recorded on 08-14 and 08-15) was wrong. It is still worth clearing, but it
-      is now housekeeping, not a blocker.
+- [x] ~~🔴 **Remove the stale git locks.**~~ 🟢 **CLEARED BY THE OWNER — verified gone
+      2026-08-19.** Neither `.git/index.lock` (ours, dated Aug 12, reported for **seven**
+      consecutive runs) nor `refs/heads/seo/2026-08-17.lock` is present any more. Nothing to
+      report and nothing for the owner to do. *Standing note for future runs: a `git fetch` or
+      `git status` run from the sandbox against the mounted checkout can strand a new one, and
+      the sandbox usually cannot delete it. Check at the end of every run.*
 
 - [x] ~~🔴 **Push three days of finished work.**~~ **SHIPPED 2026-08-16.** `origin/main` on
       GitHub is now **`67e587c`** — the tip of `seo/2026-08-15`, carrying all five SEO commits.
@@ -213,19 +208,31 @@ Ordered by value. Move items to `LOG.md` when done.
       `No referring sitemaps detected`, and **GSC Links still shows internal links = 1** (seventh
       unchanged run). Google has registered no internal link on this site. **Consequence: any new
       or genuinely changed page must be filed through URL Inspection or it will not be found.**
+      🔴 **Re-confirmed 2026-08-19, third consecutive day — 72h after the deploy.** `/support`
+      still reports `URL is unknown to Google`, `Referring page: None detected`, `Last crawl: N/A`;
+      internal links still **1**. Three days of a clean root-absolute link graph have produced no
+      registered internal link at all.
+
       Re-check whether internal links ever register — that is the signal that natural discovery
       has come alive.
 
-- [ ] ⏳ **THE measurement, due ~2026-08-19/20: do the nine indexed pages earn impressions?**
-      **Not answerable on 08-18** — GSC's Performance window ended **08-15** and the pages were
-      indexed **08-16**, so an empty PAGES table was *no data*, not a zero. (Nearly logged as a
-      false negative; see LOG 08-18.) Once the window reaches 08-16, read **Performance → PAGES**.
-      This is the decision point for content: impressions ⇒ the pages have merit and writing can
-      resume; a genuine zero over a real window ⇒ indexed but worthless without links, which
-      points at LAUNCH-KIT harder still.
+- [x] ~~⏳ **THE measurement: do the nine indexed pages earn impressions?**~~ 🟢 **ANSWERED
+      2026-08-19 — YES, marginally.** Performance → PAGES went **3 rows → 5**. `/52-weeks` and
+      `/vs/clay` each logged **1 impression** — the **first non-homepage impressions this site has
+      ever recorded**. The DAYS tab confirms the window now ends **Aug 16**, giving exactly one
+      eligible day; that day carried **3 impressions**, two of them from the new pages.
 
-- [ ] 🧪 **Keep `/support` as the unrequested control.** Deliberately NOT requested on 08-18
-      despite the temptation. It is the only instrument measuring whether natural discovery ever
+      **What it settles:** the "indexed but worthless without links" branch is **ruled out**.
+      These pages are served to real queries.
+
+      **What it does not settle:** it is 2 impressions, on 1 day, from 2 of 9 pages. **Seven of
+      the nine earned nothing.** This is not evidence of merit and not a mandate to write.
+      ⏳ **Re-read ~2026-08-22**, when the window covers 5–7 post-indexing days. If several pages
+      are surfacing by then, content can resume at 1/day; if it is still these two, the pages are
+      technically fine and the constraint is authority, as ever.
+
+- [ ] 🧪 **Keep `/support` as the unrequested control.** Deliberately NOT requested on 08-18 or
+      **08-19** despite the temptation. It is the only instrument measuring whether natural discovery ever
       starts working, and that question is live. Spending it would buy the indexing of a support
       page. Revisit only once internal links register or it gets discovered on its own.
 
@@ -331,11 +338,18 @@ Both came from a single adverse observation that was never re-tested. **The stan
 now with three instances, counting the GSC `/u/0/` mistake — is: re-verify a blocking negative
 before building a run's plan on it.**
 
+**2026-08-19 adds a sixth**, and it is the second in three runs caused by an unread date caption:
+
+| Believed | Actually |
+|---|---|
+| The Page indexing report merely *lags* inspection 2–3 days (6 runs) | **Its data is dated 8/14/26 — it says so in `Last update`. `Indexed 1` accurately describes August 14 and never contradicted anything.** |
+
 **What actually matters now, in order:**
 
-1. ~~Watch the indexed count.~~ **Answered 08-17: 1 → 10, causally attributable to Request
-   Indexing.** Now watch the *second-order* question: do those ten pages earn any impressions?
-   Check Performance → **PAGES**, not just QUERIES.
+1. ~~Watch the indexed count.~~ **Answered 08-17: 1 → 10.** ~~Do those pages earn impressions?~~
+   **Answered 08-19: yes — `/52-weeks` and `/vs/clay`, 1 impression each, on the one eligible
+   day.** Both questions this run sequence existed to answer are now closed. The next scheduled
+   read is **~08-22** (5–7 post-indexing days), and it decides whether content resumes.
 2. **🔴 Links. This is now the ENTIRE remaining story.** 33 external links from 3 domains, and
    **zero are third-party** (28 Apple, 3 our own Reddit self-posts, 2 appagg). A web search on
    08-17 for the domain and the app's full name returned **nothing** — no page anywhere mentions
@@ -343,9 +357,14 @@ before building a run's plan on it.**
    `LAUNCH-KIT.md` is owner-gated and has been untouched for **seven** runs.
 3. `rm -f ~/Developer/weft/.git/index.lock` — housekeeping, ~119h old.
 
-**Do not publish new content.** The reason has changed and is now stronger: nine pages were
-indexed within 24 hours and **not one has earned an impression yet.** Writing a tenth before
-reading that data is guessing. Measure first.
+**Do not publish new content — but the reason has changed again, and is now weaker.** As of
+08-19 two of the nine pages **do** earn impressions, so "they are inert" is no longer true. What
+remains true is that the sample is one day and **seven of nine earned nothing**, so a tenth page
+is still a guess. **Hold until ~08-22**, then decide on real data rather than on principle.
+
+**The bottleneck is unchanged and is not content.** Ten indexed pages, two of them surfacing,
+**zero third-party links**, position ~12 on the site's own name. Nothing an agent can do on-site
+moves that.
 
 ## Competitive watch
 

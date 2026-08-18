@@ -18,14 +18,23 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >
 > Google has *still* never successfully read the sitemap, and it did not matter.
 >
-> **2026-08-18 update — three things, all confirmatory:**
-> (a) The **Page indexing report still reads `Indexed 1`** on 08-18. That is inside the predicted
->     08-18/19 catch-up window; re-judge on 08-19/20 before treating it as a problem.
-> (b) The control `/support` is **still unknown to Google after 48h**, and still reports
->     `Referring page: None detected` two days after the internal-link deploy. GSC Links still
->     reports **1 internal link**. So Request Indexing is not merely the *fastest* discovery path
->     here — **right now it is the only one.**
-> (c) **The Bing technical investigation is CLOSED.** See "Honest expectations" below.
+> **2026-08-19 update — the measurement landed, and the "lagging report" was a misreading:**
+> (a) 🟢 **THE NINE PAGES EARN IMPRESSIONS.** Performance → PAGES went **3 rows → 5**:
+>     `/52-weeks` (1 impr) and `/vs/clay` (1 impr) — the **first non-homepage impressions in the
+>     site's history**. The window now reaches **Aug 16** (DAYS tab), i.e. exactly one eligible
+>     day, and 2 of that day's 3 impressions came from the new pages. **The "indexed but
+>     worthless" branch is ruled out.** It is still 2 impressions from 2 of 9 pages on 1 day —
+>     not evidence of merit. Real read ~**08-22**.
+> (b) 🔴 **The Page indexing report is NOT lagging — its data is dated `8/14/26`.** It prints
+>     `Last update: 8/14/26` in the top right: five days stale, and **two days before** the 08-16
+>     indexing. `Indexed 1` is an accurate picture of **August 14**, not a stale rendering of a
+>     newer truth, so it never contradicted the 10-indexed finding. The predicted "catch-up on
+>     08-18/19" was derived from an **assumed** 2–3 day lag the report itself contradicts.
+>     **Read the report's own `Last update` date before comparing its numbers to anything.**
+> (c) The control `/support` is **still unknown to Google after 72h**, still `Referring page:
+>     None detected`. GSC Links still reports **1 internal link**. Request Indexing is not merely
+>     the *fastest* discovery path here — **it is still the only one.**
+> (d) **The Bing technical investigation is CLOSED.** See "Honest expectations" below.
 >
 > **Two standing corollaries:**
 > 1. **Request Indexing is the discovery mechanism on this site.** When a page is genuinely new
@@ -49,6 +58,7 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 > | **The sitemap is what blocks discovery** | **08-12 → 08-16 (5 runs)** | **Irrelevant — 10 pages indexed without it** | **08-17** |
 > | **Bing indexes faster than Google** | **08-10 → 08-16** | **Bing has crawled 0 pages in 12 days** | **08-17** |
 > | **Bing sees "issues preventing indexation" on 3 pages** | **08-17 → 08-18** | **Bing's own Live URL test: "No SEO/GEO issues found"** | **08-18** |
+> | **The Page indexing report merely *lags* by 2–3 days** | **08-17 → 08-18** | **Its data is genuinely dated 8/14 — it states so itself** | **08-19** |
 >
 > If you are an agent resuming this work: discard any memory of "the site is invisible to Google,"
 > "Bing is not set up," or "the sitemap is malformed." **Before you build a run around a blocking
@@ -152,10 +162,12 @@ The problem was never "Google does not know this site exists." It is:
    on-site action an agent can take has been taken. Ten indexed pages with zero third-party links
    still rank ~12 for their own brand name. Every item is owner-gated; untouched for seven runs.
 6. **Keep existing pages factually correct.** Competitor facts decay fast in this category.
-7. **Content last, and still zero.** ⚠️ **Corrected 08-18: it is NOT yet true that the nine pages
-   "have not earned an impression."** GSC's Performance window ended **08-15** and the pages were
-   indexed **08-16**, so no eligible data existed yet — an empty PAGES table was *no data*, not a
-   zero. Earliest real read ~**08-19/20**. Measure then, and let that decide whether to resume.
+7. **Content last, and still zero — but the reason has upgraded from "unmeasured" to "measured
+   and thin."** 🟢 **Answered 08-19: two of the nine pages earned their first impressions**
+   (`/52-weeks`, `/vs/clay`, 1 each) on the single eligible day in the window. That rules out
+   "indexed but worthless." It does **not** license new pages: 7 of 9 earned nothing, the sample
+   is one day, and a tenth page would still be a guess. **Reassess ~08-22**, when the window
+   covers 5–7 post-indexing days. If several pages are surfacing by then, resume at 1/day.
 
 ---
 
