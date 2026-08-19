@@ -25,6 +25,13 @@ not on Google." Indexed pages went **1 → 10 in 24 hours** and the cause is una
 **Request Indexing is the discovery mechanism on this site.** File genuinely new or genuinely
 changed pages through it; do not wait on the sitemap.
 
+🟢 **2026-08-20 — natural discovery started; Request Indexing is no longer the only path.**
+`/feature-requests` and `/feature-requests?lang=ja` are indexed and were **never requested**
+(both skipped on 08-16 as low value). Inspection names **`https://getweft.xyz/` as the referring
+page** — the first referring page ever reported on this site. Indexed count in the aggregate
+report: **12**. Discovery is partial: `/support`, `/feedback`, `/privacy` and `/terms` remain
+unrequested and unindexed, and are held as the control set. **Do not file them.**
+
 **Sitemap: CLOSED 2026-08-17.** The drill-down `Last read` moved 8/14 → 8/16 with the same
 "Sitemap could not be read" error, so the delete-and-re-add is answered and **spent — do not
 repeat it.** It also stopped mattering: ten pages are indexed via a sitemap Google has never
@@ -108,15 +115,16 @@ page. Default back to naming only changed paths.
 
 > ### ⚠️ Everything below §1 is owner-gated. Read this before wondering why nothing moves.
 >
-> As of 2026-08-16 these items have sat at TODO for **six** consecutive runs. That is not neglect —
+> As of 2026-08-20 these items have sat at TODO for **ten** consecutive runs. That is not neglect —
 > **no scheduled agent run can clear them.** AlternativeTo, SaaSHub and Indie Hackers require
 > *creating an account*; the crm.org correction requires *sending mail as the owner*; Reddit,
 > Show HN and Product Hunt require *posting publicly as the owner*. An automated run is not
 > permitted to do any of those, and should not be.
 >
 > The copy below is written, fact-checked and ready to paste. **The bottleneck is 20 minutes of
-> the owner's time, not more agent work.** With the site indexed but holding 0 referring domains
-> that it did not get from Apple, this queue is now the binding constraint on the whole project.
+> the owner's time, not more agent work.** As of 2026-08-20 the site side is working — **12 pages
+> indexed, four earning impressions, natural discovery running** — and there are still **0
+> third-party referring domains.** This queue is the binding constraint on the whole project.
 >
 > **Truer again on 2026-08-18: Bing is now closed too.** With the Bing technical thread shut, the
 > sitemap thread shut, the deploy live and ten pages indexed, **there is no remaining engine-side

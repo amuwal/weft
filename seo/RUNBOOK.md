@@ -68,10 +68,25 @@
    (it is a controlled React input; `form_input` does not take). The confirmation dialog is
    **modal** — click **Dismiss**, or the next click lands on `REQUEST AGAIN` and burns quota.
 
-1c. **Request Indexing is the discovery mechanism on this site — the sitemap is not.** Proven
-   2026-08-17: nine requested pages indexed within 24h, the unrequested control did not. When a
-   page is genuinely new or genuinely changed, file it through URL Inspection. Do not wait on
-   the sitemap, and do not debug the sitemap; that investigation is closed.
+1c. **Request Indexing is the FASTEST discovery path — no longer the only one.** Proven
+   2026-08-17: nine requested pages indexed within 24h, the unrequested control did not.
+   🟢 **Amended 2026-08-20: natural discovery now works too.** `/feature-requests` was indexed
+   without ever being requested, and inspection names `https://getweft.xyz/` as the referring
+   page — the first referring page ever reported on this site. The 08-16 root-absolute
+   internal-link deploy delivered, ~24h later than the runs that checked for it.
+
+   **Practical effect:** a genuinely new page will now be found on its own, so publishing no
+   longer *requires* a manual filing. Filing is still faster and still worth spending on a real
+   new or changed page. Discovery is **partial** — four never-requested pages (`/support`,
+   `/feedback`, `/privacy`, `/terms`) remain unindexed and are held as the control set. Still do
+   not wait on, or debug, the sitemap; that investigation is closed.
+
+1g. **When two GSC reports disagree, prefer the one that names specifics.** Added 2026-08-20.
+   `Links → internal = 1` (ninth unchanged run) directly contradicts URL Inspection listing three
+   referring pages for `/feature-requests`. Inspection names exact URLs and carries a fresh crawl
+   date; Links is a slower aggregate. Two runs (08-18, 08-19) used `internal = 1` as evidence that
+   no internal link had registered — **that inference is void.** Same family as the blank
+   `Last read` column and the unread date captions: prefer the specific, dated instrument.
 
    Bing has the same feature (URL Inspection → **Request indexing**, ~100 URLs/day) and it is
    **not** the same thing as an IndexNow ping — on 08-17 Bing showed URLs as IndexNow-received

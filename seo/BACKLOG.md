@@ -202,20 +202,23 @@ Ordered by value. Move items to `LOG.md` when done.
 - [x] ~~`vs/notion.html` missing `x-default`~~ — **fixed 2026-08-14.** It declared `hreflang="en"`
       alone among the five `/vs` pages.
 
-- [ ] 🔴 **Natural discovery is still not running — Request Indexing is currently the ONLY path.**
-      Found 2026-08-18. Two days after the deploy that made all 298 internal hrefs root-absolute,
-      the control page `/support` still reports `Referring page: None detected` and
-      `No referring sitemaps detected`, and **GSC Links still shows internal links = 1** (seventh
-      unchanged run). Google has registered no internal link on this site. **Consequence: any new
-      or genuinely changed page must be filed through URL Inspection or it will not be found.**
-      🔴 **Re-confirmed 2026-08-19, third consecutive day — 72h after the deploy.** `/support`
-      still reports `URL is unknown to Google`, `Referring page: None detected`, `Last crawl: N/A`;
-      internal links still **1**. Three days of a clean root-absolute link graph have produced no
-      registered internal link at all.
+- [x] ~~🔴 **Natural discovery is still not running — Request Indexing is currently the ONLY
+      path.**~~ 🟢 **DISPROVED 2026-08-20. It is running.** `/feature-requests` and
+      `/feature-requests?lang=ja` are **indexed and were never requested** (both explicitly
+      skipped on 08-16 as low value). URL Inspection on `/feature-requests` reports
+      **`Referring page: https://getweft.xyz/`** plus the `?lang=ja` and `http://` variants —
+      the **first referring page ever reported for any URL on this site.** Crawled Aug 17,
+      02:32, Googlebot smartphone, fetch Successful. **The 08-16 root-absolute internal-link
+      deploy worked**; it needed ~24h, and the 08-18/08-19 checks were inspecting `/support`,
+      a page Google had not yet reached. **Seventh inherited blocking-negative to dissolve on
+      re-test.**
 
-      Re-check whether internal links ever register — that is the signal that natural discovery
-      has come alive.
-
+      ⚠️ **Two corrections that follow from it.** (1) `GSC → Links internal = 1` is **not**
+      evidence that no internal link has registered — it contradicts inspection and it is the
+      laggier report. (2) Discovery is **partial**: `/support` is still unknown four days on,
+      and the orphan hypothesis is **false** — `/support` and `/feature-requests` are linked
+      from the **identical seven files** including the homepage (7 vs 11 inbound). The
+      difference is Google's **crawl allocation**, not the link graph.
 - [x] ~~⏳ **THE measurement: do the nine indexed pages earn impressions?**~~ 🟢 **ANSWERED
       2026-08-19 — YES, marginally.** Performance → PAGES went **3 rows → 5**. `/52-weeks` and
       `/vs/clay` each logged **1 impression** — the **first non-homepage impressions this site has
@@ -231,10 +234,29 @@ Ordered by value. Move items to `LOG.md` when done.
       are surfacing by then, content can resume at 1/day; if it is still these two, the pages are
       technically fine and the constraint is authority, as ever.
 
-- [ ] 🧪 **Keep `/support` as the unrequested control.** Deliberately NOT requested on 08-18 or
-      **08-19** despite the temptation. It is the only instrument measuring whether natural discovery ever
-      starts working, and that question is live. Spending it would buy the indexing of a support
-      page. Revisit only once internal links register or it gets discovered on its own.
+- [ ] 🧪 **Keep the unrequested CONTROL SET — and it now measures something better.**
+      Updated 2026-08-20. The original question ("does natural discovery ever start?") is
+      **answered yes**. The live question is now **how far down the site discovery reaches**, and
+      the instrument is the four pages that have never been requested and are still not indexed:
+      **`/support`, `/feedback`, `/privacy`, `/terms`.** `/support` is the longest-running one
+      (unknown to Google for four days post-deploy). **Do not spend Request Indexing on any of
+      them** — they are worth more as measurement than as indexed support pages.
+
+- [ ] ⏳ **THE measurement, second read due ~2026-08-22: are the pages still surfacing?**
+      🟢 **08-19: two of nine surfaced. 🟢 08-20: four of nine, rotating** — `/52-weeks` +
+      `/vs/clay` (Aug 16), `/vs/folk` + `/vs` (Aug 17); both days 3 impressions against a 0–2
+      baseline, and both days decompose exactly (1 homepage + 2 new pages). "Indexed but
+      worthless" is ruled out. **On 08-22 the window should hold 5–7 post-indexing days** — that
+      is the read that decides whether content resumes at 1/day.
+
+- [ ] 🟡 **Average position is sliding: 11.6 (08-18) → 12.4 (08-19) → 13.2 (08-20).**
+      Two consecutive declines, the largest cumulative move recorded. The standing explanation is
+      mechanical — the mean is computed over ~104 impressions and four pages have now entered it
+      at deep positions where before there were two. **That was offered on 08-19 as a hypothesis
+      conditional on the slide stopping, and it has not stopped.** If position is still falling on
+      **08-22** with the same page set, stop attributing it to mix and investigate properly.
+      Clicks have been flat at 5 since 08-12, so the CTR decline (5.2 → 4.8%) is arithmetic, not
+      behaviour.
 
 ## Now the main lever — brand SERP and links
 
@@ -351,11 +373,14 @@ before building a run's plan on it.**
    day.** Both questions this run sequence existed to answer are now closed. The next scheduled
    read is **~08-22** (5–7 post-indexing days), and it decides whether content resumes.
 2. **🔴 Links. This is now the ENTIRE remaining story.** 33 external links from 3 domains, and
-   **zero are third-party** (28 Apple, 3 our own Reddit self-posts, 2 appagg). A web search on
-   08-17 for the domain and the app's full name returned **nothing** — no page anywhere mentions
-   this site. Every on-site lever an agent can pull has now been pulled. Everything in
-   `LAUNCH-KIT.md` is owner-gated and has been untouched for **seven** runs.
-3. `rm -f ~/Developer/weft/.git/index.lock` — housekeeping, ~119h old.
+   **zero are third-party** (28 Apple, 3 our own Reddit self-posts, 2 appagg) — **unchanged for
+   nine runs.** A web search on 08-20 for the domain and the app's full name returned **nothing**
+   for the ninth time — no page anywhere mentions this site. As of 08-20 there are **12 indexed
+   pages, four of them earning impressions, and natural discovery is working.** The site side is
+   functioning; the authority side is empty. Everything in `LAUNCH-KIT.md` is owner-gated and has
+   been untouched for **ten** runs.
+3. ~~`rm -f ~/Developer/weft/.git/index.lock`~~ — **cleared by the owner; both stale locks
+   are gone as of 08-19.**
 
 **Do not publish new content — but the reason has changed again, and is now weaker.** As of
 08-19 two of the nine pages **do** earn impressions, so "they are inert" is no longer true. What

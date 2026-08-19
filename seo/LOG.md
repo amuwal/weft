@@ -4,6 +4,207 @@ Newest entries at the top. One entry per run. Be specific and be honest about fl
 
 ---
 
+## 2026-08-20 — 🟢 NATURAL DISCOVERY IS RUNNING. A page nobody requested got indexed, and Google names the referring page.
+
+Two of the three standing beliefs this run was set to re-check turned out to be wrong in the same
+direction: things are working better than the log said. Indexed pages **1 → 12** in the aggregate
+report, and **two of those twelve were never requested.**
+
+### 🟢 The Page indexing report caught up — and overshot. `Indexed 12 / Not indexed 5`.
+
+`Last update: 8/17/26`, advanced **three days in one** (it read `8/14/26` yesterday). The 08-19
+correction was right that the report was showing genuinely pre-event data rather than lagging a
+newer truth — and now that its window has crossed the 08-16 indexing event, it agrees with URL
+Inspection and then some.
+
+Not-indexed is **5** across 3 reasons: Page with redirect 2 (was 1), Alternate page with proper
+canonical 2, Crawled - currently not indexed 1.
+
+### 🟢 THE FINDING: `/feature-requests` was never requested, and it is indexed.
+
+The full indexed list, read from the drill-down (`1-12 of 12`), with last-crawl dates:
+
+| URL | Last crawled | Requested on 08-16? |
+|---|---|---|
+| `/` | Aug 17 | — (already indexed) |
+| `/about` | Aug 17 | yes |
+| `/press` | Aug 17 | yes |
+| `/vs/folk` | Aug 17 | yes |
+| **`/feature-requests`** | **Aug 17** | **NO** |
+| **`/feature-requests?lang=ja`** | **Aug 17** | **NO** |
+| `/vs` | Aug 16 | yes |
+| `/vs/clay` | Aug 16 | yes |
+| `/vs/dex` | Aug 16 | yes |
+| `/vs/notion` | Aug 16 | yes |
+| `/52-weeks` | Aug 16 | yes |
+| `/blog/why-another-personal-crm` | Aug 16 | yes |
+
+`/feature-requests` was **explicitly skipped** on 08-16 as low value, alongside `/support`,
+`/feedback`, `/privacy` and `/terms`. It is now indexed anyway.
+
+**URL Inspection on it, header verified against the screenshot:**
+
+```
+URL is on Google — Page is indexed
+Sitemaps:        No referring sitemaps detected
+Referring page:  https://getweft.xyz/feature-requests?lang=ja
+                 https://getweft.xyz/
+                 http://getweft.xyz/
+Last crawl:      Aug 17, 2026, 2:32:27 AM · Googlebot smartphone
+Page fetch:      Successful      Indexing allowed: Yes
+Google-selected canonical: Inspected URL
+```
+
+**That is the first time in this project's recorded history that GSC has reported a referring
+page for any URL on this site.** Every previous inspection, on every page, returned
+`Referring page: None detected`. Google followed an internal link from the homepage, crawled the
+page, and indexed it — without being asked.
+
+**This retires the standing corollary that "Request Indexing is the only discovery path here."**
+That claim was recorded on 08-18, hardened on 08-19, and written into `PLAYBOOK.md` as a standing
+rule. It was true when written and it is false now. The 08-16 root-absolute internal-link deploy
+did work; it needed about 24 hours, and the three runs that checked for it were checking a page
+that had not yet been reached.
+
+**Seventh inherited blocking-negative to dissolve on re-test.** The pattern is now so consistent
+it should be the default suspicion, not a footnote.
+
+### 🟡 But discovery is partial and selective — the control is still dark, and that is not a link-structure bug
+
+`/support`, held deliberately as the unrequested control, inspected this run:
+
+```
+URL is not on Google — URL is unknown to Google
+Sitemaps:        No referring sitemaps detected
+Referring page:  None detected
+Last crawl:      N/A
+```
+
+Four days after the deploy. **The obvious hypothesis — that `/support` is orphaned while
+`/feature-requests` is linked — was checked and is false.** Both are linked from the *identical*
+seven files, homepage included:
+
+```
+/support          → about, feature-requests, feedback, index, privacy, support, terms   (7 inbound)
+/feature-requests → about, feature-requests, feedback, index, privacy, support, terms   (11 inbound)
+```
+
+Same pages, different link counts (11 vs 7, because `/feature-requests` also appears in body copy).
+So the difference is **Google's crawl allocation, not the site's link graph.** Natural discovery is
+running, but it is running slowly and picking a couple of URLs at a time — which is exactly what a
+low-authority domain on a small crawl budget looks like.
+
+**`/support` stays the control.** It is now measuring something more interesting than "does
+discovery work at all": it measures **how far down the site discovery reaches.** `/feedback`,
+`/privacy` and `/terms` are also unrequested and unindexed — treat all four as the control set and
+do not spend Request Indexing on any of them.
+
+### 🟡 GSC → Links still says `internal = 1`, and it is now demonstrably behind
+
+External **33 / 3 domains** (apple.com 28, reddit.com 3 — our own self-posts, appagg.com 2),
+**internal 1**. Unchanged for a **ninth** run.
+
+That directly contradicts URL Inspection naming three referring pages for `/feature-requests`.
+Inspection is the more specific and more recent instrument, and it names exact URLs; the Links
+report is the laggier aggregate. **Stop reading `internal = 1` as evidence that no internal link
+has registered** — that inference was made on 08-18 and 08-19 and it no longer holds.
+
+### 🟢 Impressions: second eligible day, and it is four distinct pages now, rotating
+
+Performance → PAGES went **5 rows → 7**:
+
+| Page | Clicks | Impressions | |
+|---|---|---|---|
+| `https://getweft.xyz/` | 5 | 97 | +1 |
+| `https://getweft.xyz/?lang=ja` | 0 | 2 | |
+| `http://getweft.xyz/` | 0 | 2 | |
+| `https://getweft.xyz/52-weeks` | 0 | 1 | |
+| `https://getweft.xyz/vs/clay` | 0 | 1 | |
+| **`https://getweft.xyz/vs/folk`** | **0** | **1** | **← new** |
+| **`https://getweft.xyz/vs`** | **0** | **1** | **← new** |
+
+**DAYS confirms the window now ends Aug 17, 2026** (it ended Aug 16 yesterday), so there are now
+**two eligible post-indexing days**, and both are the strongest days in the recent stretch:
+
+```
+Aug 17: 3    Aug 16: 3    Aug 15: 1    Aug 14: 1    Aug 13: 0    Aug 12: 2    Aug 11: 0
+```
+
+The decomposition is exact again, which is what makes it trustworthy: totals went **101 → 104
+(+3)**, and the three new impressions are homepage +1, `/vs/folk` +1, `/vs` +1 — i.e. **Aug 17's
+three impressions were 1 homepage + 2 newly-indexed pages**, the same 1:2 split as Aug 16.
+
+**Four of the nine pages have now surfaced, and they are different pages on different days**
+(`/52-weeks` + `/vs/clay` on the 16th, `/vs/folk` + `/vs` on the 17th). Yesterday's read could
+have been two lucky pages; a rotating set across two days is a weaker-but-broader signal that these
+pages are genuinely eligible for queries.
+
+*Bookkeeping honesty:* the PAGES rows sum to 105 against a stated total of 104. Yesterday the same
+sum was 102 against 101. The +1 discrepancy is systematic and unchanged, not a new anomaly.
+
+### 🟡 Position got worse for a second consecutive day — now on watch
+
+**104 impressions / 5 clicks / 4.8% CTR / position 13.2**, against 101 / 5 / 5% / **12.4**
+yesterday and 11.6 on 08-18.
+
+**That is 11.6 → 12.4 → 13.2, two straight declines and the largest cumulative move recorded.**
+Yesterday's mechanical explanation still fits — the average is computed over ~104 impressions, and
+four pages have now entered it at deep positions where before there were two. But it was offered
+as a hypothesis on the condition that it would be investigated if the slide continued, and it has
+continued. **If position is still falling on 08-22 with the same page set, stop attributing it to
+mix and look at it properly.**
+
+Clicks have been flat at 5 since 08-12. CTR 5.2% → 5.1% → 5% → 4.8% is the arithmetic of a fixed
+click count against a rising impression count, not a behavioural change.
+
+### Queries: `weft app` 16 → 17, still 100% brand
+
+Four rows: `weft app` 17, `w0yft` 7, `welft` 1, `weft` 1. Zero generic category terms, tenth run.
+
+### Re-verified this run
+
+- `check-live-urls.sh` — **15/15 return 200, zero redirects.**
+- `favicon.ico` → 200; the deploy is live.
+- App Store (iTunes Lookup): `Weft: Personal CRM Journal` · v1.0.2 · **`userRatingCount: 0`** ·
+  free · min iOS 26.0 · released 2026-05-21, current version 2026-08-04. **Zero ratings at 3
+  months.**
+- `www.getweft.xyz` — still no DNS record. Owner/DNS item, unchanged.
+- Web search for the domain and full app name — **no page anywhere mentions this site**, 9th run.
+  Results are all competitor roundups (Dex's 60+ list, yourpond, blablanote), which are the
+  inclusion targets already logged in BACKLOG.
+
+Competitor facts not re-verified — next due **2026-09-11**, per schedule.
+
+Bing not read, per the 08-18 closure. Nothing on our side changed; next state read ~08-22.
+
+### 🔴 The 08-19 run's work was never pushed
+
+`seo/2026-08-19` (`9591970`) exists **only in the owner's local checkout**. GitHub `main` is still
+`716d524`, the 08-18 work. Today's branch is based on `seo/2026-08-19`, so nothing is lost — but
+two days of memory now sit on one unpushed local branch. Push commands are in the report.
+
+### Content
+
+**None.** The 08-22 reassessment date stands. Today strengthens the case for resuming *later*
+rather than now: four of nine pages surface, and — new today — a fresh page would now be
+discovered on its own rather than needing a manual filing. That lowers the cost of publishing.
+It does not change the fact that the evidence is still two days and eight impressions.
+
+### Nothing was shipped to the site
+
+No page changed, so **no IndexNow ping** and **no re-request**. Only `seo/` memory changed. The one
+genuinely new fact — internal links now work as a discovery path — is an argument about future
+publishing, not a reason to touch the site today.
+
+### 🔴 Still blocked on the owner — tenth run
+
+**Distribution.** `LAUNCH-KIT.md` is written, fact-checked and ready. Twelve indexed pages, four of
+them earning impressions, natural discovery now working — and **zero third-party referring
+domains**, unchanged for nine runs. Every remaining lever is an account to create, a mail to send,
+or a post to make as the owner.
+
+---
+
 ## 2026-08-19 — THE MEASUREMENT LANDED: the new pages earn impressions. Small, real, and not what a dead page looks like.
 
 The question two runs have been waiting on is answered, and the answer is **yes — marginally, on

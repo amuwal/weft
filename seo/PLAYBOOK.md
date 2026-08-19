@@ -36,9 +36,35 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >     the *fastest* discovery path here — **it is still the only one.**
 > (d) **The Bing technical investigation is CLOSED.** See "Honest expectations" below.
 >
+> **2026-08-20 update — 🟢 NATURAL DISCOVERY HAS STARTED. Corollary 1 below is now RETIRED:**
+> (a) **Indexed 1 → 12** in the aggregate report; `Last update` advanced **8/14 → 8/17**, three
+>     days in one. The 08-19 correction was right: the report was showing genuinely pre-event
+>     data, and once its window crossed 08-16 it agreed with inspection and then some.
+> (b) 🟢 **Two of the twelve were NEVER REQUESTED** — `/feature-requests` and
+>     `/feature-requests?lang=ja`, both explicitly skipped on 08-16 as low value. URL Inspection
+>     on `/feature-requests` reports **`Referring page: https://getweft.xyz/` (+ the `?lang=ja`
+>     and `http://` variants)** — the **first referring page ever reported for any URL on this
+>     site.** Crawled Aug 17 02:32, fetch Successful. **The 08-16 root-absolute internal-link
+>     deploy worked.** It needed ~24h, and the three runs that looked for it were inspecting a
+>     page Google had not yet reached.
+> (c) 🟡 **Discovery is partial, not general.** The control `/support` is still unknown to Google
+>     four days on. The orphan hypothesis was checked and is **false**: `/support` and
+>     `/feature-requests` are linked from the **identical seven files**, homepage included (7 vs
+>     11 inbound). The difference is **Google's crawl allocation**, not the link graph — which is
+>     what a low-authority domain on a small crawl budget looks like.
+> (d) 🟡 **GSC → Links still reports `internal = 1`** and now **contradicts** inspection's three
+>     named referring pages. Inspection is more specific and more recent. **Stop reading
+>     `internal = 1` as "no internal link has registered."**
+> (e) Second eligible day of impressions: **four of nine pages have now surfaced, rotating**
+>     (`/52-weeks` + `/vs/clay` on Aug 16, `/vs/folk` + `/vs` on Aug 17). See "Honest expectations."
+
 > **Two standing corollaries:**
-> 1. **Request Indexing is the discovery mechanism on this site.** When a page is genuinely new
->    or genuinely changed, file it. Do not wait on the sitemap and do not debug the sitemap.
+> 1. ~~**Request Indexing is the discovery mechanism on this site.**~~ **RETIRED 2026-08-20 —
+>    it was the only path, and it no longer is.** Google now follows internal links from the
+>    homepage: `/feature-requests` was indexed without ever being requested, with the homepage
+>    named as the referring page. Request Indexing is still the *fastest* path and is still worth
+>    spending on a genuinely new or genuinely changed page, but it is no longer a prerequisite for
+>    a page existing in the index. Still do not wait on, or debug, the sitemap.
 > 2. **The remaining problem is authority, not discovery.** Ten indexed pages, zero third-party
 >    links, position ~12 on the site's own brand name. Only links move that, and none of the
 >    link work is agent-executable.
@@ -59,6 +85,7 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 > | **Bing indexes faster than Google** | **08-10 → 08-16** | **Bing has crawled 0 pages in 12 days** | **08-17** |
 > | **Bing sees "issues preventing indexation" on 3 pages** | **08-17 → 08-18** | **Bing's own Live URL test: "No SEO/GEO issues found"** | **08-18** |
 > | **The Page indexing report merely *lags* by 2–3 days** | **08-17 → 08-18** | **Its data is genuinely dated 8/14 — it states so itself** | **08-19** |
+> | **Natural discovery is dead; Request Indexing is the ONLY path** | **08-18 → 08-19 (2 runs)** | **`/feature-requests` indexed unrequested, homepage named as referring page** | **08-20** |
 >
 > If you are an agent resuming this work: discard any memory of "the site is invisible to Google,"
 > "Bing is not set up," or "the sitemap is malformed." **Before you build a run around a blocking
@@ -139,7 +166,7 @@ The problem was never "Google does not know this site exists." It is:
   `"getweft.xyz"` query the site already ranks **#1** with a correct AI Overview, so the entity
   is understood; what is missing is volume on qualified terms, which is a content-and-links
   problem rather than a brand-defence one.
-- **No authority** — as of 08-17, **10 indexed pages and still 0 third-party referring domains**
+- **No authority** — as of 08-20, **12 indexed pages and still 0 third-party referring domains**
   (33 external links: 28 Apple, 3 our own Reddit self-posts, 2 appagg). Indexing was the
   bottleneck; it no longer is. "Crawled - currently not indexed" is Google saying it saw a page
   and did not think it worth keeping. More pages will not fix that; external signals will.
@@ -162,12 +189,14 @@ The problem was never "Google does not know this site exists." It is:
    on-site action an agent can take has been taken. Ten indexed pages with zero third-party links
    still rank ~12 for their own brand name. Every item is owner-gated; untouched for seven runs.
 6. **Keep existing pages factually correct.** Competitor facts decay fast in this category.
-7. **Content last, and still zero — but the reason has upgraded from "unmeasured" to "measured
-   and thin."** 🟢 **Answered 08-19: two of the nine pages earned their first impressions**
-   (`/52-weeks`, `/vs/clay`, 1 each) on the single eligible day in the window. That rules out
-   "indexed but worthless." It does **not** license new pages: 7 of 9 earned nothing, the sample
-   is one day, and a tenth page would still be a guess. **Reassess ~08-22**, when the window
-   covers 5–7 post-indexing days. If several pages are surfacing by then, resume at 1/day.
+7. **Content last, and still zero — the evidence is improving but is still two days deep.**
+   🟢 **08-19: two of the nine pages earned their first impressions.** 🟢 **08-20: four of nine,
+   and they rotate** — `/52-weeks` + `/vs/clay` on Aug 16, `/vs/folk` + `/vs` on Aug 17, with
+   both days at 3 impressions against a 0–2 baseline. "Indexed but worthless" is ruled out.
+   **Also new on 08-20: a fresh page would now be discovered on its own**, so publishing no
+   longer costs a manual Request Indexing filing. That lowers the future cost; it does not
+   change that the evidence is 2 days and 8 impressions. **Reassess ~08-22**, when the window
+   covers 5–7 post-indexing days. If several pages are still surfacing then, resume at 1/day.
 
 ---
 
