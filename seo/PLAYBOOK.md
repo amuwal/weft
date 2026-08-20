@@ -57,6 +57,28 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >     `internal = 1` as "no internal link has registered."**
 > (e) Second eligible day of impressions: **four of nine pages have now surfaced, rotating**
 >     (`/52-weeks` + `/vs/clay` on Aug 16, `/vs/folk` + `/vs` on Aug 17). See "Honest expectations."
+>
+> **2026-08-21 update — the position slide is SOLVED, and discovery turns out not to be sustained:**
+> (a) 🟢 **The three-day position slide (11.6 → 12.4 → 13.2 → 13.8) is a mix effect, confirmed by
+>     measurement rather than argument.** First per-page position read in the project's history:
+>     homepage **12.7**, `/vs/folk` **58.5**, `/vs` **64.0**, everything else 5.0–7.0. The two deep
+>     pages carry **12.7% of the position weight on 2.9% of the impressions**, and stripping them
+>     puts the site average at **12.36 — exactly the 12.4 recorded on 08-19.** The 08-22
+>     investigation trigger is **discharged; do not reopen it on this evidence.**
+> (b) 🟡 **Honest residual: the homepage alone drifted 11.6 → 12.7.** Real, ~+1.1, not explained by
+>     mix (the rolling window covers ~0.1). Small on a 96-impression base for a brand term on a
+>     five-plus same-name SERP. Note it, re-read ~08-25, act only if it keeps moving.
+> (c) 🔴 **Natural discovery fired once and STALLED.** `/support` **and** `/feedback` are both
+>     still `URL is unknown to Google` with `Referring page: None detected`, five days after the
+>     deploy. The 08-20 finding stands — `/feature-requests` really was crawled unrequested — but
+>     discovery has not reached one further page in four days. **The accurate statement is
+>     narrower than 08-20's: natural discovery works but is not sustained. One page, once.**
+> (d) 🔴 **Falling totals are a rolling-window artifact.** 104 → 103 impressions and **5 → 4
+>     clicks** — the first click movement since 08-12 — because the window moved to *May 19 –
+>     Aug 18* and mid-May days aged off the back. Decomposition exact for a third day.
+>     **Do not report this as a decline.**
+> (e) ⚠️ **The Page indexing report's `Last update` did not advance** (still `8/17/26`). Its
+>     numbers are yesterday's, so it contained no information today. Stale ≠ flat.
 
 > **Two standing corollaries:**
 > 1. ~~**Request Indexing is the discovery mechanism on this site.**~~ **RETIRED 2026-08-20 —
@@ -65,9 +87,13 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >    named as the referring page. Request Indexing is still the *fastest* path and is still worth
 >    spending on a genuinely new or genuinely changed page, but it is no longer a prerequisite for
 >    a page existing in the index. Still do not wait on, or debug, the sitemap.
-> 2. **The remaining problem is authority, not discovery.** Ten indexed pages, zero third-party
->    links, position ~12 on the site's own brand name. Only links move that, and none of the
->    link work is agent-executable.
+> 2. **The remaining problem is authority, not discovery.** Twelve indexed pages, **zero
+>    third-party links for a tenth consecutive run.** Only links move that, and none of the link
+>    work is agent-executable.
+>    🔴 **Sharpened 2026-08-21, and this is the number to quote from now on:** the pages that got
+>    indexed rank at **position 58.5 and 64.0** — page six or seven of the results. They are
+>    indexed, eligible and served, and effectively invisible. Authority is not an abstraction here;
+>    it is the ~50 positions between where these pages sit and where anyone would see them.
 >
 > ⚠️ **The Page indexing report lags URL Inspection by 2–3 days.** On 08-17 it still read
 > "Indexed 1" while inspection showed ten. Trust inspection; treat the aggregate report as history.
@@ -86,6 +112,7 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 > | **Bing sees "issues preventing indexation" on 3 pages** | **08-17 → 08-18** | **Bing's own Live URL test: "No SEO/GEO issues found"** | **08-18** |
 > | **The Page indexing report merely *lags* by 2–3 days** | **08-17 → 08-18** | **Its data is genuinely dated 8/14 — it states so itself** | **08-19** |
 > | **Natural discovery is dead; Request Indexing is the ONLY path** | **08-18 → 08-19 (2 runs)** | **`/feature-requests` indexed unrequested, homepage named as referring page** | **08-20** |
+> | **The position slide needs investigating as a possible ranking problem** | **08-19 → 08-20** | **Pure mix: two pages at ~60; strip them and it is 12.4 again** | **08-21** |
 >
 > If you are an agent resuming this work: discard any memory of "the site is invisible to Google,"
 > "Bing is not set up," or "the sitemap is malformed." **Before you build a run around a blocking
@@ -189,7 +216,15 @@ The problem was never "Google does not know this site exists." It is:
    on-site action an agent can take has been taken. Ten indexed pages with zero third-party links
    still rank ~12 for their own brand name. Every item is owner-gated; untouched for seven runs.
 6. **Keep existing pages factually correct.** Competitor facts decay fast in this category.
-7. **Content last, and still zero — the evidence is improving but is still two days deep.**
+7. **Content last, and still zero. 🔴 The 08-22 reassessment should resolve to HOLD, and 08-21
+   supplies the reason.** The newly-indexed pages rank at **58.5 and 64.0**. A tenth page would now
+   be discovered and indexed within a day — and would rank at ~60 beside them. **Publishing cannot
+   fix a ranking problem caused by having no external signals.** Page count was never the binding
+   constraint; it is now measurably not the constraint. Resume content only after a real referring
+   domain exists, or after several pages hold positions inside the top ~30.
+   *(Historical reasoning from 08-19/08-20 kept below, since it is what the 08-22 date was set on.)*
+
+   **Content last, and still zero — the evidence is improving but is still two days deep.**
    🟢 **08-19: two of the nine pages earned their first impressions.** 🟢 **08-20: four of nine,
    and they rotate** — `/52-weeks` + `/vs/clay` on Aug 16, `/vs/folk` + `/vs` on Aug 17, with
    both days at 3 impressions against a 0–2 baseline. "Indexed but worthless" is ruled out.

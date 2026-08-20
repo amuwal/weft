@@ -126,6 +126,23 @@
    *"URL can be indexed by Bing"* and *"No SEO/GEO issues found."* The scary string was generic
    boilerplate. Same lesson as `curl -A Googlebot` and the blank `Last read` column.
 
+1g. **To read position, enable the metric and use the PAGES breakdown — the headline average is
+   almost meaningless on a site this small.** Added 2026-08-21, and it settled a question two runs
+   had deferred. Click the **Average position** tile at the top so the metric is checked, then open
+   **PAGES**; each row then carries its own position. On 08-21 the site average read 13.8 while the
+   **homepage sat at 12.7** and two pages sat at **58.5 and 64.0** — three impressions were
+   dragging the whole mean. With ~100 impressions total, **one impression at position 60 moves the
+   site average by roughly half a point.** Before treating any position move as a ranking change,
+   break it down per page and try the counterfactual: recompute the mean with the deep rows removed
+   and see whether it lands on the previous day's figure.
+
+1h. **Read the chart's start date as well as its end date.** Added 2026-08-21. The 08-18 rule
+   covers the window *end*; the *start* matters too. On 08-21 impressions fell 104 → 103 and clicks
+   **5 → 4** — the first click movement in nine days — purely because the 90-day window slid from
+   *May 16* to *May 19* and mid-May days aged off the back. **A falling 90-day total on a site with
+   no new traffic is usually the window moving, not a decline.** Decompose it before reporting it:
+   added days minus rolled-off days should reconcile exactly, and it has for three runs running.
+
 2. **Do NOT use `WebSearch` for anything requiring operator precision.** It honours **neither
    `site:` nor quoted exact phrases.** The `site:` failure fooled three runs into "not indexed."
    The exact-phrase failure was demonstrated on 2026-08-17: a `"..."` query returned a page that

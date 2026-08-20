@@ -4,6 +4,180 @@ Newest entries at the top. One entry per run. Be specific and be honest about fl
 
 ---
 
+## 2026-08-21 — The position slide is SOLVED, a day early: it is two pages ranking at ~60, not the site sinking
+
+Three eligible days of impressions now, and the first per-page position read in this project's
+history. It answers the question 08-20 scheduled for 08-22 and it answers it cleanly.
+
+### 🟢 THE FINDING: per-page position, measured for the first time. The mix hypothesis is confirmed.
+
+Prior runs recorded a three-day slide — **11.6 → 12.4 → 13.2 → 13.8** — and attributed it to
+"mix" (new pages entering the mean at deep positions) while flagging that this was a *hypothesis*
+with an 08-22 trigger to investigate properly. The decisive instrument was never run: **enable the
+Average position metric, then read the PAGES breakdown.** Done today.
+
+| Page | Clicks | Impressions | **Position** |
+|---|---|---|---|
+| `https://getweft.xyz/` | 4 | 96 | **12.7** |
+| `https://getweft.xyz/?lang=ja` | 0 | 2 | 5.0 |
+| **`https://getweft.xyz/vs/folk`** | 0 | 2 | **58.5** |
+| `https://getweft.xyz/52-weeks` | 0 | 1 | 5.0 |
+| `http://getweft.xyz/` | 0 | 1 | 7.0 |
+| `https://getweft.xyz/vs/clay` | 0 | 1 | 7.0 |
+| **`https://getweft.xyz/vs`** | 0 | 1 | **64.0** |
+
+The weighted mean reconstructs the headline exactly: position-weight **1429.2** over **104**
+row-impressions = **13.74**, over the stated 103 = **13.88**. GSC reports **13.8**. Consistent.
+
+**The two deep pages carry 12.7% of the position weight on 2.9% of the impressions.**
+`/vs/folk` (58.5) and `/vs` (64.0) contribute 181 of 1429 position-points from 3 impressions.
+
+**The counterfactual is the clincher.** Strip those two rows and the site average is **12.36** —
+which is, to one decimal, **exactly the 12.4 recorded on 08-19**. The entire slide from 12.4 to
+13.8 is two pages appearing at position ~60. Nothing is sinking.
+
+🟢 **The 08-22 investigation trigger is discharged. Do not open it again on this evidence.**
+
+### 🟡 The honest residual: the homepage itself drifted 11.6 → 12.7
+
+Not everything is mix. On 08-18 the site was essentially homepage-only and averaged **11.6**;
+the homepage alone today reads **12.7**. That is a real **+1.1** move that the mix effect does not
+explain, and the rolling window only accounts for ~0.1 of it (two mid-May impressions at position
+~5 aged off a 98-impression base).
+
+Stated plainly so it is not oversold in either direction: **+1.1 on a ~96-impression base for a
+brand term on a SERP with five-plus same-name products is small and well inside normal churn.**
+It is not evidence of a penalty and it is not worth a run of its own. Note it, re-read it on
+~08-25, and only act if it keeps moving one way.
+
+### 🟡 Day three of impressions: 1, down from 3 and 3. Four pages still, one of them twice.
+
+DAYS window now ends **Aug 18, 2026** (Aug 17 yesterday), so there are **three eligible
+post-indexing days**:
+
+```
+Aug 18: 1    Aug 17: 3    Aug 16: 3    Aug 15: 1    Aug 14: 1    Aug 13: 0    Aug 12: 2
+```
+
+**Aug 18 fell back to 1.** The two-day burst at 3 did not hold. But the composition is the
+interesting part: PAGES shows `/vs/folk` went **1 → 2**, and that +1 *is* Aug 18's only
+impression. **On Aug 18, 100% of the site's search impressions came from a newly-indexed page and
+none came from the homepage** — a first, on a very small number.
+
+Still **four of nine** pages surfaced; no new page joined today. `/vs/folk` is the first to
+surface twice.
+
+### 🔴 Totals went DOWN — and it is the rolling window, not a decline
+
+**103 impressions / 4 clicks / 3.9% CTR / position 13.8**, against 104 / 5 / 4.8% / 13.2.
+
+**Clicks falling 5 → 4 is the first click movement since 08-12 and it is not a loss of traffic.**
+The 90-day window moved from *May 16 – Aug 17* to *May 19 – Aug 18* (chart caption now starts
+`5/19/26`). Mid-May days carrying 1 click and 2 impressions aged off the back.
+
+Decomposition, exact for a third consecutive day:
+
+```
+104 impressions  + Aug 18 (+1, /vs/folk)  − mid-May roll-off (−2)   = 103  ✓
+  5 clicks       + 0                       − mid-May roll-off (−1)  =   4  ✓
+```
+
+Per-page it is homepage −1 click / −1 impression, `http://` −1 impression, `/vs/folk` +1.
+**Do not report this as a decline in the next run.** CTR 4.8% → 3.9% is the arithmetic of one
+click leaving the numerator, not a behavioural change.
+
+*(The PAGES rows sum to 104 against a stated 103 — the same systematic +1 as the last two runs.)*
+
+### 🟡 Page indexing report: `Indexed 12 / Not indexed 5` — and its data is dated 8/17, SAME as yesterday
+
+`Last update: 8/17/26`, **unchanged from the 08-20 read.** Applying the rule the 08-19 run wrote:
+read the report's own date before comparing its numbers. The report did not refresh in 24 hours,
+so **it contains no new information today.** This is a stale reading, not a flat one — a
+distinction that has burned three earlier runs in the other direction.
+
+Not-indexed 5 across 3 reasons: Page with redirect 2, Alternate page with proper canonical 2,
+Crawled – currently not indexed 1. Unchanged.
+
+### 🔴 Natural discovery fired once and has STALLED — two controls, both still dark
+
+Both remaining control pages inspected this run, one URL per round trip, header verified on the
+screenshot:
+
+| URL | Verdict | Referring page | Last crawl |
+|---|---|---|---|
+| `/support` | **URL is unknown to Google** | None detected | N/A |
+| `/feedback` | **URL is unknown to Google** | None detected | N/A |
+
+**Five days after the root-absolute internal-link deploy.** The 08-20 finding stands — natural
+discovery is real, `/feature-requests` was genuinely crawled unrequested on Aug 17 with the
+homepage named as referrer — but it has **not extended to a single further page in the four days
+since.** One page, once.
+
+So the correct current statement is narrower than 08-20's: **natural discovery works but is not
+sustained.** Google reached one page off the homepage and stopped. That is what a low-authority
+domain on a minimal crawl budget looks like, and it is the same authority constraint reappearing
+as a crawl-allocation symptom rather than a technical one.
+
+`/support` and `/feedback` stay the control set. Do not spend Request Indexing on them.
+
+### Links: unchanged for a 10th consecutive run
+
+External **33 / 3 domains** (apple.com 28, reddit.com 3 = our own self-posts, appagg.com 2),
+internal **1**. **Zero third-party referring domains.** Read directly, not inherited.
+
+### Queries: 4 rows, still 100% brand, 11th run
+
+`weft app` 16 (17 yesterday — window roll-off, not a decline), `w0yft` 7, `welft` 1, `weft` 1.
+Zero generic category terms.
+
+### Re-verified this run, first-hand
+
+- `check-live-urls.sh` — **15/15 return 200**, zero redirects.
+- `favicon.ico` → 200; deploy is live; `origin/main` = `716d524`.
+- App Store (iTunes Lookup): `Weft: Personal CRM Journal` · v1.0.2 · **`userRatingCount: 0`** ·
+  free · min iOS 26.0 · released 2026-05-21. **Zero ratings at three months.**
+- Web search for the domain and the full app name — **no page anywhere mentions this site**,
+  10th consecutive run. Only competitor roundups.
+
+Competitor facts not re-verified — next due **2026-09-11**, per schedule.
+Bing not read, per the 08-18 closure. Nothing changed on our side.
+
+### 🟢 Two new inclusion targets found
+
+Surfaced by today's search: **`intriq.app/blog/best-personal-crm-apps-for-iphone/`** and
+**`dextr.app/articles/best-personal-crm-apps-in-2026/`** — both live "best personal CRM for
+iPhone" roundups that Weft plausibly belongs in. Added to `BACKLOG.md` alongside the Dex 60+ list,
+yourpond and blablanote. Owner-gated like the rest: each needs a mail sent as the owner.
+
+### 🔴 TWO runs of memory are still unpushed — this is the loudest thing in this file
+
+`seo/2026-08-19` (`9591970`) and `seo/2026-08-20` (`8102301`) exist **only in the owner's local
+checkout.** GitHub `main` is still `716d524`, the 08-18 work. The 08-20 run reported this for one
+branch; it is now two, and today's makes three.
+
+**Nothing site-facing is at risk** — all three branches touch `seo/` only, so production is
+current. What is at risk is the memory: three days of findings, including the natural-discovery
+result and today's position resolution, sitting on unpushed local branches.
+
+### Content: still zero, and today is the strongest argument yet for holding
+
+The 08-22 reassessment lands tomorrow. Today's data speaks to it directly and it argues **hold**:
+
+**The newly-indexed pages rank at position 58.5 and 64.0.** They are indexed, they are eligible,
+they are served — and they sit on page six or seven of the results. Four of nine have surfaced at
+all, for eight impressions total across three days.
+
+That reframes the content question. The bottleneck is not "do we have enough pages" — a tenth
+page would be indexed within a day now, and would rank at ~60 alongside the others. **Publishing
+cannot fix a ranking problem caused by having no external signals.** The evidence points at
+`LAUNCH-KIT.md`, harder than it did yesterday.
+
+### Nothing shipped to the site
+
+No page changed, so **no IndexNow ping**, no re-requests, no sitemap touch. Only `seo/` memory.
+
+---
+
 ## 2026-08-20 — 🟢 NATURAL DISCOVERY IS RUNNING. A page nobody requested got indexed, and Google names the referring page.
 
 Two of the three standing beliefs this run was set to re-check turned out to be wrong in the same

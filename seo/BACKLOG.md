@@ -4,6 +4,17 @@ Ordered by value. Move items to `LOG.md` when done.
 
 ## Blocked on the owner (highest value, cannot be agent-executed)
 
+- [ ] 🔴 **Push THREE unpushed branches — the only thing genuinely at risk right now.**
+      `seo/2026-08-19` (`9591970`), `seo/2026-08-20` (`8102301`) and `seo/2026-08-21` exist **only
+      in the local checkout.** GitHub `main` is still **`716d524`** (the 08-18 work).
+      **Nothing site-facing is at risk** — all three touch `seo/` only, and production is current
+      (`favicon.ico` 200, 15/15 URLs 200). **What is at risk is three days of memory**, including
+      the natural-discovery result and today's position resolution. One command:
+      ```
+      cd ~/Developer/weft && git push origin seo/2026-08-21:main
+      ```
+      Reported for a second consecutive run.
+
 - [x] ~~🔴 **Remove the stale git locks.**~~ 🟢 **CLEARED BY THE OWNER — verified gone
       2026-08-19.** Neither `.git/index.lock` (ours, dated Aug 12, reported for **seven**
       consecutive runs) nor `refs/heads/seo/2026-08-17.lock` is present any more. Nothing to
@@ -219,6 +230,14 @@ Ordered by value. Move items to `LOG.md` when done.
       and the orphan hypothesis is **false** — `/support` and `/feature-requests` are linked
       from the **identical seven files** including the homepage (7 vs 11 inbound). The
       difference is Google's **crawl allocation**, not the link graph.
+
+      🔴 **NARROWED 2026-08-21 — discovery fired once and has stalled.** `/support` **and**
+      `/feedback` are **both** still `URL is unknown to Google`, `Referring page: None detected`,
+      `Last crawl: N/A` — **five days** after the deploy, and **no further page has been discovered
+      in the four days since `/feature-requests`.** The 08-20 finding stands, but the accurate
+      standing statement is narrower: **natural discovery works and is not sustained. One page,
+      once.** Keep `/support` and `/feedback` as the control set and do not spend Request Indexing
+      on them. **The signal to watch is a *third* page being discovered unrequested.**
 - [x] ~~⏳ **THE measurement: do the nine indexed pages earn impressions?**~~ 🟢 **ANSWERED
       2026-08-19 — YES, marginally.** Performance → PAGES went **3 rows → 5**. `/52-weeks` and
       `/vs/clay` each logged **1 impression** — the **first non-homepage impressions this site has
@@ -259,6 +278,21 @@ Ordered by value. Move items to `LOG.md` when done.
       behaviour.
 
 ## Now the main lever — brand SERP and links
+
+- [x] ~~🟡 **Investigate the position slide (trigger date 08-22).**~~ 🟢 **RESOLVED 2026-08-21, a
+      day early, and it is not a ranking problem.** Per-page position, measured for the first time:
+      homepage **12.7**, `/vs/folk` **58.5**, `/vs` **64.0**, all else 5.0–7.0. Two pages carry
+      **12.7% of the position weight on 2.9% of the impressions**; strip them and the site average
+      is **12.36** — the 12.4 of 08-19. The whole 11.6 → 13.8 slide is deep pages entering the
+      mean. **Do not reopen.** One residual worth a glance on ~08-25: the **homepage alone** moved
+      11.6 → 12.7, a real +1.1 that mix does not explain — small for a brand term on a five-plus
+      same-name SERP, and not actionable unless it keeps moving.
+
+- [ ] 🟢 **Two more inclusion targets, found 2026-08-21.** Both are live "best personal CRM for
+      iPhone" roundups Weft plausibly belongs in, and a mention is a link:
+      **`intriq.app/blog/best-personal-crm-apps-for-iphone/`** and
+      **`dextr.app/articles/best-personal-crm-apps-in-2026/`**. Joins the Dex 60+ list, yourpond
+      and blablanote. Owner-gated: each needs a mail sent as the owner.
 
 - [ ] **Retarget off the bare brand term.** Position 12 on `weft app`, but the 2026-08-13 SERP
       read shows **five-plus live products named Weft** — `getweft.app` (wardrobe app),
@@ -382,14 +416,25 @@ before building a run's plan on it.**
 3. ~~`rm -f ~/Developer/weft/.git/index.lock`~~ — **cleared by the owner; both stale locks
    are gone as of 08-19.**
 
-**Do not publish new content — but the reason has changed again, and is now weaker.** As of
-08-19 two of the nine pages **do** earn impressions, so "they are inert" is no longer true. What
-remains true is that the sample is one day and **seven of nine earned nothing**, so a tenth page
-is still a guess. **Hold until ~08-22**, then decide on real data rather than on principle.
+**2026-08-21 adds a seventh and an eighth**, and one of them was our own hypothesis:
 
-**The bottleneck is unchanged and is not content.** Ten indexed pages, two of them surfacing,
-**zero third-party links**, position ~12 on the site's own name. Nothing an agent can do on-site
-moves that.
+| Believed | Actually |
+|---|---|
+| The position slide might be a real ranking problem (2 runs, trigger set for 08-22) | **Pure mix. Homepage 12.7; `/vs/folk` 58.5 and `/vs` 64.0 drag the mean. Strip them and it is 12.4 — the 08-19 figure.** |
+| Natural discovery is now running generally (08-20) | **It fired once. `/support` *and* `/feedback` are still unknown to Google five days on; no third page in four days.** |
+
+**🔴 Do not publish new content. As of 08-21 the reason is measured, not argued.** The pages that
+did get indexed rank at **58.5 and 64.0** — page six or seven. A tenth page would be discovered
+and indexed within a day now, and would land at ~60 beside them. **Publishing cannot fix a
+ranking problem caused by having no external signals.** The 08-22 reassessment should resolve to
+**hold**, and the condition for resuming should be restated: *a real referring domain, or several
+pages holding positions inside the top ~30* — not a page count and not a calendar date.
+
+**The bottleneck is unchanged and it is not content.** Twelve indexed pages, four surfacing,
+**zero third-party links for a tenth run**, homepage at 12.7 on its own name. Nothing an agent can
+do on-site moves that. The honest recommendation from 08-15 is worth revisiting: with every
+on-site lever spent and every remaining item owner-gated, a **daily** agent run now mostly
+produces measurement. A twice-weekly cadence would lose little until a link lands.
 
 ## Competitive watch
 
