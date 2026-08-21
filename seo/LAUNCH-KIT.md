@@ -115,16 +115,23 @@ page. Default back to naming only changed paths.
 
 > ### ⚠️ Everything below §1 is owner-gated. Read this before wondering why nothing moves.
 >
-> As of 2026-08-20 these items have sat at TODO for **ten** consecutive runs. That is not neglect —
+> As of 2026-08-22 these items have sat at TODO for **eleven** consecutive runs. That is not neglect —
 > **no scheduled agent run can clear them.** AlternativeTo, SaaSHub and Indie Hackers require
 > *creating an account*; the crm.org correction requires *sending mail as the owner*; Reddit,
 > Show HN and Product Hunt require *posting publicly as the owner*. An automated run is not
 > permitted to do any of those, and should not be.
 >
 > The copy below is written, fact-checked and ready to paste. **The bottleneck is 20 minutes of
-> the owner's time, not more agent work.** As of 2026-08-20 the site side is working — **12 pages
-> indexed, four earning impressions, natural discovery running** — and there are still **0
-> third-party referring domains.** This queue is the binding constraint on the whole project.
+> the owner's time, not more agent work.** As of 2026-08-22 the site side is working — **12 pages
+> indexed, five earning impressions, natural discovery running, and a first non-brand query
+> (`dex crm alternative`)** — and there are still **0 third-party referring domains, eleven runs
+> running.** This queue is the binding constraint on the whole project.
+>
+> 🔴 **08-22 makes the cost concrete, not abstract.** The two pages that carry any impressions
+> rank at **54.5 and 62.2** — page six or seven — and have earned **zero clicks in four days.**
+> The pages are written, indexed, served and correct. They are ~50 positions from being seen, and
+> **the only input that closes that gap is a referring domain.** One real inbound link is still
+> worth more than anything else on this list.
 >
 > **Truer again on 2026-08-18: Bing is now closed too.** With the Bing technical thread shut, the
 > sitemap thread shut, the deploy live and ten pages indexed, **there is no remaining engine-side

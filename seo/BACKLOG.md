@@ -4,16 +4,18 @@ Ordered by value. Move items to `LOG.md` when done.
 
 ## Blocked on the owner (highest value, cannot be agent-executed)
 
-- [ ] 🔴 **Push THREE unpushed branches — the only thing genuinely at risk right now.**
-      `seo/2026-08-19` (`9591970`), `seo/2026-08-20` (`8102301`) and `seo/2026-08-21` exist **only
-      in the local checkout.** GitHub `main` is still **`716d524`** (the 08-18 work).
-      **Nothing site-facing is at risk** — all three touch `seo/` only, and production is current
-      (`favicon.ico` 200, 15/15 URLs 200). **What is at risk is three days of memory**, including
-      the natural-discovery result and today's position resolution. One command:
+- [ ] 🔴 **Push FOUR unpushed branches — the only thing genuinely at risk right now.**
+      `seo/2026-08-19` (`9591970`), `seo/2026-08-20` (`8102301`), `seo/2026-08-21` (`6faeb5c`)
+      and `seo/2026-08-22` exist **only in the local checkout.** GitHub `main` is still
+      **`716d524`** (the 08-18 work).
+      **Nothing site-facing is at risk** — all four touch `seo/` only, and production is current
+      (`favicon.ico` 200, 15/15 URLs 200). **What is at risk is four days of memory**, including
+      two of the three most informative findings this project has produced: natural discovery
+      firing (08-20) and the first non-brand query (08-22). One command:
       ```
-      cd ~/Developer/weft && git push origin seo/2026-08-21:main
+      cd ~/Developer/weft && git push origin seo/2026-08-22:main
       ```
-      Reported for a second consecutive run.
+      **Reported for a third consecutive run.**
 
 - [x] ~~🔴 **Remove the stale git locks.**~~ 🟢 **CLEARED BY THE OWNER — verified gone
       2026-08-19.** Neither `.git/index.lock` (ours, dated Aug 12, reported for **seven**
@@ -257,18 +259,35 @@ Ordered by value. Move items to `LOG.md` when done.
       Updated 2026-08-20. The original question ("does natural discovery ever start?") is
       **answered yes**. The live question is now **how far down the site discovery reaches**, and
       the instrument is the four pages that have never been requested and are still not indexed:
-      **`/support`, `/feedback`, `/privacy`, `/terms`.** `/support` is the longest-running one
-      (unknown to Google for four days post-deploy). **Do not spend Request Indexing on any of
-      them** — they are worth more as measurement than as indexed support pages.
+      **`/support`, `/feedback`, `/privacy`, `/terms`.** `/support` is the longest-running one —
+      **still `URL is unknown to Google`, `Referring page: None detected`, on day 6 (08-22).**
+      **Do not spend Request Indexing on any of them** — they are worth more as measurement than
+      as indexed support pages. Five days after `/feature-requests` was crawled unrequested,
+      discovery has reached **not one further page**.
 
-- [ ] ⏳ **THE measurement, second read due ~2026-08-22: are the pages still surfacing?**
+- [x] ~~⏳ **THE measurement, second read due ~2026-08-22: are the pages still surfacing?**~~
+      🟢 **ANSWERED 2026-08-22: YES, and better than expected — FIVE of nine, and one matched a
+      non-brand query.** `/vs/notion` joined at position 1.0. **Aug 19 logged 8 impressions**
+      (previous best 3) at average position 45.3, with per-page deltas summing to exactly +8 and
+      the **homepage flat** — the second day ever where 100% of impressions came from newly
+      indexed pages. **It is one day**; Aug 18 was 1, so treat it as a spike until 2-3 more days
+      confirm. **Decision taken: content stays at zero, for a changed reason — see Process.**
+      *(original framing below)*
       🟢 **08-19: two of nine surfaced. 🟢 08-20: four of nine, rotating** — `/52-weeks` +
       `/vs/clay` (Aug 16), `/vs/folk` + `/vs` (Aug 17); both days 3 impressions against a 0–2
       baseline, and both days decompose exactly (1 homepage + 2 new pages). "Indexed but
       worthless" is ruled out. **On 08-22 the window should hold 5–7 post-indexing days** — that
       is the read that decides whether content resumes at 1/day.
 
-- [ ] 🟡 **Average position is sliding: 11.6 (08-18) → 12.4 (08-19) → 13.2 (08-20).**
+- [x] ~~🟡 **Average position is sliding: 11.6 → 12.4 → 13.2 → 13.8 → 16.3.**~~ 🟢 **CLOSED
+      2026-08-22, second independent confirmation.** The counterfactual was re-run on the new
+      numbers: **strip `/vs/folk` and `/vs` and the site averages 12.36 — the identical figure
+      computed on 08-21.** The baseline has not moved at all across two days; the entire
+      13.8 → 16.3 step is those two pages growing their impression share from 2.9% to 8.1%
+      (they now carry 29.6% of position weight). The homepage read 12.7 → **12.8**, so the
+      08-21 "honest residual" is **noise and the 08-25 re-read is discharged.**
+      **Do not reopen this on headline position alone — always read the per-page breakdown.**
+      *(original framing below)*
       Two consecutive declines, the largest cumulative move recorded. The standing explanation is
       mechanical — the mean is computed over ~104 impressions and four pages have now entered it
       at deep positions where before there were two. **That was offered on 08-19 as a hypothesis
@@ -276,6 +295,22 @@ Ordered by value. Move items to `LOG.md` when done.
       **08-22** with the same page set, stop attributing it to mix and investigate properly.
       Clicks have been flat at 5 since 08-12, so the CTR decline (5.2 → 4.8%) is arithmetic, not
       behaviour.
+
+- [ ] 🟢 **WATCH: does a category query recur? This is now the content flip condition.**
+      Found 2026-08-22. **`dex crm alternative` — 1 impression, position 61.0 — is the first
+      query in the site's history that is not the brand name or a typo of it.** Eleven runs
+      logged the same four brand rows. It is tiny, and its value is categorical, not
+      quantitative: it is the first evidence the `/vs` pages match the class of query they were
+      written for. **A second instance, on a different day, flips the content hold.** Read
+      Performance → QUERIES every run and note any non-brand row.
+
+- [ ] 🟡 **OBSERVATION, deliberately NOT acted on: `dex crm alternative` matched `/vs` (the hub),
+      not `/vs/dex`.** Found 2026-08-22 by applying the query filter and reading the PAGES
+      breakdown — `https://getweft.xyz/vs`, 1 impression, position 61.0, and `/vs/dex` does not
+      appear at all. If real, that is a targeting mismatch: the page actually about Dex should
+      outrank the hub for a Dex query. **It is one impression. n=1 is not a mandate to re-target
+      a page**, and this project's whole methodology is built on not doing that.
+      **Reopen only if a category query recurs and again prefers the hub over the specific page.**
 
 ## Now the main lever — brand SERP and links
 
@@ -294,7 +329,10 @@ Ordered by value. Move items to `LOG.md` when done.
       **`dextr.app/articles/best-personal-crm-apps-in-2026/`**. Joins the Dex 60+ list, yourpond
       and blablanote. Owner-gated: each needs a mail sent as the owner.
 
-- [ ] **Retarget off the bare brand term.** Position 12 on `weft app`, but the 2026-08-13 SERP
+- [ ] **Retarget off the bare brand term.** ⚠️ **Corrected 2026-08-22: `weft app` reads position
+      **7.5** at the query level** (15 impressions), not 12 — the old "12" was the site-wide
+      average misread as a brand-query number. The retargeting argument survives anyway, because
+      the 2026-08-13 SERP
       read shows **five-plus live products named Weft** — `getweft.app` (wardrobe app),
       `letsweft.com` (Scrumban), Weft.ai, Weft: Mind Maps, WEFT FM, Cityweft. Top-3 there is not
       the cheap win it was recorded as. **Track `weft personal CRM` / `weft journal app` instead**
@@ -403,16 +441,19 @@ before building a run's plan on it.**
 **What actually matters now, in order:**
 
 1. ~~Watch the indexed count.~~ **Answered 08-17: 1 → 10.** ~~Do those pages earn impressions?~~
-   **Answered 08-19: yes — `/52-weeks` and `/vs/clay`, 1 impression each, on the one eligible
-   day.** Both questions this run sequence existed to answer are now closed. The next scheduled
-   read is **~08-22** (5–7 post-indexing days), and it decides whether content resumes.
-2. **🔴 Links. This is now the ENTIRE remaining story.** 33 external links from 3 domains, and
-   **zero are third-party** (28 Apple, 3 our own Reddit self-posts, 2 appagg) — **unchanged for
-   nine runs.** A web search on 08-20 for the domain and the app's full name returned **nothing**
-   for the ninth time — no page anywhere mentions this site. As of 08-20 there are **12 indexed
-   pages, four of them earning impressions, and natural discovery is working.** The site side is
-   functioning; the authority side is empty. Everything in `LAUNCH-KIT.md` is owner-gated and has
-   been untouched for **ten** runs.
+   **Answered 08-19: yes.** ~~Are they still surfacing on 08-22?~~ 🟢 **Answered 08-22: yes —
+   five of nine, and Aug 19 logged 8 impressions, nearly triple the previous best day.** Every
+   question this run sequence was created to answer is now closed. **The new watch is narrower and
+   is the one that matters: do NON-BRAND queries recur?** 08-22 produced the first
+   (`dex crm alternative`, position 61). One instance is not a pattern. Read QUERIES every run.
+2. **🔴 Links. This is now the ENTIRE remaining story, and 08-22 sharpened the number.**
+   33 external links from 3 domains, **zero third-party** (28 Apple, 3 our own Reddit self-posts,
+   2 appagg) — **unchanged for ELEVEN runs.** An eleventh web search returned **nothing**; no page
+   anywhere mentions this site. As of 08-22 there are **12 indexed pages, five of them earning
+   impressions, natural discovery working, and a first non-brand query** — and the two pages
+   carrying any volume rank at **54.5 and 62.2 with zero clicks in four days.** The site side is
+   functioning; **the ~50 positions between those pages and page one is what "no authority" costs,
+   measured.** Everything in `LAUNCH-KIT.md` is owner-gated and untouched for **eleven** runs.
 3. ~~`rm -f ~/Developer/weft/.git/index.lock`~~ — **cleared by the owner; both stale locks
    are gone as of 08-19.**
 

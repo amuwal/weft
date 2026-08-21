@@ -4,6 +4,212 @@ Newest entries at the top. One entry per run. Be specific and be honest about fl
 
 ---
 
+## 2026-08-22 — 🟢 FIRST NON-BRAND QUERY IN THE SITE'S HISTORY, and the best day ever recorded
+
+Eleven runs of "100% brand terms and typos, zero generic" ended today. Two genuine firsts, both
+small in absolute size and both categorical rather than incremental.
+
+### 🟢 FIRST: a category query with commercial intent — `dex crm alternative`
+
+Performance → QUERIES, 90 days, five rows:
+
+| Query | Clicks | Impressions | Position |
+|---|---|---|---|
+| weft app | 0 | 15 | 7.5 |
+| w0yft | 0 | 7 | 79.6 |
+| **`dex crm alternative`** | **0** | **1** | **61.0** |
+| welft | 0 | 1 | 77.0 |
+| weft | 0 | 1 | 99.0 |
+
+**`dex crm alternative` is the first query in this site's recorded history that is not the brand
+name or a typo of it.** Every prior run — eleven of them — logged the same four brand rows. This
+one is a category term with buying intent, which is precisely the class of query the `/vs` pages
+were written for.
+
+It is **one impression at position 61 with no click.** That is the honest size of it. What makes
+it worth writing down is not the magnitude but the *kind*: it is the first evidence that the
+comparison pages match something other than the brand. Until today, "do these pages have merit"
+had no evidence either way that wasn't a brand query.
+
+**Drilled in (query filter → PAGES): it matched `https://getweft.xyz/vs` — the hub — at 61.0,
+not `/vs/dex`, the page actually about Dex.** Recorded as an observation, **not acted on.**
+One impression is not a mandate to re-target a page, and this project's own methodology says
+so. **Reopening condition: if a category query recurs and again matches `/vs` over the specific
+`/vs/<competitor>` page, investigate targeting then.**
+
+### 🟢 SECOND: Aug 19 logged 8 impressions — nearly triple the previous best day
+
+DAYS tab, window now ends **Aug 19** (was Aug 18):
+
+| Day | Clicks | Impr | Position |
+|---|---|---|---|
+| **Aug 19** | 0 | **8** | 45.3 |
+| Aug 18 | 0 | 1 | 64.0 |
+| Aug 17 | 0 | 3 | 41.0 |
+| Aug 16 | 0 | 3 | 37.0 |
+| Aug 15 | 0 | 1 | 2.0 |
+| Aug 14 | 0 | 1 | 7.0 |
+| Aug 13 | 0 | 0 | — |
+| Aug 12 | 0 | 2 | 1.0 |
+
+The best day on record before this was 3. **Aug 19's average position of 45.3 tells you where the
+8 came from**: the newly-indexed deep-ranking pages, not the homepage. Per-page deltas confirm it
+— `/vs/folk` +3, `/vs` +3, `/52-weeks` +1, `/vs/notion` +1 = **+8, with the homepage flat at 96.**
+For the second time (after Aug 18) a day's impressions came entirely from pages that did not exist
+in the index a week ago.
+
+**One day. Aug 18 was 1 and Aug 17 was 3, so this is a spike, not a trend** — the 08-21 run
+recorded a burst that did not hold, and this could be the same. Re-judge with 2-3 more days.
+
+**A fifth of nine pages surfaced:** `/vs/notion` appears for the first time (1 impression,
+position **1.0** — a very specific long-tail match). Surfaced so far: `/vs/folk`, `/vs`,
+`/52-weeks`, `/vs/clay`, `/vs/notion`. Still nothing from `/vs/dex`, `/about`, `/press`,
+`/blog/why-another-personal-crm`.
+
+### 🟢 Position 16.3 is NOT the site sinking — the baseline is byte-identical to yesterday
+
+Headline: **109 impressions / 3 clicks / 2.8% CTR / position 16.3** (103 / 4 / 3.9% / 13.8
+yesterday). Read naively that is a third straight day of decline on every axis. It is not.
+
+**Decomposition, exact for the fourth consecutive day.** The window moved May 19–Aug 18 →
+**May 20–Aug 19**:
+
+```
+impressions: 103 + 8 (Aug 19 enters) - 2 (May 19 ages off) = 109  ✓
+clicks:        4 + 0                 - 1 (May 19 ages off) =   3  ✓
+```
+
+CTR fell 3.9% → 2.8% because one click left the numerator while 8 impressions entered the
+denominator. **That is a rolling window, not a decline. Do not report it as one.**
+
+**Per-page position read** (the instrument 08-21 introduced):
+
+| Page | Clicks | Impr | Position |
+|---|---|---|---|
+| `/` | 3 | 96 | **12.8** |
+| `/vs/folk` | 0 | 5 | 62.2 |
+| `/vs` | 0 | 4 | 54.5 |
+| `/?lang=ja` | 0 | 2 | 5.0 |
+| `/52-weeks` | 0 | 2 | 7.0 |
+| `/vs/notion` | 0 | 1 | 1.0 |
+| `/vs/clay` | 0 | 1 | 7.0 |
+
+Reconstruction: position-weight **1789.8** over 111 rows = **16.12**, over the stated 109 =
+**16.42**. GSC reports **16.3** — bracketed, same as 08-21. (`http://getweft.xyz/` aged out of
+the table; the systematic rows-sum-exceeds-stated-total gap is now +2, was +1.)
+
+**Counterfactual, and it is decisive: strip `/vs/folk` and `/vs` and the site averages 12.36 —
+identical to the 12.36 computed on 08-21.** The site's own baseline did not move at all. The
+entire 13.8 → 16.3 step is the two deep pages growing their impression share from 2.9% to 8.1%;
+they now carry **29.6% of all position weight on 8.1% of impressions**.
+
+**The 08-21 "honest residual" is resolved as noise.** The homepage read 12.7 yesterday and
+**12.8 today** — the drift did not continue, so the "re-read ~08-25, act only if it keeps moving"
+condition is discharged. Nothing to investigate.
+
+**And a stale claim in PLAYBOOK is now wrong at the query level.** The playbook says "position 12
+for the site's own name." At the query level `weft app` reads **7.5**, materially better than
+either the site-wide figure or the homepage's all-query average. Corrected below.
+
+### 🟡 Page indexing report: `Indexed 12 / Not indexed 5`, and its `Last update` is STILL 8/17/26
+
+Third consecutive day frozen at **8/17/26** (08-20 advanced it 8/14 → 8/17; 08-21 and today have
+not moved). Applying the 08-19 rule — read the date on the report before comparing its numbers —
+**this is a stale reading, not a flat one, and it contains no information about today.** Do not
+compare 12 to anything or infer that indexing has plateaued. Re-judge when `Last update` passes
+8/19.
+
+### 🔴 Natural discovery: still one page, once — day 6
+
+URL Inspection on the control, one URL, header verified against the screenshot:
+
+| URL | Verdict |
+|---|---|
+| `/support` (control, never requested) | **URL is not on Google — URL is unknown to Google** |
+
+`Sitemaps: No referring sitemaps detected` · `Referring page: None detected` · `Last crawl: N/A`.
+**Six days after the root-absolute internal-link deploy.** The 08-20 finding stands unchanged —
+`/feature-requests` was genuinely crawled unrequested on Aug 17 with the homepage named as
+referrer — but discovery has **not extended to a single further page in the five days since.**
+The 08-21 statement remains the correct one: **natural discovery works but is not sustained.**
+`/support` was deliberately **not** requested; it is still the only instrument measuring this.
+
+### Links: unchanged for the ELEVENTH run
+
+External **33** — apple.com 28, reddit.com 3 (our own self-posts), appagg.com 2. Internal **1**.
+**Zero third-party referring domains.** Read directly today, not inherited.
+
+An eleventh web search for the domain and the app's full name returns **no page anywhere that
+mentions this site**. The only hits are competitor roundups already logged as inclusion targets
+(`intriq.app`, `getdex.com`) plus the unrelated Weft Studio wardrobe app — which keeps
+corroborating the crowded-brand finding.
+
+### Bing: scheduled re-read, no change, nothing done
+
+Per the 08-18 closure this was a state read, not an investigation. Search Performance
+**0 clicks / 0 impressions** (08 Aug–18 Aug). Site Explorer → Indexed URLs: **"No data
+available."** **Bing has now crawled 0 pages in 17 days** with every testable signal green.
+Closure holds. Next occasional read ~08-26. Nothing submitted, nothing re-investigated.
+
+### Verified this run, not carried forward
+
+- `check-live-urls.sh`: **15/15 return 200**, no redirects. `favicon.ico` 200.
+- iTunes Lookup: `trackName` **`Weft: Personal CRM Journal`** unchanged, **`userRatingCount: 0`**,
+  `averageUserRating: 0`, v1.0.2, released 2026-05-21, current version 2026-08-04,
+  `minimumOsVersion: 26.0`, Free. **Three months, still zero ratings.**
+
+### The 08-22 content decision: HOLD — but the reason has changed
+
+Today was the scheduled reassessment date. **Verdict: still zero new pages.** The reason is no
+longer the 08-21 reason and that matters.
+
+**08-21's reason was "the pages earn nothing worth having."** That is now false — five of nine
+have surfaced, they rotate, and one has matched a genuine category query.
+
+**Today's reason is narrower and more useful:** the constraint the data points at is **rank, not
+inventory.** The two pages carrying real volume sit at **54.5 and 62.2** — page six or seven of
+results — and have produced **zero clicks in four days.** A tenth page would now be indexed within
+a day (discovery is cheap since 08-20) and would land in the same 50-60 band, adding roughly one
+impression and no clicks. Publishing cannot move a ranking constrained by **zero third-party
+links**, which is unchanged for eleven runs.
+
+**The evidence that would flip this** is now specific rather than vague: category queries
+recurring across several days, or any page moving from the 50-60 band toward page 2-3. Today
+produced one instance of the former. **Watch for a second.**
+
+### Shipped
+
+**Nothing to the site.** No page changes, so no IndexNow ping, no sitemap touch, no re-requests,
+and `/support` deliberately left unrequested. Only `seo/` memory changed.
+
+### 🔴 FOUR branches now unpushed
+
+`seo/2026-08-19` (9591970), `seo/2026-08-20` (8102301), `seo/2026-08-21` (6faeb5c) and today's all
+exist **only in the owner's local checkout**. GitHub `main` is still **716d524** — the 08-18 work.
+All four touch `seo/` only, so **production is current and nothing site-facing is at risk**; what
+is at risk is **four days of memory**, including two of the three most informative findings this
+project has produced (natural discovery firing, and today's first non-brand query).
+
+🟢 **Housekeeping cleared:** both stale locks are gone — no `.git/index.lock` and no stranded
+`refs/heads/seo/*.lock`. Reported for seven straight runs before the owner cleared them.
+
+### Next run
+
+1. **Read QUERIES first, before anything else.** The one live question is whether a **second**
+   non-brand query appears. One is an anecdote; two on different days is the signal that flips
+   the content hold.
+2. **Do not read headline position as a verdict.** Enable Average position and read the PAGES
+   breakdown; recompute the counterfactual without `/vs/folk` and `/vs`. It has been 12.36 two
+   days running.
+3. **Check whether Aug 19's 8 impressions held.** If the next two days are back at 1–3, it was a
+   spike. If they hold near 8, the newly-indexed pages are compounding and that is real news.
+4. Check whether the Page indexing report's `Last update` has finally moved off `8/17/26`.
+5. `/support` stays the control. Do not request it.
+6. Crawl Stats recheck for the internal-link fix is due **08-25** (90-day window needs time).
+   Competitor re-verification due **2026-09-10**. Bing next occasional read ~**08-26**.
+
+---
+
 ## 2026-08-21 — The position slide is SOLVED, a day early: it is two pages ranking at ~60, not the site sinking
 
 Three eligible days of impressions now, and the first per-page position read in this project's

@@ -7,7 +7,7 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 
 ---
 
-## Diagnosis (as of 2026-08-18) — discovery is SOLVED; read the top block first
+## Diagnosis (as of 2026-08-22) — discovery is SOLVED; the constraint is RANK. Read the top block first
 
 > **🟢 2026-08-17 — THE DISCOVERY PROBLEM IS SOLVED, AND THE SITEMAP WAS NEVER THE ANSWER.**
 > Indexed pages went **1 → 10 in 24 hours.** All nine URLs filed through **URL Inspection →
@@ -80,6 +80,35 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 > (e) ⚠️ **The Page indexing report's `Last update` did not advance** (still `8/17/26`). Its
 >     numbers are yesterday's, so it contained no information today. Stale ≠ flat.
 
+> **2026-08-22 update — the first non-brand query, and position 16.3 is NOT a decline:**
+> (a) 🟢 **`dex crm alternative` — the FIRST query in this site's history that is not the brand
+>     name or a typo of it.** 1 impression, position **61.0**, no click. Eleven runs logged the
+>     same four brand rows; this is a categorical first, not an incremental one, and it is the
+>     first evidence the `/vs` pages match the *class* of query they were written for.
+>     Drilled in: it matched **`/vs`, the hub — not `/vs/dex`.** Recorded, **not acted on** (n=1).
+>     Reopen targeting only if a category query recurs and again prefers the hub.
+> (b) 🟢 **Aug 19 logged 8 impressions — nearly triple the previous best day of 3** — at average
+>     position **45.3**, i.e. from the deep new pages. Per-page deltas sum to exactly +8 with the
+>     **homepage flat at 96.** Second day ever where 100% of impressions came from newly-indexed
+>     pages. **One day. Aug 18 was 1. Spike, not trend — re-judge in 2–3 days.**
+>     Five of nine pages have now surfaced (`/vs/notion` is new, at position 1.0).
+> (c) 🔴 **109 impr / 3 clicks / 2.8% CTR / position 16.3 is a ROLLING WINDOW, not a decline.**
+>     Decomposition exact for a fourth day: `103 + 8 (Aug 19 in) − 2 (May 19 out) = 109`;
+>     `4 + 0 − 1 = 3`. CTR fell because one click left the numerator while 8 impressions entered
+>     the denominator. **Do not report this as a decline.**
+> (d) 🟢 **Position 16.3 is not the site sinking.** Per-page weight 1789.8 reconstructs the
+>     headline (16.12–16.42 brackets GSC's 16.3). **Counterfactual: strip `/vs/folk` and `/vs`
+>     and the site averages 12.36 — identical to 08-21's 12.36.** The baseline did not move; the
+>     whole step is the two deep pages growing their impression share 2.9% → 8.1%.
+> (e) 🟢 **The 08-21 "honest residual" is resolved as noise.** The homepage read 12.7 → **12.8**.
+>     The drift did not continue; the 08-25 re-read condition is **discharged**.
+> (f) 🔴 **Natural discovery is still one page, once — day 6.** `/support` remains
+>     `URL is unknown to Google`, `Referring page: None detected`. 08-21's narrower statement
+>     stands: **it works but is not sustained.**
+> (g) ⚠️ **The Page indexing report's `Last update` is frozen at `8/17/26` for a THIRD day.**
+>     `Indexed 12 / Not indexed 5` is a stale reading, not a flat one. It says nothing about
+>     today. Do not infer a plateau. Re-judge when `Last update` passes 8/19.
+
 > **Two standing corollaries:**
 > 1. ~~**Request Indexing is the discovery mechanism on this site.**~~ **RETIRED 2026-08-20 —
 >    it was the only path, and it no longer is.** Google now follows internal links from the
@@ -95,8 +124,11 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >    indexed, eligible and served, and effectively invisible. Authority is not an abstraction here;
 >    it is the ~50 positions between where these pages sit and where anyone would see them.
 >
-> ⚠️ **The Page indexing report lags URL Inspection by 2–3 days.** On 08-17 it still read
-> "Indexed 1" while inspection showed ten. Trust inspection; treat the aggregate report as history.
+> ⚠️ ~~**The Page indexing report lags URL Inspection by 2–3 days.**~~ **RETIRED 2026-08-19 —
+> the "2–3 day lag" was assumed, and the report itself contradicts it.** The report prints its own
+> `Last update` date in the top right and shows genuinely dated data, not a stale rendering of a
+> newer truth. **Read that date before comparing its numbers to anything.** It has now been frozen
+> at `8/17/26` for three consecutive days (08-20, 08-21, 08-22).
 >
 > **Correction notice — now three separate false premises, all found the same way.** Each was
 > a blocking negative that got recorded once and copied forward without re-testing.
@@ -181,7 +213,10 @@ The problem was never "Google does not know this site exists." It is:
   `/52-weeks`, `/about`, `/press`. The failure is **total**, not partial. Two causes, both now
   addressed: the sitemap never delivered discovery on Google's side, and internal links were
   broken until the 08-16 deploy. All nine were manually pushed into the priority crawl queue.
-- **A crowded brand name** — position **12 for the site's own name**. Measured on the live
+- **A crowded brand name** — ~~position **12 for the site's own name**~~. ⚠️ **Corrected
+  2026-08-22 at the query level: `weft app` reads position 7.5**, materially better than the
+  site-wide average and better than the homepage's all-query figure. The "12" was a site-wide
+  number read as if it were a brand-query number. The SERP is still crowded — measured on the live
   `weft app` SERP 2026-08-13, and it is worse than "contested": page one is full of **other live
   products called Weft** — `getweft.app` (a wardrobe app, **one TLD from our domain**),
   `letsweft.com` (a Scrumban task manager), Weft.ai (price tracker), Weft: Mind Maps, WEFT FM
@@ -193,7 +228,8 @@ The problem was never "Google does not know this site exists." It is:
   `"getweft.xyz"` query the site already ranks **#1** with a correct AI Overview, so the entity
   is understood; what is missing is volume on qualified terms, which is a content-and-links
   problem rather than a brand-defence one.
-- **No authority** — as of 08-20, **12 indexed pages and still 0 third-party referring domains**
+- **No authority** — as of 08-22, **12 indexed pages and still 0 third-party referring domains
+  for an ELEVENTH consecutive run**
   (33 external links: 28 Apple, 3 our own Reddit self-posts, 2 appagg). Indexing was the
   bottleneck; it no longer is. "Crawled - currently not indexed" is Google saying it saw a page
   and did not think it worth keeping. More pages will not fix that; external signals will.
@@ -213,15 +249,29 @@ The problem was never "Google does not know this site exists." It is:
    Indexing is the discovery mechanism here** — use it deliberately for genuinely new or
    genuinely changed pages.
 5. **🔴 Links and distribution — now the ONLY lever left.** Work `LAUNCH-KIT.md` top-down. Every
-   on-site action an agent can take has been taken. Ten indexed pages with zero third-party links
-   still rank ~12 for their own brand name. Every item is owner-gated; untouched for seven runs.
+   on-site action an agent can take has been taken. **Updated 2026-08-22: twelve indexed pages
+   with zero third-party links rank at 54.5 and 62.2 on the queries they were written for** — the
+   two that carry any volume sit on page six or seven and have produced **zero clicks in four
+   days**. That ~50-position gap is what "no authority" means concretely. Every item is
+   owner-gated; **untouched for eleven runs.**
 6. **Keep existing pages factually correct.** Competitor facts decay fast in this category.
-7. **Content last, and still zero. 🔴 The 08-22 reassessment should resolve to HOLD, and 08-21
-   supplies the reason.** The newly-indexed pages rank at **58.5 and 64.0**. A tenth page would now
-   be discovered and indexed within a day — and would rank at ~60 beside them. **Publishing cannot
-   fix a ranking problem caused by having no external signals.** Page count was never the binding
-   constraint; it is now measurably not the constraint. Resume content only after a real referring
-   domain exists, or after several pages hold positions inside the top ~30.
+7. **Content last, and still zero. 🔴 The 08-22 reassessment RAN and resolved to HOLD — but the
+   reason changed, and the change matters.**
+
+   **08-21's reason was "the pages earn nothing worth having." That is now false.** Five of nine
+   have surfaced, they rotate, and on 08-22 one matched a genuine category query
+   (`dex crm alternative`, position 61) — the first non-brand query in the site's history.
+
+   **The 08-22 reason is narrower and more useful: the constraint is RANK, not INVENTORY.** The
+   two pages carrying volume sit at **54.5 and 62.2** with **zero clicks in four days**. A tenth
+   page would now be indexed within a day and would land in the same 50-60 band, adding roughly
+   one impression and no clicks. **Publishing cannot move a ranking constrained by zero
+   third-party links.**
+
+   🟢 **The flip condition is now SPECIFIC rather than vague** — resume content when either:
+   (a) **category queries recur across several days** (08-22 produced the first instance; watch
+   for a second), or (b) **any page moves out of the 50-60 band toward page 2-3**. A real
+   referring domain also flips it. Absent those, the number stays zero.
    *(Historical reasoning from 08-19/08-20 kept below, since it is what the 08-22 date was set on.)*
 
    **Content last, and still zero — the evidence is improving but is still two days deep.**
