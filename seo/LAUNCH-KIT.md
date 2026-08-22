@@ -115,18 +115,30 @@ page. Default back to naming only changed paths.
 
 > ### ⚠️ Everything below §1 is owner-gated. Read this before wondering why nothing moves.
 >
-> As of 2026-08-22 these items have sat at TODO for **eleven** consecutive runs. That is not neglect —
+> As of 2026-08-23 these items have sat at TODO for **twelve** consecutive runs. That is not neglect —
 > **no scheduled agent run can clear them.** AlternativeTo, SaaSHub and Indie Hackers require
 > *creating an account*; the crm.org correction requires *sending mail as the owner*; Reddit,
 > Show HN and Product Hunt require *posting publicly as the owner*. An automated run is not
 > permitted to do any of those, and should not be.
 >
 > The copy below is written, fact-checked and ready to paste. **The bottleneck is 20 minutes of
-> the owner's time, not more agent work.** As of 2026-08-22 the site side is working — **12 pages
-> indexed, five earning impressions, natural discovery running, and a first non-brand query
-> (`dex crm alternative`)** — and there are still **0 third-party referring domains, eleven runs
-> running.** This queue is the binding constraint on the whole project.
+> the owner's time, not more agent work.** As of 2026-08-23 the site side is working — **12 pages
+> indexed, five earning impressions, and now TWO non-brand category queries
+> (`dex crm alternative`, `folk crm pricing`), each matching the correct page** — and there are
+> still **0 third-party referring domains, twelve runs running.** This queue is the binding constraint on the whole project.
 >
+> 🟢🔴 **08-23 removes the last excuse for waiting: the pages are PROVEN, and still invisible.**
+> For eleven runs it was fair to ask whether the comparison pages were any good. That question is
+> answered. Two category queries have now matched them — `dex crm alternative` → `/vs` (a list
+> query hitting the hub) and `folk crm pricing` → `/vs/folk` (a product query hitting the specific
+> page). **Google is matching them correctly.** Five of nine pages surface; `/vs/notion` matches at
+> position 1.0.
+>
+> And they earned **zero clicks between Aug 11 and Aug 20** — ten straight days — because the two
+> pages carrying volume rank **59.3 and 64.2**. The argument for this queue is therefore no longer
+> a prediction that content will not be enough. **It is a measurement: correct, indexed, accurate
+> pages ranking on page six, because nothing on the internet links to them.**
+
 > 🔴 **08-22 makes the cost concrete, not abstract.** The two pages that carry any impressions
 > rank at **54.5 and 62.2** — page six or seven — and have earned **zero clicks in four days.**
 > The pages are written, indexed, served and correct. They are ~50 positions from being seen, and
@@ -241,9 +253,9 @@ and often earns a mention.
 
 ---
 
-## 3b. Roundup inclusion emails — `TODO` (found 2026-08-17)
+## 3b. Roundup inclusion emails — `TODO` (found 2026-08-17, extended 2026-08-23)
 
-Three live "best personal CRM" roundups that already rank and that periodically refresh their
+Four live "best personal CRM" roundups that already rank and that periodically refresh their
 entries. A mention in any of them is a real third-party link — currently the site has **zero**.
 These are *inclusion* requests, not attempts to outrank the page.
 
@@ -252,6 +264,10 @@ These are *inclusion* requests, not attempts to outrank the page.
   exhaustiveness, which makes inclusion a reasonable ask rather than a favour.
 - **`yourpond.io/blog/best-personal-crm-apps-2026`**
 - **`blablanote.com/blog/best-personal-crm-apps/`**
+- **iGeeksBlog — "Best CRM Apps for iPhone and iPad in 2026"**
+  `igeeksblog.com/best-iphone-crm-apps/` *(found 2026-08-23 during the third-party-mention
+  check — iOS-specific, so a better fit than the generic lists above. Confirm it still lists
+  apps before writing.)*
 
 Draft — keep it short, factual, and easy to say yes to. Send as the owner.
 

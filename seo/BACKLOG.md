@@ -382,6 +382,19 @@ Ordered by value. Move items to `LOG.md` when done.
 - [x] ~~Confirm the IndexNow key file matches what `indexnow.sh` sends.~~ **Verified
       2026-08-15.** `https://getweft.xyz/0325d2ef1f3c51e28992f5b343647609.txt` returns 200 and
       its body is exactly the key the script sends. Mechanism is sound.
+- [x] ~~Re-verify `/vs/notion` claims (flagged un-re-verified by 08-22).~~ **Done 2026-08-23** —
+      `notion.com/pricing` states **Free $0 per member/month** and **Plus $10 per member/month**,
+      identically in the plan card and the full comparison table. The page's `$0 (Free plan) /
+      $10 mo Plus` is **accurate; no edit made.**
+- [ ] **Residual, do not resolve by guessing: Notion's annual-vs-monthly toggle.** The pricing
+      page carries "Save up to 20% with yearly", and the served HTML does not disambiguate
+      whether the displayed $10 is the annual-billed or monthly-billed rate (Notion's monthly
+      rate is commonly quoted higher). Our page matches Notion's own headline figure, which is
+      the defensible position. **Same ambiguity class as the Dex price 08-22 handled the same
+      way.** Resolve only with a source that states the billing period outright.
+- [x] ~~Re-confirm App Store rating count.~~ **Done 2026-08-23** — iTunes Lookup returns
+      `userRatingCount: 0`, `averageUserRating: 0`, v1.0.2, `minimumOsVersion: 26.0`. **Zero
+      ratings at ~3.5 months.**
 - [ ] Competitor re-verification is due every ~30 days. Next: **2026-09-10**.
       Watch specifically: Mesh pricing (post-Automattic, likely to move), Dex annual pricing
       ambiguity, Folk tier renames. All four re-verified 2026-08-12; next due **2026-09-11**.
@@ -411,6 +424,15 @@ Ordered by value. Move items to `LOG.md` when done.
       alternates for every URL.
 
 ## Process — read this before running again
+
+- [x] ~~**Never write scratch files to bare `/tmp`.**~~ **Learned the hard way 2026-08-23.**
+      `/tmp/entry.md` still existed from the **08-22** run, owned by a different uid, so
+      `cat > /tmp/entry.md` failed with `Permission denied` — and the Python step that followed
+      read the path anyway and spliced **yesterday's LOG entry into the log a second time.**
+      Caught by `grep -c '^## 2026-08-22'` returning 2, reverted with `git checkout --`, redone
+      under `.scratch/` inside the clone. **The sandbox reuses `/tmp` across runs with a
+      different uid.** Write scratch inside your own clone, and check the write succeeded before
+      consuming the file — a failed redirect does not stop the next command.
 
 **2026-08-17 changed it again, and this time in the numbers.** Indexed pages went **1 → 10**.
 The "pause the daily run" recommendation from 08-15 stays **withdrawn** — the next three runs have
@@ -476,6 +498,22 @@ pages holding positions inside the top ~30* — not a page count and not a calen
 do on-site moves that. The honest recommendation from 08-15 is worth revisiting: with every
 on-site lever spent and every remaining item owner-gated, a **daily** agent run now mostly
 produces measurement. A twice-weekly cadence would lose little until a link lands.
+
+## Open instrument watch
+
+- [ ] **Page indexing `Last update` has been frozen at `8/17/26` for four consecutive days**
+      (08-20, 08-21, 08-22, 08-23) while `Indexed 12 / Not indexed 5` stays put. Per the 08-19
+      rule this is a **stale** reading, not a flat one, and must not be read as a plateau.
+      **If it has still not moved on 2026-08-25, treat the freeze itself as the anomaly** and
+      check whether the report is genuinely stuck rather than the site.
+- [ ] **`/support` remains the natural-discovery control — do not request indexing on it.**
+      Day 7 (2026-08-23): still "URL is unknown to Google", no referring sitemap, **referring
+      page none detected**. Natural discovery fired exactly once (`/feature-requests`, 08-20)
+      and has not fired since.
+- [ ] **Watch for a third non-brand query.** Two now exist and both matched the right page
+      (`dex crm alternative` → `/vs`, `folk crm pricing` → `/vs/folk`). A third — especially any
+      landing above position 40 — would be the first evidence that **rank**, not just matching,
+      is moving. The 08-22 hub-targeting worry is **closed**; reopen only on a genuine mismatch.
 
 ## Competitive watch
 

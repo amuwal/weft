@@ -4,6 +4,202 @@ Newest entries at the top. One entry per run. Be specific and be honest about fl
 
 ---
 
+## 2026-08-23 — 🟢 THE SECOND NON-BRAND QUERY ARRIVED, and it matched the right page
+
+The 08-22 run set one condition for its own reversal: *"One is an anecdote; two on different days
+is the signal."* Two arrived. And the follow-up question that run left open — whether the `/vs`
+hub systematically steals traffic from the specific comparison pages — came back **no**, cleanly.
+
+### 🟢 `folk crm pricing` — second non-brand query, and it matched `/vs/folk`, not the hub
+
+QUERIES, 90 days, six rows (was five):
+
+| Query | Clicks | Impr | Position |
+|---|---|---|---|
+| weft app | 0 | 15 | 7.5 |
+| w0yft | 0 | 7 | 79.6 |
+| dex crm alternative | 0 | 1 | 61.0 |
+| **`folk crm pricing`** | **0** | **1** | **74.0** |
+| welft | 0 | 1 | 77.0 |
+| weft | 0 | 1 | 99.0 |
+
+`dex crm alternative` persists in the window and **`folk crm pricing` is new**. That is two
+distinct category queries with commercial intent, surfacing on different days, after eleven
+consecutive runs of nothing but the brand name and typos of it.
+
+**🟢 The hub-targeting question from 08-22 is ANSWERED and CLOSED.** Query filter → PAGES returns
+exactly one row: **`https://getweft.xyz/vs/folk`, 1 impression, position 74.0.** The specific
+page, not the hub.
+
+The 08-22 reopening condition was *"if a category query recurs and again prefers the hub,
+investigate targeting."* It did not. The two cases differ in a way that makes sense:
+
+- `dex crm alternative` → `/vs` (the hub). An "alternatives" query wants a *list*.
+- `folk crm pricing` → `/vs/folk` (the specific page). A "pricing" query wants *one product*.
+
+**Google is matching these sensibly.** There is no targeting defect. Do not reopen this thread
+without a genuinely mismatched query.
+
+### 🔴 Aug 19's spike did NOT hold — it was a spike, as suspected
+
+DAYS, window now ends **Aug 20** (advanced one day):
+
+| Day | Clicks | Impr | Position |
+|---|---|---|---|
+| **Aug 20** | 0 | **3** | 70.7 |
+| Aug 19 | 0 | 8 | 45.3 |
+| Aug 18 | 0 | 1 | 64.0 |
+| Aug 17 | 0 | 3 | 41.0 |
+| Aug 16 | 0 | 3 | 37.0 |
+| Aug 15 | 0 | 1 | 2.0 |
+| Aug 14 | 0 | 1 | 7.0 |
+| Aug 13 | 0 | 0 | — |
+| Aug 12 | 0 | 2 | 1.0 |
+| Aug 11 | 0 | 0 | — |
+
+08-22 asked: *"Re-judge with 2-3 more days."* One day is in, and it is **3, not 8**. Aug 19 was a
+one-day spike, in line with Aug 16 and Aug 17. **The underlying daily level is 1-3 impressions.**
+Report it that way; do not carry Aug 19 forward as a new baseline. Aug 21 lands next run and
+settles it.
+
+Aug 20's position of **70.7** does say the 3 came from the deep pages, not the homepage — so the
+newly-indexed pages are producing steadily, just at a very small size.
+
+### 🟡 Headline 112 / 3 / 2.7% / 17.8 — decomposed exactly, for the fifth consecutive day
+
+Window moved May 20–Aug 19 → **May 21–Aug 20**:
+
+```
+impressions: 109 + 3 (Aug 20 enters) - 0 (May 20 ages off) = 112  ✓
+clicks:        3 + 0                 - 0                   =   3  ✓
+CTR:         3/112 = 2.68% ≈ 2.7%                                 ✓
+```
+
+Per-page read:
+
+| Page | Clicks | Impr | Position |
+|---|---|---|---|
+| `/` | 3 | 96 | **12.8** |
+| `/vs` | 0 | 6 | 59.3 |
+| `/vs/folk` | 0 | 6 | 64.2 |
+| `/?lang=ja` | 0 | 2 | 5.0 |
+| `/52-weeks` | 0 | 2 | 7.0 |
+| `/vs/notion` | 0 | 1 | 1.0 |
+| `/vs/clay` | 0 | 1 | 7.0 |
+
+Reconstruction: position-weight **2001.8** over 114 rows = **17.56**, over the stated 112 =
+**17.87**. GSC reports **17.8** — bracketed, as on 08-21 and 08-22. (Rows-sum-exceeds-total gap
+is +2, unchanged.)
+
+**Counterfactual: strip `/vs` and `/vs/folk` and the site averages 12.36 — identical to 08-21 and
+08-22, three days running.** The homepage reads **12.8**, same as yesterday. The site's own
+baseline has not moved at all; the 16.3 → 17.8 step is entirely the two deep pages growing their
+share (now **10.5% of impressions carrying 37.0% of position weight**, was 8.1% / 29.6%).
+
+**Clicks 5 → 4 → 3 is also the window, not a decline** — those are old clicks ageing off the back.
+Stated plainly: **every day from Aug 11 to Aug 20 logged zero clicks.** The site has not earned a
+new click in at least ten days. That is the honest headline, and today's good news does not
+change it.
+
+### 🟡 Page indexing: `Indexed 12 / Not indexed 5`, `Last update` STILL 8/17/26 — fourth day frozen
+
+Applying the 08-19 rule (read the date before comparing the numbers): **this is a stale reading and
+contains no information about today.** Do not infer a plateau. It has now been frozen four
+consecutive days, which is itself worth watching — if it has not moved by 08-25, treat that as an
+anomaly to investigate rather than a data point to read.
+
+### 🔴 Natural discovery: still one page, once — day 7
+
+Control `/support`, one URL per round trip, header verified against the screenshot:
+
+| Field | Value |
+|---|---|
+| Verdict | **URL is not on Google** — "URL is unknown to Google" |
+| Referring sitemaps | None detected |
+| Referring page | **None detected** |
+| Last crawl | N/A |
+
+Seven days after the root-absolute internal-link deploy, and three days after `/feature-requests`
+was discovered naturally with the homepage named as its referrer, `/support` is still not known to
+Google at all. **The 08-21 verdict holds: natural discovery fired once and stalled.** Keep
+`/support` unrequested — it is the only instrument measuring this.
+
+### 🔴 Links: 33 external / 3 domains / 1 internal — TWELFTH consecutive run unchanged
+
+apple.com 28, reddit.com 3 (our own self-posts), appagg.com 2. **Zero third-party referring
+domains, twelve runs running.** A ninth WebSearch for the domain and the full product name returns
+nothing that mentions it; the search again surfaced *Weft Studio* (`id6759333048`, the wardrobe
+app), corroborating the crowded-brand finding.
+
+### Competitor facts — the `/vs/notion` flag is cleared
+
+08-22 shipped corrections but left `/vs/notion` explicitly un-re-verified. Checked today against
+`notion.com/pricing`:
+
+- Page claims **"$0 (Free plan) / $10 mo Plus"**.
+- Notion's own pricing page: **Free $0 per member/month**; **Plus $10 per member/month**, stated
+  identically in the plan card and in the full comparison table.
+
+**The claim is accurate as written — no change needed.** One residual, recorded rather than
+guessed at: the page carries a "Save up to 20% with yearly" toggle, and the fetched HTML does not
+disambiguate whether $10 is the annual-billed or the monthly-billed rate. Our page matches
+Notion's own headline figure, which is the defensible position. Same ambiguity class as the Dex
+price that 08-22 handled the same way. Logged in BACKLOG, not resolved by invention.
+
+**Live site re-checked directly**, because corrections are worthless if they sit unpushed:
+`/vs/clay` and `/vs/folk` both return 200, both serve **Mesh**, `/vs/folk` serves **$288/year**,
+and no `Mac-first` remains. The only `clay.earth` string on the live page is inside the sentence
+explaining the rename — a mention, not a hyperlink; `me.sh` is the outbound link. **Production is
+factually correct and the 08-22 corrections are genuinely deployed.**
+
+### Methodology note — a stale scratch file nearly corrupted this log
+
+Writing this entry via `/tmp/entry.md` failed with `Permission denied`: **a file of that name was
+left behind by the 08-22 run, owned by a different uid.** The shell redirect failed, but the
+Python step that followed read the path anyway and inserted **yesterday's entry a second time**.
+Caught by diffing the result (`grep -c '^## 2026-08-22'` returned 2), reverted with
+`git checkout --`, and redone under `.scratch/` inside the clone.
+
+**Rule for future runs: never write scratch files to bare `/tmp`; the sandbox reuses it across
+runs with a different uid. Use a path inside your own clone, and check the exit status of the
+write before consuming the file.**
+
+### Shipped
+
+**Nothing to the site.** No page changes, therefore no IndexNow ping, no sitemap touch, no
+re-requests. `/support` deliberately left unrequested. Only `seo/` memory changed.
+
+### 🔴 The content hold stays — but its reason has now inverted, and this is the run's real finding
+
+For eleven runs the honest position was *"we do not know whether the `/vs` pages have merit."*
+**That question is now answered: they work.** Two category queries, two correct page matches, five
+of nine pages surfacing, `/vs/notion` matching at position 1.0. The pages are indexed, served,
+correctly targeted and factually accurate.
+
+**And they have produced zero clicks in ten days**, because the two that carry any volume sit at
+**59.3 and 64.2** — page six or seven.
+
+So the hold is no longer *"the inventory might be wrong."* It is *"the inventory is demonstrably
+right and still invisible."* A tenth page would be indexed within a day, would match its query
+correctly, would land at 60-75, and would add roughly one impression and no clicks. **Publishing
+cannot fix a rank constrained by zero referring domains.** This is a stronger argument for the
+launch queue than any previous run has been able to make, because it is no longer a prediction —
+it is a measurement.
+
+### Next run
+
+1. **Check Aug 21 in DAYS.** A second reading at 1-3 confirms Aug 19 was noise; anything near 8
+   reopens it.
+2. **Check QUERIES for a third non-brand query.** Two is a pattern; three, with any of them above
+   position 40, would be the first sign rank is moving.
+3. **Check whether `Last update` on Page indexing finally moves off 8/17/26** (frozen four days).
+4. `/support` stays the control. Do not request it.
+5. Crawl Stats recheck for the internal-link fix is due **08-25**. Bing next occasional read
+   ~**08-26**. Competitor re-verification due **2026-09-10**.
+6. **Five branches now unpushed** — see below. This is the standing risk to the project's memory.
+
+---
+
 ## 2026-08-22 — 🟢 FIRST NON-BRAND QUERY IN THE SITE'S HISTORY, and the best day ever recorded
 
 Eleven runs of "100% brand terms and typos, zero generic" ended today. Two genuine firsts, both

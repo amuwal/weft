@@ -26,6 +26,13 @@
    ```
 
 
+0b. **Write scratch files inside your own clone, never to bare `/tmp`.** Added 2026-08-23.
+   `/tmp` persists between runs with a **different uid**, so `cat > /tmp/foo.md` can fail with
+   `Permission denied` while a later step happily reads the *previous run's* file of that name.
+   This spliced yesterday's LOG entry into `LOG.md` a second time before it was caught. Use
+   `<clone>/.scratch/`, and verify the write landed (`head -1`) before consuming it — a failed
+   redirect does not halt the commands after it.
+
 1. **Read GSC first — it is the ground truth.** Through the owner's logged-in Chrome
    (`mcp__claude-in-chrome__*`, load via ToolSearch). **The property lives under the SECOND
    Google account: use `/u/1/` in every URL.** `/u/0/` returns "you do not have access" and has
