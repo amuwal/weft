@@ -612,7 +612,7 @@
         "submitSending": "Sending…",
         "submitSent": "Sent — thank you",
         "submitFailed": "Didn't send — try email instead",
-        "footer": "Or read the longer <a href=\"index.html#not\" style=\"color: var(--sage); border-bottom: 1px solid var(--sage-soft);\">non-goals</a> first — a short list of things Weft has chosen not to be.",
+        "footer": "Or read the longer <a href=\"/#not\" style=\"color: var(--sage); border-bottom: 1px solid var(--sage-soft);\">non-goals</a> first — a short list of things Weft has chosen not to be.",
         "subjectValue": "Weft — feature request",
         "fromName": "Weft feature-request form"
       }

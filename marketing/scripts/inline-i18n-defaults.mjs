@@ -25,7 +25,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 
 const PAGES = [
-  'index.html',
+  'home.html',
   'about.html',
   'feedback.html',
   'support.html',

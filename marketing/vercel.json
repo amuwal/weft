@@ -5,16 +5,24 @@
     {
       "source": "/",
       "has": [
-        { "type": "header", "key": "Accept", "value": ".*text/markdown.*" }
+        { "type": "header", "key": "accept", "value": "(.*)text/markdown(.*)" }
       ],
       "destination": "/index.md"
     },
     {
+      "source": "/",
+      "destination": "/home"
+    },
+    {
       "source": "/developers",
       "has": [
-        { "type": "header", "key": "Accept", "value": ".*text/markdown.*" }
+        { "type": "header", "key": "accept", "value": "(.*)text/markdown(.*)" }
       ],
       "destination": "/developers.md"
+    },
+    {
+      "source": "/developers",
+      "destination": "/developer-resources"
     },
     { "source": "/favicon.ico", "destination": "/assets/favicon.ico" }
   ],

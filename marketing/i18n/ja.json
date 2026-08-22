@@ -632,7 +632,7 @@
         "submitSending": "送信中…",
         "submitSent": "送信しました — ありがとう",
         "submitFailed": "送信できませんでした — メールでお願いします",
-        "footer": "または、より長い<a href=\"index.html#not\" style=\"color: var(--sage); border-bottom: 1px solid var(--sage-soft);\">目指さないもの</a>を先にどうぞ — Weftが「ならない」と決めたものの短いリストです。",
+        "footer": "または、より長い<a href=\"/#not\" style=\"color: var(--sage); border-bottom: 1px solid var(--sage-soft);\">目指さないもの</a>を先にどうぞ — Weftが「ならない」と決めたものの短いリストです。",
         "subjectValue": "Weft — 機能リクエスト",
         "fromName": "Weft 機能リクエストフォーム"
       }
