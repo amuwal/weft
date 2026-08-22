@@ -8,6 +8,8 @@
   <meta name="description" content="A quiet, private personal CRM for iOS. Remember the 5–25 people who matter most — on-device, no cloud, no AI, no streaks." data-i18n-attr="content:pages.index.description" />
 
   <link rel="canonical" href="https://getweft.xyz/" />
+  <link rel="alternate" type="text/markdown" href="https://getweft.xyz/" title="Weft markdown representation" />
+  <link rel="alternate" type="text/plain" href="https://getweft.xyz/llms.txt" title="Weft agent reference" />
   <link rel="alternate" hreflang="en" href="https://getweft.xyz/" />
   <link rel="alternate" hreflang="ja" href="https://getweft.xyz/?lang=ja" />
   <link rel="alternate" hreflang="x-default" href="https://getweft.xyz/" />
@@ -66,9 +68,28 @@
         "@type": "Organization",
         "@id": "https://getweft.xyz/#organization",
         "name": "Weft",
+        "alternateName": ["Weft Personal CRM", "Weft iOS app"],
+        "description": "Weft is a private, on-device personal CRM for iPhone, made by an independent developer in Tokyo.",
         "url": "https://getweft.xyz/",
         "logo": "https://getweft.xyz/assets/favicon-512.png",
+        "image": "https://getweft.xyz/assets/og-image.png",
         "email": "hello@getweft.xyz",
+        "sameAs": [
+          "https://github.com/amuwal/weft",
+          "https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "hello@getweft.xyz",
+          "url": "https://getweft.xyz/support",
+          "availableLanguage": ["English", "Japanese"]
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Tokyo",
+          "addressCountry": "JP"
+        },
         "foundingLocation": {
           "@type": "Place",
           "name": "Tokyo, Japan"
@@ -117,6 +138,12 @@
         ],
         "keywords": "personal CRM, iOS, stay in touch, friends, family, inner circle, journal, relationships, contacts, memory, Dex alternative, Clay alternative, Folk CRM alternative, calm technology, on-device, private notebook",
         "url": "https://getweft.xyz/",
+        "downloadUrl": "https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864",
+        "installUrl": "https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864",
+        "sameAs": [
+          "https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864",
+          "https://github.com/amuwal/weft"
+        ],
         "image": "https://getweft.xyz/assets/og-image.png",
         "publisher": { "@id": "https://getweft.xyz/#organization" },
         "creator": { "@id": "https://getweft.xyz/#author" },
@@ -1038,6 +1065,7 @@
           <li><a href="/privacy" data-i18n="footer.links.privacy">Privacy</a></li>
           <li><a href="/terms" data-i18n="footer.links.terms">Terms</a></li>
           <li><a href="/press">Press kit</a></li>
+          <li><a href="/developers">Developer resources</a></li>
         </ul>
       </div>
     </div>

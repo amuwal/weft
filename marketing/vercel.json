@@ -2,6 +2,20 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        { "type": "header", "key": "Accept", "value": ".*text/markdown.*" }
+      ],
+      "destination": "/index.md"
+    },
+    {
+      "source": "/developers",
+      "has": [
+        { "type": "header", "key": "Accept", "value": ".*text/markdown.*" }
+      ],
+      "destination": "/developers.md"
+    },
     { "source": "/favicon.ico", "destination": "/assets/favicon.ico" }
   ],
   "headers": [
@@ -10,7 +24,20 @@
       "headers": [
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "interest-cohort=()" }
+        { "key": "Permissions-Policy", "value": "interest-cohort=()" },
+        { "key": "Vary", "value": "Accept, Accept-Encoding" }
+      ]
+    },
+    {
+      "source": "/index.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/developers.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
       ]
     },
     {
