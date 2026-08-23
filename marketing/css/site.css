@@ -947,7 +947,7 @@ html:not([data-i18n-booted]) [data-i18n].brand-text {
 @media (max-width: 720px) {
   .negation-list { grid-template-columns: 1fr; gap: 28px; }
 }
-.negation-item h4 {
+.negation-item h3 {
   font-family: var(--serif);
   font-size: 22px;
   letter-spacing: -0.02em;
@@ -955,7 +955,7 @@ html:not([data-i18n-booted]) [data-i18n].brand-text {
   position: relative;
   padding-left: 24px;
 }
-.negation-item h4::before {
+.negation-item h3::before {
   content: "—";
   position: absolute;
   left: 0;
@@ -1013,7 +1013,7 @@ html:not([data-i18n-booted]) [data-i18n].brand-text {
   margin-bottom: 6px;
 }
 .feature-icon svg { width: 20px; height: 20px; }
-.feature h4 {
+.feature h3 {
   font-family: var(--serif);
   font-size: 20px;
   letter-spacing: -0.015em;
@@ -1322,7 +1322,8 @@ footer {
   line-height: 1.5;
   max-width: 28ch;
 }
-.foot-col h5 {
+.foot-col h5,
+.foot-col .foot-heading {
   font-family: var(--rounded);
   font-size: 12px;
   text-transform: uppercase;

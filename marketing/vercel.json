@@ -13,17 +13,6 @@
       "source": "/",
       "destination": "/home"
     },
-    {
-      "source": "/developers",
-      "has": [
-        { "type": "header", "key": "accept", "value": "text/markdown" }
-      ],
-      "destination": "/developers.md"
-    },
-    {
-      "source": "/developers",
-      "destination": "/developer-resources"
-    },
     { "source": "/favicon.ico", "destination": "/assets/favicon.ico" }
   ],
   "headers": [
@@ -43,7 +32,13 @@
       ]
     },
     {
-      "source": "/developers.md",
+      "source": "/",
+      "headers": [
+        { "key": "Link", "value": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </homepage.md>; rel=\"alternate\"; type=\"text/markdown\"" }
+      ]
+    },
+    {
+      "source": "/404",
       "headers": [
         { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
       ]
