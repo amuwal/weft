@@ -1,4 +1,5 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
@@ -14,6 +15,18 @@
       "destination": "/home"
     },
     { "source": "/favicon.ico", "destination": "/assets/favicon.ico" }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    {
+      "src": "/(.*)",
+      "status": 404,
+      "dest": "/404.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Cache-Control": "public, max-age=0, must-revalidate"
+      }
+    }
   ],
   "headers": [
     {
@@ -35,12 +48,6 @@
       "source": "/",
       "headers": [
         { "key": "Link", "value": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </homepage.md>; rel=\"alternate\"; type=\"text/markdown\"" }
-      ]
-    },
-    {
-      "source": "/404",
-      "headers": [
-        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
       ]
     },
     {
