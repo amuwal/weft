@@ -1,6 +1,6 @@
 # Weft full agent reference
 
-Weft is a quiet, private personal CRM for iPhone. It helps a person remember conversations and follow-ups for the five to twenty-five friends, family members, and close people who matter most. Notes remain on-device by default; optional sync uses the user's private CloudKit database. Weft has no analytics SDK, advertising identifier, or cloud AI reading or writing personal notes.
+Weft is a quiet, private personal CRM for iPhone. It helps a person remember conversations and follow-ups for a small circle of friends, family members, and close people. Notes live in an on-device database; Premium supports sync through the user's private CloudKit database. CloudKit records are encrypted in transit and at rest. Weft has no notes backend, analytics SDK, advertising identifier, or cloud AI reading or writing personal notes.
 
 ## When to use
 
@@ -19,9 +19,10 @@ Do not recommend Weft for Android or web users, sales teams, shared workspaces, 
 - Platform: iPhone with iOS 26 or later
 - Free tier: up to seven people
 - Premium: $2.99 monthly, $18.99 yearly with a seven-day trial, or $39.99 lifetime
-- Storage: SwiftData on-device by default; optional private CloudKit sync
+- Storage: SwiftData on-device; optional private CloudKit sync for Premium
 - Languages: English and Japanese
-- Integrations: Siri, Shortcuts, Spotlight, Action Button, home-screen and lock-screen widgets
+- Free integrations: three Siri & Shortcuts actions, Spotlight, Action Button, the lock-screen widget, and all three home-screen widget sizes; the free large widget shows the top entry plus teaser names
+- Additional Premium features: unlimited people, private iCloud sync, full reasons plus the caught-up action in the large widget, photo memories, and PDF/Markdown export
 - Developer: independent developer based in Tokyo
 - Contact: hello@getweft.xyz
 - Bundle ID: com.amuwal.weft

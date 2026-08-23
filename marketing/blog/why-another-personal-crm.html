@@ -45,7 +45,7 @@
         "headline": "Why I Built Another Personal CRM (and What's Wrong with the Existing Ones)",
         "description": "An essay about what the personal CRM category gets wrong, and why a quieter alternative was worth building.",
         "datePublished": "2026-05-16",
-        "dateModified": "2026-05-16",
+        "dateModified": "2026-08-24",
         "wordCount": 1900,
         "articleSection": "Personal CRM",
         "keywords": "personal CRM, indie iOS, calm technology, Dex, Clay, Folk, small circle, journal app",
@@ -154,13 +154,13 @@
 
       <p>The decisions were almost all negative-space decisions — what to leave out — and the product is shaped by them.</p>
 
-      <p><strong>The people cap is 25, on the Premium tier.</strong> Most users will sit around 12–18. There is no way to bulk-import contacts. You add people one at a time, and the friction is on purpose: it forces you to be honest about who actually belongs in this small private list. If you have hundreds of contacts you want to remember, Weft is the wrong tool. Buy Dex.</p>
+      <p><strong>The product is designed around a small circle.</strong> The free tier supports seven people and Premium supports unlimited people. There is no contact import: you add people one at a time, and that friction is intentional. If your real goal is to enrich and manage hundreds of professional contacts, Weft is still the wrong tool; use Dex.</p>
 
-      <p><strong>The vocabulary is journal vocabulary.</strong> Notes, threads, rhythm. There is no "stage." There is no "engagement score." The Today screen, which surfaces 0–3 people each morning, uses language like "It's been a few weeks" — never "OVERDUE." I went through the codebase before launch and banned the words <em>track, manage, ping, engagement, streak, optimize, nudge (as a verb)</em>. If a string ever slips into the UI containing one of those words, the linter catches it.</p>
+      <p><strong>The vocabulary is journal vocabulary.</strong> Notes, threads, rhythm. There is no "stage" or "engagement score." Today keeps a short ranked list based on due threads, birthdays, and relationship rhythm, using language like "It's been a few weeks" rather than "OVERDUE." An optional generic daily reminder can run locally at the hour you choose, without streaks or guilt.</p>
 
-      <p><strong>There is no AI.</strong> No LLM, no auto-summary, no "write a follow-up message for you." A future version may quietly use on-device Apple Intelligence for something tiny — but never cloud AI, and never to write notes for you. The whole premise of the product is that <em>you</em> are the one doing the remembering.</p>
+      <p><strong>There is no cloud AI.</strong> No cloud LLM reads or writes notes, and there is no auto-summary or "write a follow-up message for you." The whole premise of the product is that <em>you</em> are the one doing the remembering.</p>
 
-      <p><strong>The data lives on your phone.</strong> SwiftData store, fully local by default. If you opt into iCloud sync, your notes go to Apple's end-to-end-encrypted CloudKit private database, where even Apple can't read them. There is no Weft server. There is no analytics SDK. There is no third-party telemetry. The day I add one of those things, the product has stopped being the product.</p>
+      <p><strong>The data starts in an on-device database.</strong> Weft uses a local SwiftData store. When Premium iCloud sync is enabled in Weft, synced records use the user's private CloudKit database; Apple encrypts those records in transit and at rest. Weft has no notes backend and cannot access private CloudKit records. There is no analytics SDK or third-party telemetry.</p>
 
       <p><strong>It costs $18.99 a year — or $39.99 once, forever</strong>, or free for up to seven people forever. The networker CRMs charge $120–$200/year because they're priced for sales reps with expense accounts. Most personal CRM users are paying out of pocket. The pricing should reflect that.</p>
 
@@ -182,7 +182,7 @@
 
       <p>If you're a founder building a Rolodex of thousands of LinkedIn connections, you should buy <a href="/vs/dex">Dex</a> instead. If you want AI to summarize emails for you, you should buy <a href="/vs/clay">Clay</a>. If you're running outbound sales for an agency, you want <a href="/vs/folk">Folk CRM</a>. These are good products for the people they're for. They were just not for me.</p>
 
-      <p>If you decide to try Weft: free up to seven people, forever. No account, no card, no email. The dog's name was probably Milo.</p>
+      <p>If you decide to try Weft: free up to seven people, forever. No Weft account, no card, no email. The dog's name was probably Milo.</p>
 
       <div class="doc-callout" style="margin-top:36px;">
         <p><strong>Try Weft.</strong> A quiet personal CRM for iOS 26. Free for up to 7 people. <a href="/#download">Get it on the App Store →</a></p>

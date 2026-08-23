@@ -75,7 +75,7 @@
       {
         "@type": "Question",
         "name": "I lost my notes. Can you recover them?",
-        "acceptedAnswer": { "@type": "Answer", "text": "If iCloud sync was enabled, reinstall Weft on any device signed into the same Apple ID — your data syncs back automatically. If sync was off and you deleted the app, the local data is gone. Weft is on-device by design; nothing ever leaves your iCloud, so we never had a copy to recover." }
+        "acceptedAnswer": { "@type": "Answer", "text": "If iCloud sync was enabled, reinstall Weft on a device signed into the same Apple ID and enable sync in Weft. If sync was off when the app was deleted, the local data is gone. Weft has no notes backend, so we do not have a copy to recover." }
       },
       {
         "@type": "Question",
@@ -90,7 +90,7 @@
       {
         "@type": "Question",
         "name": "Does Weft work on Android or the web?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Weft is iOS-only and uses native Apple frameworks (SwiftData, CloudKit, WidgetKit) end to end. There are no plans to ship Android or web." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Weft is iOS-only and uses native Apple frameworks throughout (SwiftData, CloudKit, WidgetKit). There are no plans to ship Android or web." }
       },
       {
         "@type": "Question",
@@ -156,7 +156,7 @@
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
             </span>
           </summary>
-          <div class="faq-a" data-i18n="pages.support.faq.lost.a" data-i18n-html>If iCloud sync was enabled, reinstall Weft on any device signed into the same Apple ID — your data syncs back automatically. If sync was off and you deleted the app, the local data is gone. Weft is on-device by design; nothing ever leaves your iCloud, so we never had a copy to recover.</div>
+          <div class="faq-a" data-i18n="pages.support.faq.lost.a" data-i18n-html>If iCloud sync was enabled, reinstall Weft on a device signed into the same Apple ID and enable sync in Weft. If sync was off when the app was deleted, the local data is gone. Weft has no notes backend, so we do not have a copy to recover.</div>
         </details>
 
         <details class="faq-item">
@@ -186,7 +186,7 @@
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
             </span>
           </summary>
-          <div class="faq-a" data-i18n="pages.support.faq.sync.a" data-i18n-html>Three things to check, in order: (1) the same Apple ID is signed in on every device; (2) iCloud Drive is on in iOS Settings → your name → iCloud; (3) inside Weft, Settings → iCloud sync is enabled. Sync requires Premium. After flipping any of these, relaunch Weft once.</div>
+          <div class="faq-a" data-i18n="pages.support.faq.sync.a" data-i18n-html>Check that every device is signed in to iCloud with the same Apple ID, that Weft Premium is active, and that Settings → iCloud sync is enabled inside Weft. After changing the setting or Premium status, relaunch Weft once.</div>
         </details>
 
         <details class="faq-item">
@@ -196,7 +196,7 @@
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
             </span>
           </summary>
-          <div class="faq-a" data-i18n="pages.support.faq.platforms.a" data-i18n-html>No. Weft is iOS-only and uses native Apple frameworks (SwiftData, CloudKit, WidgetKit) end to end. There are no plans for Android or web. If you switch platforms, you can export your data from <strong>Settings → Export PDF or Markdown</strong>.</div>
+          <div class="faq-a" data-i18n="pages.support.faq.platforms.a" data-i18n-html>No. Weft is iOS-only and uses native Apple frameworks throughout (SwiftData, CloudKit, WidgetKit). There are no plans for Android or web. With Premium, you can export before switching from <strong>Settings → Export PDF or Markdown</strong>.</div>
         </details>
 
         <details class="faq-item">
@@ -206,7 +206,7 @@
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
             </span>
           </summary>
-          <div class="faq-a" data-i18n="pages.support.faq.privacy.a" data-i18n-html>None on our servers. Your notes live on your device and in your iCloud, never in our infrastructure. We have no analytics, no telemetry, no third-party SDKs. The full breakdown is in our <a href="/privacy">privacy policy</a>.</div>
+          <div class="faq-a" data-i18n="pages.support.faq.privacy.a" data-i18n-html>Weft collects no app usage analytics. Notes live in an on-device database; if private iCloud sync is enabled, synced records use your private CloudKit database and never enter a Weft-operated notes backend. We have no telemetry or third-party SDKs. The full breakdown is in our <a href="/privacy">privacy policy</a>.</div>
         </details>
 
         <details class="faq-item">

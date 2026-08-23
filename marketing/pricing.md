@@ -2,25 +2,25 @@
 title: Weft pricing
 description: Current Weft free and Premium pricing for iPhone.
 canonical: https://getweft.xyz/pricing.md
-updated: 2026-08-23
+updated: 2026-08-24
 currency: USD
 ---
 
 # Weft pricing
 
-Prices are current as of August 23, 2026. Purchases are made through Apple's App Store.
+Prices are current as of August 24, 2026. Purchases are made through Apple's App Store.
 
 ## Free
 
 - Price: $0
 - People: up to seven
 - Duration: forever
-- Includes notes, threads, the Today view, and a lock-screen widget
+- Includes notes, threads, the Today view, three Siri & Shortcuts actions, the lock-screen widget, and all three home-screen widget sizes; the large widget shows the top entry plus teaser names
 
 ## Premium monthly
 
 - Price: $2.99 USD per month
-- Includes unlimited people, optional private iCloud sync, widgets, photo memories, Apple Shortcuts, and PDF and Markdown export
+- Includes unlimited people, private iCloud sync, full reasons plus the caught-up action in the large widget, photo memories, and PDF and Markdown export
 
 ## Premium yearly
 

@@ -84,14 +84,14 @@
     <div class="doc-body">
 
       <h2>The 50-word pitch</h2>
-      <p>Weft is a calm personal CRM for iOS 26, made by one developer in Tokyo. Capped at 25 people by design — built for the small circle (friends, family, inner circle), not the networker's Rolodex. On-device by default, no AI, no streaks. Free for 7 people, $18.99/year Premium or $39.99 lifetime.</p>
+      <p>Weft is a calm personal CRM for iOS 26, made by one developer in Tokyo. Built for a small circle — friends, family, inner circle — rather than the networker's Rolodex. Local-first, no cloud AI, no streaks. Free for 7 people; Premium supports unlimited people at $18.99/year or $39.99 lifetime.</p>
 
       <h2>The 200-word pitch</h2>
-      <p>Weft (getweft.xyz) is a personal CRM that does the opposite of every other personal CRM on the market. Where Dex and Clay are built for networkers managing thousands of contacts with LinkedIn enrichment and broadcast follow-ups, Weft is intentionally capped at 25 people on the Premium tier. The product treats the small circle — close friends, family, the people you genuinely love — as the audience the category has been ignoring.</p>
+      <p>Weft (getweft.xyz) is a personal CRM that does the opposite of most products in the category. Where Dex and Clay are built for networkers managing thousands of contacts with LinkedIn enrichment and broadcast follow-ups, Weft is designed around a small circle — close friends, family, the people you genuinely love. The free tier supports seven people and Premium is unlimited.</p>
 
-      <p>The constraints are unusual for a venture-funded space: no AI summarization (cloud LLMs never see your notes), no contact import (you add people one at a time, on purpose), on-device SwiftData storage by default, opt-in end-to-end-encrypted CloudKit sync. The vocabulary is borrowed from journaling — notes, threads, rhythm — instead of sales. The SwiftLint config literally bans the words "track," "manage," "engagement," and "streak."</p>
+      <p>The constraints are unusual for a venture-funded space: no AI summarization (cloud LLMs do not read or write your notes), no contact import (you add people one at a time), on-device SwiftData storage, and private CloudKit sync for Premium, encrypted in transit and at rest. Weft has no notes backend and cannot access private CloudKit records. The vocabulary is borrowed from journaling — notes, threads, rhythm — instead of sales.</p>
 
-      <p>Weft was built by a single indie developer in Tokyo over eight weeks. Free for up to 7 people forever; $18.99/year, $2.99/month, or $39.99 once for a lifetime purchase — all unlock unlimited people, home-screen widgets, photo memories, exports, and Apple Shortcuts. Bilingual (English + 日本語) with system-language auto-detection. An Apple Watch face is planned for v1.1 if there's user demand.</p>
+      <p>Weft was built by a single indie developer in Tokyo over eight weeks. Free for up to 7 people forever; all three Siri & Shortcuts actions, lock-screen widgets, and all three home-screen widget sizes are free. Premium is $18.99/year, $2.99/month, or $39.99 once and unlocks unlimited people, private iCloud sync, photo memories, exports, and full reasons plus the caught-up action in the large widget. Bilingual (English + 日本語) with system-language auto-detection.</p>
 
       <h2>Quick facts</h2>
       <div class="doc-callout" style="background: var(--surface); border-left-color: var(--whisper); padding:0; overflow: hidden;">
@@ -100,7 +100,7 @@
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); width: 38%;">Name</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">Weft</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Category</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">Personal CRM · Lifestyle · iOS 26</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Tagline</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">A quiet place for the people who matter.</td></tr>
-            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Platform</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">iOS 26 only (iPhone — home-screen + lock-screen widgets). Apple Watch face planned for v1.1.</td></tr>
+            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Platform</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">iOS 26 only (iPhone — home-screen + lock-screen widgets). No Android, web, or desktop app.</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Pricing</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">Free up to 7 people · $2.99/month · $18.99/year (7-day trial) · $39.99 lifetime</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Languages</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">English, 日本語</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Tech stack</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">Swift 6 · SwiftUI · SwiftData · CloudKit · StoreKit 2</td></tr>
@@ -129,8 +129,8 @@
         <li><strong>The anti-CRM personal CRM:</strong> a product that explicitly rejects "track," "engagement," "streak" in its UI vocabulary, banned via SwiftLint custom rules in the codebase.</li>
         <li><strong>Calm tech in the AI era:</strong> the deliberate refusal to add AI summarization in a category where it has become table stakes (Clay, AI Friend, etc.).</li>
         <li><strong>Indie pricing vs VC pricing:</strong> Weft at $18.99/yr (or $39.99 once for life) vs Dex at $144/yr — and the structural reason for the gap.</li>
-        <li><strong>Constraint as design:</strong> capping at 25 people is the unusual move that shapes everything downstream (no LinkedIn import, journal vocabulary, on-device storage).</li>
-        <li><strong>iOS 26 native features:</strong> Liquid Glass throughout, home-screen widgets in three sizes (with an interactive caught-up button on Premium), lock-screen widgets, Apple Shortcuts integration, CloudKit private database for E2E-encrypted sync. Apple Watch face on the v1.1 roadmap.</li>
+        <li><strong>Small-circle design:</strong> seven people free, unlimited Premium, but no contact import or LinkedIn enrichment; people are added manually and the vocabulary stays closer to a journal than a sales tool.</li>
+        <li><strong>iOS 26 native features:</strong> Liquid Glass throughout, free lock-screen widgets and all three home-screen sizes, three free Siri & Shortcuts actions, and private CloudKit sync for Premium. Premium adds full reasons and the caught-up action in the large widget.</li>
         <li><strong>Bilingual launch:</strong> indie iOS apps rarely localize at launch; Weft ships with full English + Japanese support and runtime language switching.</li>
       </ul>
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title data-i18n="pages.privacy.title">Privacy Policy — Weft Personal CRM for iOS</title>
-  <meta name="description" content="Weft's privacy policy. On-device by default. End-to-end encrypted iCloud sync is opt-in. No analytics, no third-party SDKs, no AI training on your notes — ever." data-i18n-attr="content:pages.privacy.description" />
+  <meta name="description" content="Weft's privacy policy. On-device storage with optional private iCloud sync, encrypted in transit and at rest. No analytics, third-party SDKs, or cloud AI on your notes." data-i18n-attr="content:pages.privacy.description" />
   <meta property="og:title" content="Weft" data-i18n-attr="content:pages.privacy.title" />
   <meta property="og:description" content="A quiet place for the people who matter." data-i18n-attr="content:pages.privacy.description" />
   <link rel="canonical" href="https://getweft.xyz/privacy" />
@@ -91,14 +91,14 @@
 <section class="doc">
   <div class="wrap">
     <div class="doc-head reveal-fade">
-      <span class="updated" data-i18n="pages.privacy.updated">Last updated · 15 May 2026</span>
+      <span class="updated" data-i18n="pages.privacy.updated">Last updated · 24 August 2026</span>
       <h1 style="margin-top: 14px;"><span data-i18n="pages.privacy.h1Lead">Privacy, </span><em data-i18n="pages.privacy.h1Accent">in plain English.</em></h1>
-      <p class="muted" style="max-width: 50ch; margin: 18px auto 0; font-size: 17px; line-height: 1.6;" data-i18n="pages.privacy.intro">The short version: Weft writes to your phone. It doesn't write to us. If you turn on iCloud, your notes go to Apple — and even Apple can't read them.</p>
+      <p class="muted" style="max-width: 50ch; margin: 18px auto 0; font-size: 17px; line-height: 1.6;" data-i18n="pages.privacy.intro">The short version: Weft stores notes in an on-device database. When Premium iCloud sync is enabled in Weft, Apple processes synced records in your private CloudKit database. Weft has no notes backend and cannot access those records.</p>
     </div>
 
     <div class="doc-body">
       <div class="doc-callout">
-        <p data-i18n="pages.privacy.summary" data-i18n-html><strong>One paragraph summary.</strong> Weft has no servers. We do not collect, store, or transmit any data about you or the people in your notes. The app runs entirely on your device. iCloud sync, if you enable it, uses Apple's end-to-end encrypted private database — Weft never sees the contents.</p>
+        <p data-i18n="pages.privacy.summary" data-i18n-html><strong>One paragraph summary.</strong> Weft does not collect app usage analytics or send your notes to a Weft-operated backend. The app stores notes in an on-device database. When Premium iCloud sync is enabled, CloudKit encrypts synced records in transit and at rest and stores them in that user's private database; Weft cannot access the contents.</p>
       </div>
 
       <h2 data-i18n="pages.privacy.sec.collect.h">What we collect</h2>
@@ -106,7 +106,7 @@
       <p data-i18n="pages.privacy.sec.collect.p2">The data you create — names, notes, threads, photos you attach, rhythm settings — lives in a SwiftData store on your device's local file system. Standard iOS sandboxing applies: no other app can read it.</p>
 
       <h2 data-i18n="pages.privacy.sec.icloud.h">iCloud sync (optional)</h2>
-      <p data-i18n="pages.privacy.sec.icloud.p1" data-i18n-html>If you toggle iCloud sync on, Weft writes to your iCloud <em>private</em> database. Apple encrypts this with your iCloud key. Apple does not read it; neither do we. We have no way to access it because we have no servers in the loop.</p>
+      <p data-i18n="pages.privacy.sec.icloud.p1" data-i18n-html>When Premium iCloud sync is enabled in Weft, synced records use your iCloud <em>private</em> database. Apple encrypts CloudKit records in transit and at rest and processes them under Apple's privacy terms. Weft has no notes backend and cannot access private-database contents.</p>
       <p data-i18n="pages.privacy.sec.icloud.p2">If you sign out of iCloud, Apple removes the local copy of synced data and our app falls back to its local SwiftData store on that device.</p>
 
       <h2 data-i18n="pages.privacy.sec.apple.h">Apple's role</h2>
@@ -118,13 +118,13 @@
         <li data-i18n="pages.privacy.sec.dont.items.0">No advertising — anywhere, ever. Weft does not sell ads or share data with ad networks.</li>
         <li data-i18n="pages.privacy.sec.dont.items.1">No selling, renting, or licensing data — to anyone, for any purpose.</li>
         <li data-i18n="pages.privacy.sec.dont.items.2">No "anonymized analytics" sent to a third-party service.</li>
-        <li data-i18n="pages.privacy.sec.dont.items.3">No AI model is trained on your notes. Weft v1 has no AI, and v2 will only use on-device Apple Intelligence — which stays on your phone.</li>
+        <li data-i18n="pages.privacy.sec.dont.items.3">No cloud AI reads, writes, or trains on your notes.</li>
         <li data-i18n="pages.privacy.sec.dont.items.4">No public profile, no social graph, no leaderboard.</li>
       </ul>
 
       <h2 data-i18n="pages.privacy.sec.control.h">Your control</h2>
-      <p data-i18n="pages.privacy.sec.control.p1">You can export every note to PDF or Markdown with one tap from Settings → Data. Leaving Weft should never be sticky.</p>
-      <p data-i18n="pages.privacy.sec.control.p2">You can also tap "Delete all data" in Settings to wipe the local store and disable sync. This is irreversible and we can't help you recover anything — because we never had it.</p>
+      <p data-i18n="pages.privacy.sec.control.p1">Premium can export every note to PDF or Markdown with one tap from Settings → Data. Exported files stay yours.</p>
+      <p data-i18n="pages.privacy.sec.control.p2">You can also use the destructive deletion control in Settings to remove every person, note, thread, and attached photo. If iCloud sync is active, those deletions sync to your other devices. This is irreversible; your App Store purchase remains, and Weft has no backend copy to recover.</p>
 
       <h2 data-i18n="pages.privacy.sec.children.h">Children's privacy</h2>
       <p data-i18n="pages.privacy.sec.children.p">Weft is rated 4+ in the App Store, but the app's purpose — keeping notes about people in your life — is intended for users 13 years and older. We don't knowingly collect data from anyone, so there's nothing to delete if a younger user installs the app.</p>

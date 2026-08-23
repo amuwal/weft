@@ -47,7 +47,7 @@
         "headline": "Weft vs Mesh (formerly Clay): A Personal CRM Comparison",
         "description": "An honest comparison of Weft and Mesh (formerly Clay) — two personal CRMs with opposite philosophies.",
         "datePublished": "2026-05-16",
-        "dateModified": "2026-08-11",
+        "dateModified": "2026-08-24",
         "author": { "@type": "Person", "name": "Weft", "url": "https://getweft.xyz/about" },
         "publisher": { "@type": "Organization", "name": "Weft", "logo": "https://getweft.xyz/assets/favicon-512.png" },
         "image": "https://getweft.xyz/assets/og-vs-clay.png",
@@ -129,10 +129,10 @@
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Free tier</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">7 people, forever · no card</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">1,000 contacts · card required</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Premium price</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">$18.99/year or $39.99 lifetime</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">$10/mo billed annually (Pro)</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">AI summarization</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">None (deliberate)</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Yes — central to the product</td></tr>
-            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Data location</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">On-device + opt-in iCloud (E2EE)</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Clay's cloud (required for AI)</td></tr>
+            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Data location</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">On-device + optional private iCloud</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Clay's cloud (required for AI)</td></tr>
             <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Email/calendar integration</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">None</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Yes (Gmail, iCloud, etc.)</td></tr>
-            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Home-screen widgets</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">Yes — three sizes</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">No</td></tr>
-            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">People cap</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">~25 (by design)</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">1,000 free · unlimited on Pro</td></tr>
+            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">Home-screen widgets</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">All sizes free · full large details/action Premium</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">No</td></tr>
+            <tr><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">People</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft); color:var(--ink);">7 free · unlimited Premium</td><td style="padding:12px 18px; border-bottom:1px solid var(--line-soft);">1,000 free · unlimited on Pro</td></tr>
             <tr><td style="padding:12px 18px;">Maker</td><td style="padding:12px 18px; color:var(--ink);">Solo indie · Tokyo</td><td style="padding:12px 18px;">Venture-funded team</td></tr>
           </tbody>
         </table>
@@ -144,7 +144,7 @@
       <p>If you actively <em>want</em> AI to do the remembering for you, Weft will not serve that need.</p>
 
       <h2>Where Weft is genuinely better</h2>
-      <p>If you've recoiled at the idea of an LLM reading every email about your close friends, Weft is built for you. There is no cloud LLM in Weft. There is no Weft server. There is no "we'd never look at your data" promise — there's no data to look at, because none of it leaves your phone unless you opt into Apple's end-to-end-encrypted iCloud, and even then we still can't see it.</p>
+      <p>If you've recoiled at the idea of an LLM reading every email about your close friends, Weft is built for you. No cloud LLM reads or writes Weft notes. Notes live in an on-device database; when Premium iCloud sync is enabled in Weft, synced records use private CloudKit and are encrypted in transit and at rest. Weft has no notes backend and cannot access those private CloudKit records.</p>
 
       <p>If you're paying for an indie app out of pocket (no expense account), Weft costs roughly a sixth of Mesh Pro. If you live on iOS, Weft's home-screen and lock-screen widgets fit the device you already use most. If you find auto-generated summaries vaguely creepy — like reading a CRM's polite description of a friend — Weft's blank textarea is calmer.</p>
 
@@ -159,7 +159,7 @@
       <p>Both are valid answers. They just point to different products.</p>
 
       <div class="doc-callout" style="margin-top:36px;">
-        <p><strong>Try Weft.</strong> Free for up to 7 people, forever. No account, no card, no AI. <a href="/#download">Get it on the App Store →</a></p>
+        <p><strong>Try Weft.</strong> Free for up to 7 people, forever. No Weft account, no card, no cloud AI. <a href="/#download">Get it on the App Store →</a></p>
       </div>
 
       <h2>Related comparisons</h2>

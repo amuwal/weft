@@ -45,15 +45,15 @@
   "pages": {
     "index": {
       "title": "Weft — A Calm, Private Personal CRM for iOS",
-      "description": "A quiet, private personal CRM for iOS. Remember the 5–25 people who matter most — on-device, no cloud, no AI, no streaks.",
+      "description": "A quiet, private personal CRM for iOS. Remember the people who matter most — local-first, no analytics, no cloud AI, no streaks.",
       "hero": {
-        "eyebrow": "On-device · iOS 26 · no account needed",
+        "eyebrow": "Local-first · iOS 26 · no Weft account",
         "titleLead": "Remember the people you love —",
         "titleAccent": " one line at a time.",
         "forYou": "For when you realize it's been months since you talked to someone you love.",
-        "sub": "Add the <em>5–25 people</em> who matter. Write a line after you talk. Weft quietly surfaces who you've drifted from — on your phone, never in the cloud.",
-        "ctaNote": "Free for up to 7 people, forever. No account.",
-        "meta1": "No account",
+        "sub": "Add the <em>people who matter</em>. Write a line after you talk. Weft quietly surfaces who you've drifted from — stored in an on-device database.",
+        "ctaNote": "Free for up to 7 people, forever. No Weft account.",
+        "meta1": "No Weft account",
         "meta2": "No analytics",
         "meta3": "No third-party SDKs",
         "meta4": "No AI on your notes",
@@ -88,9 +88,9 @@
       "glance1": {
         "eyebrow": "A daily moment",
         "h3Lead": "Open. ",
-        "h3Accent": "See two people.",
+        "h3Accent": "See who matters.",
         "h3Trail": "Close.",
-        "p": "Today surfaces no more than three names — the people whose rhythm has lapsed. Each card carries the reason: an open thread you left, a date you wanted to remember, a follow-up you said yes to.",
+        "p": "Today surfaces a short, ranked list based on due threads, birthdays, and each person's rhythm. Each card carries the reason: an open thread you left, a date you wanted to remember, or time quietly passing.",
         "pull": "\"If everyone's been seen recently, Weft says <em>nothing pressing</em>. Enjoy your day.\"",
         "phone": {
           "date": "Sunday · May 18",
@@ -124,7 +124,7 @@
         "h3Trail": "the app ",
         "h3Accent": "remembers.",
         "p1": "Anything you marked <em>Follow up</em> re-surfaces on its date. Coffee plans, a book recommendation, a job interview you should ask about — held quietly until it's time, then folded into Today as a soft reason.",
-        "p2": "Resolve a thread by writing the next note. The chain closes itself.",
+        "p2": "Threads stay open until you mark them caught up. Resolved follow-ups remain in the history, and you can reopen one whenever you need it.",
         "phone": {
           "header": "Sarah · inner circle · weekly",
           "title": "Threads",
@@ -167,11 +167,11 @@
           },
           "ai": {
             "h": "Not AI-powered",
-            "p": "No cloud LLM ever sees your notes. No auto-generated reminders. The whole point is that <em>you</em> wrote it."
+            "p": "No cloud LLM reads or writes your notes. No AI summaries or generated messages. The whole point is that <em>you</em> wrote it."
           },
           "web": {
             "h": "Not on the web",
-            "p": "iPhone only — lock-screen + home-screen widgets, deeply native. We chose depth over reach. Watch face is a v1.1 maybe if anyone asks; Android can wait."
+            "p": "iPhone only — lock-screen + home-screen widgets, deeply native. We chose depth over reach; there is no Android, web, or desktop app."
           }
         }
       },
@@ -182,7 +182,7 @@
         "items": {
           "rhythm": {
             "h": "Gentle rhythm",
-            "p": "Pick weekly, biweekly, monthly, or quarterly for each person. The pace bends to the relationship — not the other way around."
+            "p": "Pick weekly, biweekly, monthly, or quarterly for each person. An optional generic daily reminder runs locally at the hour you choose."
           },
           "threads": {
             "h": "Threads, not tasks",
@@ -190,15 +190,15 @@
           },
           "icloud": {
             "h": "iCloud, your way",
-            "p": "Off by default. Switch it on for end-to-end-encrypted sync across your iPhones — never anyone else's server."
+            "p": "Premium can sync through your private CloudKit database, encrypted in transit and at rest. Weft has no notes backend and cannot access those records."
           },
           "widgets": {
             "h": "Today, at a glance",
-            "p": "Lock-screen widget shows the one person on your mind. Home-screen widgets in three sizes — tap to jump to their detail. Premium widgets add a one-tap caught-up button."
+            "p": "Lock-screen and all three home-screen widget sizes are free. The free large widget shows the top entry plus teaser names; Premium adds full reasons and a one-tap caught-up action."
           },
           "export": {
-            "h": "Export, always",
-            "p": "One tap to PDF or Markdown. Your words are yours; the app is just a place to keep them. Leaving should never be sticky."
+            "h": "Export with Premium",
+            "p": "Premium exports every note to PDF or Markdown in one tap. The files stay yours; the app is just a place to keep your words."
           },
           "ios26": {
             "h": "Designed for iOS 26",
@@ -217,12 +217,12 @@
           "unit": "forever",
           "f1": "Up to 7 people",
           "f2": "Notes, threads, and a daily Today",
-          "f3": "Lock-screen widget (one-person)",
-          "f4": "iCloud sync across devices",
-          "f5": "Apple Shortcuts integration",
-          "f6": "PDF & Markdown export",
+          "f3": "All widget sizes (large shows a preview)",
+          "f4": "Premium only: iCloud sync across devices",
+          "f5": "Three Siri & Shortcuts actions",
+          "f6": "Premium only: PDF & Markdown export",
           "cta": "Start free",
-          "foot": "Local-only. No account."
+          "foot": "Local-only. No Weft account."
         },
         "lifetime": {
           "badge": "Best value",
@@ -232,8 +232,8 @@
           "note": "Pay once. Yours forever. No renewals.",
           "f1": "Everything in Premium",
           "f2": "Unlimited people",
-          "f3": "End-to-end encrypted iCloud sync",
-          "f4": "Home-screen widgets (all sizes)",
+          "f3": "Private iCloud sync",
+          "f4": "Full large-widget reasons + caught-up action",
           "f5": "Photo memories on notes",
           "f6": "PDF & Markdown export",
           "cta": "Get Weft for life",
@@ -246,11 +246,11 @@
           "unit": "/ year",
           "yearlyNote": "or $2.99/month · 7-day free trial on yearly",
           "f1": "Unlimited people",
-          "f2": "End-to-end encrypted iCloud sync",
-          "f3": "Home-screen widgets (all sizes)",
+          "f2": "Private iCloud sync",
+          "f3": "Full large-widget reasons + caught-up action",
           "f4": "Photo memories on notes",
           "f5": "PDF & Markdown export",
-          "f6": "Apple Shortcuts + custom accent",
+          "f6": "Everything in Free",
           "cta": "Start the trial",
           "foot": "Family sharing enabled. Cancel anytime."
         }
@@ -261,23 +261,19 @@
         "items": {
           "data": {
             "q": "Is my data ever sent to a server?",
-            "a": "By default, no. Weft writes to your phone's local database — that's it. If you switch on iCloud sync, Apple's private database encrypts each note end-to-end with your iCloud key. Weft has no servers, no analytics endpoint, and no third-party SDKs that phone home."
+            "a": "Weft stores notes in an on-device database. When Premium iCloud sync is enabled in Weft, Apple processes synced records in the user's private CloudKit database and encrypts them in transit and at rest. Weft has no notes backend, analytics endpoint, or third-party SDKs, and cannot access private CloudKit records."
           },
           "ai": {
             "q": "Why no AI?",
-            "a": "Because the value is in <em>you</em> writing the sentence. An AI that auto-summarizes your last text exchange may be technically possible, but it'd hollow the app out. v2 may quietly use on-device Apple Intelligence for tiny things — never to write notes for you."
+            "a": "Because the value is in <em>you</em> writing the sentence. Weft does not auto-summarize conversations or generate messages, and no cloud LLM reads or writes your notes."
           },
           "platforms": {
             "q": "Will there be an Android version? A web version?",
             "a": "Not for a long time. Weft is built around iOS 26 features — Liquid Glass, lock-screen widgets, Apple Shortcuts, CloudKit. Cross-platform would water it down. If you live on Android, we'd rather you use a different app than a worse Weft."
           },
-          "watch": {
-            "q": "When will the Apple Watch app ship?",
-            "a": "It's on the v1.1 roadmap — demand-driven. We'd rather ship a Watch face that surfaces one person at a time well than ship it as decoration. If you'd genuinely use it, email <a href=\"mailto:hello@getweft.xyz\">hello@getweft.xyz</a> with a sentence — we keep a tally. Once enough people are waiting, we'll build it."
-          },
           "stopPaying": {
             "q": "What happens if I stop paying?",
-            "a": "Your data stays. The app reverts to the free tier limits — seven people visible, sync paused — but you keep every note ever written, and you can export the lot to PDF or Markdown with one tap. Subscriptions buy features, not your words."
+            "a": "Your existing people, notes, and attached photos remain. If you already have seven or more people, you cannot add another, and adding new photo attachments requires Premium. iCloud sync, PDF/Markdown export, and the full large-widget reasons and caught-up action are unavailable until you restore Premium. Subscriptions buy features, not your words."
           },
           "who": {
             "q": "Who built it?",
@@ -285,11 +281,11 @@
           },
           "import": {
             "q": "What about import from Notion / Google Contacts / a CSV?",
-            "a": "v1 imports from Apple Contacts only, and only the names you pick. CSV / Notion / Google import are on the maybe pile for v1.1 — but Weft is intentionally small, and most people who try to import a thousand contacts realize halfway in that they meant fifteen."
+            "a": "Weft does not import from Apple Contacts, Google Contacts, CSV, or Notion. You add each person manually, so the app never needs Contacts permission and your small circle stays intentional."
           },
           "gift": {
             "q": "I received a Weft gift code — how do I use it?",
-            "a": "Open Weft, tap the gear icon to open Settings, then <em>Redeem a gift code</em>. (Or on the paywall: <em>Have a code? Redeem</em>.) Paste your code into Apple's redemption sheet — if it's a Lifetime gift, Premium activates immediately. No account, no signup. Gift codes come from us directly to people we want to hand the app to (press, friends, occasional giveaways); we don't sell them through the site."
+            "a": "Open Weft, tap the gear icon to open Settings, then <em>Redeem a gift code</em>. (Or on the paywall: <em>Have a code? Redeem</em>.) Paste your code into Apple's redemption sheet — if it's a Lifetime gift, Premium activates immediately. No Weft account or signup is required. Gift codes come from us directly to people we want to hand the app to (press, friends, occasional giveaways); we don't sell them through the site."
           },
           "shortcuts": {
             "q": "Does Weft work with Siri and Shortcuts?",
@@ -297,26 +293,26 @@
           },
           "bestPrivate": {
             "q": "What's the best private personal CRM for iPhone?",
-            "a": "If \"private\" matters more than \"powerful,\" Weft is built for exactly that. It keeps notes on the 5–25 people who matter most — on-device by default, with optional end-to-end-encrypted iCloud sync, no analytics, and no cloud AI ever reading your words. Free for up to 7 people, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime. iPhone, iOS 26+."
+            "a": "If \"private\" matters more than \"powerful,\" Weft is built for exactly that. It keeps notes for a small circle in an on-device database, with private iCloud sync for Premium, no analytics, and no cloud AI reading or writing your words. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+."
           },
           "noAi": {
             "q": "Is there a personal CRM that doesn't use AI?",
-            "a": "Yes — Weft. No cloud LLM ever reads your notes, and nothing is auto-summarized or enriched; you write the sentence, the app simply remembers it. It's a small, on-device notebook for 5–25 close people. Free for up to 7, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime, on iPhone with iOS 26+."
+            "a": "Yes — Weft. No cloud LLM reads or writes your notes, and nothing is auto-summarized or enriched; you write the sentence, the app simply remembers it. It is a small-circle, local-first notebook. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+."
           },
           "keepInTouch": {
             "q": "How do I remember to keep in touch with friends and family?",
-            "a": "Add the 5–25 people who matter most, write a line after you talk, and let Weft quietly surface who you've drifted from — no streaks, no pressure. It's a calm, on-device notebook for friends and family, not a network of thousands. Free for up to 7 people, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime. iPhone, iOS 26+."
+            "a": "Add the people who matter most, write a line after you talk, and let Weft quietly surface who you may have drifted from — no streaks, no pressure. An optional generic daily reminder can run locally at the hour you choose. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+."
           },
           "calmerDex": {
             "q": "What's a calmer alternative to Dex?",
-            "a": "Weft. Where Dex is built for networkers keeping up with thousands of professional contacts, Weft caps at 25 close people, uses journal vocabulary instead of sales vocabulary, and stays on-device with no cloud AI. It's far cheaper too: free for up to 7 people, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime. See the full <a href=\"vs/dex\">Weft vs Dex comparison</a>."
+            "a": "Weft. Where Dex is built for networkers keeping up with thousands of professional contacts, Weft is designed around a small circle, uses journal vocabulary instead of sales vocabulary, and stores notes in an on-device database without cloud AI. Free supports 7 people and Premium is unlimited. See the full <a href=\"vs/dex\">Weft vs Dex comparison</a>."
           }
         }
       },
       "cta": {
         "h2Line1": "Keep the people",
         "h2Accent": "who keep you.",
-        "p": "Free for up to seven. Forever. No account, no card, no email."
+        "p": "Free for up to seven. Forever. No Weft account, no card, no email."
       },
       "learn": {
         "eyebrow": "Background",
@@ -340,24 +336,24 @@
         "vs": {
           "h": "How Weft differs from Dex, Clay, Folk, and other personal CRMs",
           "p1": "The personal CRM market splits into two patterns. <strong>Networker tools</strong> like Dex and Clay are designed for thousands of contacts, LinkedIn-style enrichment, and broadcast follow-ups — useful if you're a founder building a Rolodex, less so if you just want to remember your closest twenty people. <strong>Workplace CRM spillover</strong> like Folk CRM repackages sales pipelines for personal use; pipelines feel like work even when relabeled.",
-          "p2": "Weft sits in a third lane. The cap is intentional (five to twenty-five people). The vocabulary is borrowed from journaling, not from sales — notes, threads, rhythm — never \"lead,\" \"stage,\" \"engagement.\" Nothing is shared, nothing is public, nothing is auto-summarized by AI. The whole product is sized around a single idea: that the small circle deserves a calmer, more private surface than the networker apps offer.",
+          "p2": "Weft sits in a third lane. It is designed around a small circle, with seven people free and unlimited people in Premium. The vocabulary is borrowed from journaling, not from sales — notes, threads, rhythm — never \"lead,\" \"stage,\" \"engagement.\" Nothing is shared, nothing is public, nothing is auto-summarized by AI.",
           "p3": "If you want auto-pulled contact feeds, LinkedIn integration, or shared workspaces, those products are excellent at it. If you want a quiet, on-device notebook that remembers what you can't, that's Weft."
         },
         "platform": {
           "h": "Why iOS-only, why iOS 26",
-          "p1": "Weft is built for iOS 26 specifically — native Liquid Glass surfaces, lock-screen + home-screen widgets, Apple Shortcuts, end-to-end-encrypted CloudKit sync. We chose depth over reach: an app that feels like part of the operating system instead of a cross-platform shell that feels like part of none. An Apple Watch face is on the v1.1 roadmap if there's demand.",
-          "p2": "Practically: no Android, no web app, no desktop client. Your private notes stay in your iCloud private database, never on a Weft server (because there is no Weft server)."
+          "p1": "Weft is built for iOS 26 specifically — native Liquid Glass surfaces, lock-screen + home-screen widgets, Apple Shortcuts, and private CloudKit sync for Premium. We chose depth over reach: an app that feels like part of the operating system instead of a cross-platform shell that feels like part of none.",
+          "p2": "Practically: no Android, web, or desktop app. Notes live in an on-device database; when Premium iCloud sync is enabled in Weft, synced records use your private CloudKit database. Weft has no notes backend and cannot access private CloudKit records."
         }
       }
     },
     "privacy": {
       "title": "Privacy Policy — Weft Personal CRM for iOS",
-      "description": "Weft's privacy policy. On-device by default. End-to-end encrypted iCloud sync is opt-in. No analytics, no third-party SDKs, no AI training on your notes — ever.",
-      "updated": "Last updated · 15 May 2026",
+      "description": "Weft's privacy policy. On-device storage with optional private iCloud sync, encrypted in transit and at rest. No analytics, third-party SDKs, or cloud AI on your notes.",
+      "updated": "Last updated · 24 August 2026",
       "h1Lead": "Privacy, ",
       "h1Accent": "in plain English.",
-      "intro": "The short version: Weft writes to your phone. It doesn't write to us. If you turn on iCloud, your notes go to Apple — and even Apple can't read them.",
-      "summary": "<strong>One paragraph summary.</strong> Weft has no servers. We do not collect, store, or transmit any data about you or the people in your notes. The app runs entirely on your device. iCloud sync, if you enable it, uses Apple's end-to-end encrypted private database — Weft never sees the contents.",
+      "intro": "The short version: Weft stores notes in an on-device database. When Premium iCloud sync is enabled in Weft, Apple processes synced records in your private CloudKit database. Weft has no notes backend and cannot access those records.",
+      "summary": "<strong>One paragraph summary.</strong> Weft does not collect app usage analytics or send your notes to a Weft-operated backend. The app stores notes in an on-device database. When Premium iCloud sync is enabled, CloudKit encrypts synced records in transit and at rest and stores them in that user's private database; Weft cannot access the contents.",
       "sec": {
         "collect": {
           "h": "What we collect",
@@ -366,7 +362,7 @@
         },
         "icloud": {
           "h": "iCloud sync (optional)",
-          "p1": "If you toggle iCloud sync on, Weft writes to your iCloud <em>private</em> database. Apple encrypts this with your iCloud key. Apple does not read it; neither do we. We have no way to access it because we have no servers in the loop.",
+          "p1": "When Premium iCloud sync is enabled in Weft, synced records use your iCloud <em>private</em> database. Apple encrypts CloudKit records in transit and at rest and processes them under Apple's privacy terms. Weft has no notes backend and cannot access private-database contents.",
           "p2": "If you sign out of iCloud, Apple removes the local copy of synced data and our app falls back to its local SwiftData store on that device."
         },
         "apple": {
@@ -380,14 +376,14 @@
             "No advertising — anywhere, ever. Weft does not sell ads or share data with ad networks.",
             "No selling, renting, or licensing data — to anyone, for any purpose.",
             "No \"anonymized analytics\" sent to a third-party service.",
-            "No AI model is trained on your notes. Weft v1 has no AI, and v2 will only use on-device Apple Intelligence — which stays on your phone.",
+            "No cloud AI reads, writes, or trains on your notes.",
             "No public profile, no social graph, no leaderboard."
           ]
         },
         "control": {
           "h": "Your control",
-          "p1": "You can export every note to PDF or Markdown with one tap from Settings → Data. Leaving Weft should never be sticky.",
-          "p2": "You can also tap \"Delete all data\" in Settings to wipe the local store and disable sync. This is irreversible and we can't help you recover anything — because we never had it."
+          "p1": "Premium can export every note to PDF or Markdown with one tap from Settings → Data. Exported files stay yours.",
+          "p2": "You can also use the destructive deletion control in Settings to remove every person, note, thread, and attached photo. If iCloud sync is active, those deletions sync to your other devices. This is irreversible; your App Store purchase remains, and Weft has no backend copy to recover."
         },
         "children": {
           "h": "Children's privacy",
@@ -406,7 +402,7 @@
     "terms": {
       "title": "Terms of Service — Weft Personal CRM for iOS",
       "description": "Weft's terms of service in plain English. Short, fair, free of dark patterns. $18.99/year or $39.99 lifetime via Apple, refunds via App Store.",
-      "updated": "Last updated · 15 May 2026",
+      "updated": "Last updated · 24 August 2026",
       "h1Lead": "Terms, ",
       "h1Accent": "short and fair.",
       "intro": "You bought an app from a small studio. Here's what that means.",
@@ -435,7 +431,7 @@
         "data": {
           "h": "Your data",
           "p1": "You own everything you write into Weft. The notes, names, threads, and photos are yours. We don't claim a license to your content — see the <a href=\"privacy\">Privacy</a> page for the full picture.",
-          "p2": "You can export everything to PDF or Markdown with one tap and delete the app without warning. We won't email you to come back."
+          "p2": "With Premium, you can export everything to PDF or Markdown with one tap. Exported files stay yours, and you can delete the app without warning. We won't email you to come back."
         },
         "asIs": {
           "h": "The app, as-is",
@@ -474,7 +470,7 @@
         },
         "lost": {
           "q": "I lost my notes. Can you recover them?",
-          "a": "If iCloud sync was enabled, reinstall Weft on any device signed into the same Apple ID — your data syncs back automatically. If sync was off and you deleted the app, the local data is gone. Weft is on-device by design; nothing ever leaves your iCloud, so we never had a copy to recover."
+          "a": "If iCloud sync was enabled, reinstall Weft on a device signed into the same Apple ID and enable sync in Weft. If sync was off when the app was deleted, the local data is gone. Weft has no notes backend, so we do not have a copy to recover."
         },
         "restore": {
           "q": "How do I restore a purchase after reinstalling?",
@@ -486,15 +482,15 @@
         },
         "sync": {
           "q": "iCloud sync isn't working. What can I check?",
-          "a": "Three things to check, in order: (1) the same Apple ID is signed in on every device; (2) iCloud Drive is on in iOS Settings → your name → iCloud; (3) inside Weft, Settings → iCloud sync is enabled. Sync requires Premium. After flipping any of these, relaunch Weft once."
+          "a": "Check that every device is signed in to iCloud with the same Apple ID, that Weft Premium is active, and that Settings → iCloud sync is enabled inside Weft. After changing the setting or Premium status, relaunch Weft once."
         },
         "platforms": {
           "q": "Does Weft work on Android or the web?",
-          "a": "No. Weft is iOS-only and uses native Apple frameworks (SwiftData, CloudKit, WidgetKit) end to end. There are no plans for Android or web. If you switch platforms, you can export your data from <strong>Settings → Export PDF or Markdown</strong>."
+          "a": "No. Weft is iOS-only and uses native Apple frameworks throughout (SwiftData, CloudKit, WidgetKit). There are no plans for Android or web. With Premium, you can export before switching from <strong>Settings → Export PDF or Markdown</strong>."
         },
         "privacy": {
           "q": "What data does Weft collect?",
-          "a": "None on our servers. Your notes live on your device and in your iCloud, never in our infrastructure. We have no analytics, no telemetry, no third-party SDKs. The full breakdown is in our <a href=\"privacy\">privacy policy</a>."
+          "a": "Weft collects no app usage analytics. Notes live in an on-device database; if private iCloud sync is enabled, synced records use your private CloudKit database and never enter a Weft-operated notes backend. We have no telemetry or third-party SDKs. The full breakdown is in our <a href=\"privacy\">privacy policy</a>."
         },
         "reply": {
           "q": "How long until I hear back?",
@@ -555,7 +551,7 @@
         "h": "Before you write",
         "intro": "A short list of things people ask. If your question's here, you might not need to wait for a reply.",
         "refund": "<strong>Can I get a refund?</strong> Apple handles subscription refunds. Tap your name in iOS Settings → Subscriptions → Weft → Cancel, then request a refund through <a href=\"https://reportaproblem.apple.com\" target=\"_blank\" rel=\"noopener\">reportaproblem.apple.com</a>. If Apple says no and you feel it's unfair, write to us and we'll back you up.",
-        "lost": "<strong>Lost your notes?</strong> If you had iCloud sync enabled, sign in with the same Apple ID on a fresh install and the data will sync back. If you turned sync off and deleted the app, the local data is gone — and we genuinely cannot recover it. We never had it."
+        "lost": "<strong>Lost your notes?</strong> If you had iCloud sync enabled, sign in with the same Apple ID on a fresh install and enable sync in Weft. If sync was off when you deleted the app, the local data is gone — and Weft has no notes backend copy to recover."
       }
     },
     "featureRequests": {
@@ -569,7 +565,6 @@
         "shipping": {
           "label": "Shipping next",
           "items": [
-            "· Birthday-aware Today cards",
             "· Voice notes (transcribed on-device)",
             "· Linked notes between people"
           ]
@@ -598,7 +593,6 @@
         "areaToday": "Today",
         "areaPeople": "People",
         "areaNotes": "Notes",
-        "areaWatch": "Watch",
         "areaOther": "Somewhere else",
         "titleLabel": "A short title",
         "titlePlaceholder": "e.g. snooze a person for the holiday season",
@@ -629,7 +623,7 @@
           "h": "Why this app",
           "p1": "A few years ago I realized I was losing the small things about the people I cared about most. The name of my friend's new dog. The date a coworker's mother went into surgery. A book one of my closest friends mentioned in passing. These things mattered when I heard them — and then they slipped.",
           "p2": "I tried the personal CRMs. They felt like Salesforce for friendship: pipelines, stages, follow-up scores. It was the opposite of what I wanted. I wanted a notebook that would <em>remember for me</em>, quietly, without ever asking me to perform care.",
-          "p3": "Weft is that notebook. The five to twenty-five people who matter most, a single sentence a week, on your phone, never anyone else's server."
+          "p3": "Weft is that notebook: a single sentence at a time about the people who matter most, stored in an on-device database."
         },
         "principles": {
           "h": "The principles",
@@ -637,9 +631,9 @@
             "<strong>Calm over productive.</strong> If a feature would make Weft feel busier, it doesn't get built.",
             "<strong>Content over chrome.</strong> Your notes are the heroes. The app should mostly disappear.",
             "<strong>Apple-first.</strong> Native iOS, Liquid Glass, widgets, Shortcuts. We build for one platform and we build it deep.",
-            "<strong>Local-first.</strong> Your data stays on your phone. iCloud only if you ask.",
+            "<strong>Local-first.</strong> Your notes live in an on-device database; Premium can sync them through private iCloud.",
             "<strong>One person at a time.</strong> No team workspaces, no shared lists, no social graph. Friendship is private.",
-            "<strong>Honest pricing.</strong> Subscription is fair, free tier is real, exports are forever."
+            "<strong>Honest pricing.</strong> Subscription is fair, the free tier is real, and exported files stay yours."
           ]
         },
         "callout": "If you want the deeper version, the studio publishes its design language, non-goals, and stack rationale openly in the repo. There are no secrets here — a small app doesn't need them.",

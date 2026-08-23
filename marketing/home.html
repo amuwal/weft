@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
   <title data-i18n="pages.index.title">Weft — A Calm, Private Personal CRM for iOS</title>
-  <meta name="description" content="A quiet, private personal CRM for iOS. Remember the 5–25 people who matter most — on-device, no cloud, no AI, no streaks." data-i18n-attr="content:pages.index.description" />
+  <meta name="description" content="A quiet, private personal CRM for iOS. Remember the people who matter most — local-first, no analytics, no cloud AI, no streaks." data-i18n-attr="content:pages.index.description" />
 
   <link rel="canonical" href="https://getweft.xyz/" />
   <link rel="alternate" type="text/markdown" href="https://getweft.xyz/" title="Weft markdown representation" />
@@ -16,7 +16,7 @@
   <meta property="og:url" content="https://getweft.xyz/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Weft — A Calm, Private Personal CRM for iOS" data-i18n-attr="content:pages.index.title" />
-  <meta property="og:description" content="A quiet, private personal CRM for iOS. Remember the 5–25 people who matter most — on-device, no cloud, no AI, no streaks." data-i18n-attr="content:pages.index.description" />
+  <meta property="og:description" content="A quiet, private personal CRM for iOS. Remember the people who matter most — local-first, no analytics, no cloud AI, no streaks." data-i18n-attr="content:pages.index.description" />
   <meta name="theme-color" content="#F8F5EF" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#161410" media="(prefers-color-scheme: dark)" />
 
@@ -101,7 +101,7 @@
         "url": "https://getweft.xyz/",
         "name": "Weft",
         "alternateName": ["Weft Personal CRM", "Weft iOS app"],
-        "description": "A quiet personal CRM for iOS — for the 5 to 25 people who matter most.",
+        "description": "A quiet personal CRM for iOS — for the people who matter most.",
         "publisher": { "@id": "https://getweft.xyz/#organization" },
         "inLanguage": ["en", "ja"]
       },
@@ -120,20 +120,21 @@
         "@id": "https://getweft.xyz/#app",
         "name": "Weft",
         "alternateName": ["Weft — A quiet place for the people who matter", "Weft Personal CRM"],
-        "description": "Weft is a quiet, private personal CRM for iOS 26. A small notebook for the five to twenty-five people you actually care about — friends, family, inner circle. On-device by default, optional end-to-end-encrypted iCloud sync, no analytics, no AI training on your notes, no streaks. A calm alternative to Dex, Clay, and Folk.",
+        "description": "Weft is a quiet, private personal CRM for iOS 26. A local-first notebook for the people you actually care about — friends, family, inner circle. Premium supports sync through the user's private CloudKit database. No analytics, no cloud AI reading or writing notes, no streaks. A calm alternative to Dex, Clay, and Folk.",
         "operatingSystem": "iOS 26",
         "applicationCategory": "LifestyleApplication",
         "applicationSubCategory": "Personal CRM",
         "featureList": [
           "Up to 7 people free; unlimited with Premium",
-          "On-device SwiftData storage by default",
-          "Optional end-to-end-encrypted iCloud sync via CloudKit private database",
-          "Daily 'Today' surface with 0–3 people based on rhythm and open threads",
+          "On-device SwiftData storage",
+          "Private iCloud sync for Premium, encrypted in transit and at rest",
+          "Ranked Today surface based on due threads, birthdays, and relationship rhythm",
           "Notes, threads, and a per-person log",
-          "Home-screen + lock-screen widgets for the small circle",
-          "Lock-screen and home-screen widgets",
-          "Apple Shortcuts integration",
-          "PDF and Markdown export",
+          "Lock-screen and all three home-screen widget sizes available free; the free large widget shows a preview",
+          "Full large-widget reasons and caught-up action with Premium",
+          "Three Siri and Shortcuts actions available free",
+          "Optional generic daily local reminder",
+          "PDF and Markdown export with Premium",
           "No third-party analytics SDKs, no advertising identifiers, no AI training on your notes"
         ],
         "keywords": "personal CRM, iOS, stay in touch, friends, family, inner circle, journal, relationships, contacts, memory, Dex alternative, Clay alternative, Folk CRM alternative, calm technology, on-device, private notebook",
@@ -155,14 +156,14 @@
             "price": "0",
             "priceCurrency": "USD",
             "name": "Free",
-            "description": "Free for up to seven people, forever. Notes, threads, daily Today, home & lock-screen widget."
+            "description": "Free for up to seven people, forever. Notes, threads, Today, three Siri and Shortcuts actions, lock-screen widgets, and all three home-screen widget sizes; the large widget shows a preview."
           },
           {
             "@type": "Offer",
             "price": "39.99",
             "priceCurrency": "USD",
             "name": "Premium Lifetime",
-            "description": "One-time purchase. Unlimited people, end-to-end-encrypted iCloud sync, home-screen widgets, photo memories, exports, Apple Shortcuts — forever.",
+            "description": "One-time purchase. Unlimited people, private iCloud sync, full large-widget reasons and caught-up action, photo memories, and exports — forever.",
             "category": "lifetime"
           },
           {
@@ -170,7 +171,7 @@
             "price": "18.99",
             "priceCurrency": "USD",
             "name": "Premium Yearly",
-            "description": "Premium yearly subscription with 7-day free trial. Unlimited people, end-to-end-encrypted iCloud sync, home-screen widgets, photo memories, exports, Apple Shortcuts.",
+            "description": "Premium yearly subscription with 7-day free trial. Unlimited people, private iCloud sync, full large-widget reasons and caught-up action, photo memories, and exports.",
             "category": "subscription"
           },
           {
@@ -192,7 +193,7 @@
             "name": "Is my data ever sent to a server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "By default, no. Weft writes to your phone's local database — that's it. If you switch on iCloud sync, Apple's private database encrypts each note end-to-end with your iCloud key. Weft has no servers, no analytics endpoint, and no third-party SDKs that phone home."
+              "text": "Weft stores notes in an on-device database. When Premium iCloud sync is enabled in Weft, Apple processes synced records in the user's private CloudKit database and encrypts them in transit and at rest. Weft has no notes backend, analytics endpoint, or third-party SDKs, and cannot access private CloudKit records."
             }
           },
           {
@@ -200,7 +201,7 @@
             "name": "Why no AI?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Because the value is in you writing the sentence. An AI that auto-summarizes your last text exchange may be technically possible, but it would hollow the app out. A future version may quietly use on-device Apple Intelligence for tiny things — never to write notes for you, and never with cloud LLMs."
+              "text": "Because the value is in you writing the sentence. Weft does not auto-summarize conversations or generate messages, and no cloud LLM reads or writes your notes."
             }
           },
           {
@@ -208,7 +209,7 @@
             "name": "Will there be an Android version or a web version?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not for a long time. Weft is built around iOS 26 features — Liquid Glass, lock-screen widgets, Apple Shortcuts, CloudKit. Cross-platform would water it down. If you live on Android, we would rather you use a different app than a worse Weft. An Apple Watch face is on the v1.1 roadmap if there's demand — email hello@getweft.xyz with a sentence if you'd use one."
+              "text": "Not for a long time. Weft is built around iOS 26 features — Liquid Glass, lock-screen widgets, Apple Shortcuts, and CloudKit. Cross-platform would water it down. There is currently no Android, web, or desktop app."
             }
           },
           {
@@ -216,7 +217,7 @@
             "name": "What happens if I stop paying for Premium?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your data stays. The app reverts to the free tier limits — seven people visible, sync paused — but you keep every note ever written, and you can export the lot to PDF or Markdown with one tap. Subscriptions buy features, not your words."
+              "text": "Your existing people, notes, and attached photos remain. If you already have seven or more people, you cannot add another, and adding new photo attachments requires Premium. iCloud sync, PDF/Markdown export, and the full large-widget reasons and caught-up action are unavailable until you restore Premium. Subscriptions buy features, not your words."
             }
           },
           {
@@ -232,7 +233,7 @@
             "name": "How is Weft different from Dex, Clay, or Folk CRM?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Dex and Clay are designed for thousands of contacts with LinkedIn-style enrichment and broadcast follow-ups — built for the networker. Folk CRM repackages a sales pipeline for personal use. Weft sits in a third lane: 5–25 people maximum, journal vocabulary instead of sales vocabulary, on-device by default, no AI summarization. It is intentionally smaller and quieter than the other personal CRMs."
+              "text": "Dex and Clay are designed for thousands of contacts with LinkedIn-style enrichment and broadcast follow-ups — built for the networker. Folk CRM repackages a sales pipeline for personal use. Weft sits in a third lane: small-circle design, seven people free and unlimited Premium, journal vocabulary instead of sales vocabulary, local-first storage, and no AI summarization."
             }
           },
           {
@@ -248,7 +249,7 @@
             "name": "What's the best private personal CRM for iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "If 'private' matters more than 'powerful,' Weft is built for exactly that. It keeps notes on the 5–25 people who matter most — on-device by default, with optional end-to-end-encrypted iCloud sync, no analytics, and no cloud AI ever reading your words. Free for up to 7 people, then $2.99/month, $18.99/year (7-day trial), or $39.99 lifetime. iPhone, iOS 26+."
+              "text": "If 'private' matters more than 'powerful,' Weft is built for exactly that. It keeps notes for a small circle in an on-device database, with private iCloud sync for Premium, no analytics, and no cloud AI reading or writing your words. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+."
             }
           },
           {
@@ -256,7 +257,7 @@
             "name": "Is there a personal CRM that doesn't use AI?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes — Weft. No cloud LLM ever reads your notes, and nothing is auto-summarized or enriched; you write the sentence, the app simply remembers it. It's a small, on-device notebook for 5–25 close people. Free for up to 7, then $2.99/month, $18.99/year (7-day trial), or $39.99 lifetime, on iPhone with iOS 26+."
+              "text": "Yes — Weft. No cloud LLM reads or writes your notes, and nothing is auto-summarized or enriched; you write the sentence, the app simply remembers it. It is a small-circle, local-first notebook. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+."
             }
           },
           {
@@ -264,7 +265,7 @@
             "name": "How do I remember to keep in touch with friends and family?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Add the 5–25 people who matter most, write a line after you talk, and let Weft quietly surface who you've drifted from — no streaks, no pressure. It's a calm, on-device notebook for friends and family, not a network of thousands. Free for up to 7 people, then $2.99/month, $18.99/year (7-day trial), or $39.99 lifetime. iPhone, iOS 26+."
+              "text": "Add the people who matter most, write a line after you talk, and let Weft quietly surface who you may have drifted from — no streaks, no pressure. An optional generic daily reminder can run locally at the hour you choose. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+."
             }
           },
           {
@@ -272,7 +273,7 @@
             "name": "What's a calmer alternative to Dex?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Weft. Where Dex is built for networkers keeping up with thousands of professional contacts, Weft caps at 25 close people, uses journal vocabulary instead of sales vocabulary, and stays on-device with no cloud AI. It's far cheaper too: free for up to 7 people, then $2.99/month, $18.99/year (7-day trial), or $39.99 lifetime. Full comparison at https://getweft.xyz/vs/dex."
+              "text": "Weft. Where Dex is built for networkers keeping up with thousands of professional contacts, Weft is designed around a small circle, uses journal vocabulary instead of sales vocabulary, and stores notes in an on-device database without cloud AI. Free supports 7 people and Premium is unlimited. Full comparison at https://getweft.xyz/vs/dex."
             }
           },
           {
@@ -280,7 +281,7 @@
             "name": "Can I import contacts from Notion, Google Contacts, or a CSV?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Version 1 imports from Apple Contacts only, and only the names you pick. CSV, Notion, and Google import are on the maybe pile for v1.1 — but Weft is intentionally small, and most people who try to import a thousand contacts realize halfway in that they meant fifteen."
+              "text": "Weft does not import from Apple Contacts, Google Contacts, CSV, or Notion. You add each person manually, so the app never needs Contacts permission and your small circle stays intentional."
             }
           },
           {
@@ -288,7 +289,7 @@
             "name": "I received a Weft gift code — how do I use it?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Open Weft, tap the gear icon to open Settings, then 'Redeem a gift code'. (Or on the paywall, 'Have a code? Redeem'.) Paste your code into Apple's redemption sheet — if it's a Lifetime gift, Premium activates immediately. No account, no signup. Gift codes come from us directly to people we want to hand the app to (press, friends, occasional giveaways); we don't sell them through the site."
+              "text": "Open Weft, tap the gear icon to open Settings, then 'Redeem a gift code'. (Or on the paywall, 'Have a code? Redeem'.) Paste your code into Apple's redemption sheet — if it's a Lifetime gift, Premium activates immediately. No Weft account or signup is required. Gift codes come from us directly to people we want to hand the app to (press, friends, occasional giveaways); we don't sell them through the site."
             }
           },
           {
@@ -297,14 +298,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Three native App Intents ship with Weft: Add a Weft note, Open a person in Weft, and Who's on my mind today. They appear automatically in the Shortcuts app, work with Siri voice, the Action Button, lock-screen widgets, and Spotlight. No setup. All three are free."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "When will the Apple Watch app ship?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "An Apple Watch face is on the v1.1 roadmap and demand-driven. If you'd genuinely use one, email hello@getweft.xyz with a sentence — we keep a tally. We'd rather ship a Watch experience that's actually wanted than ship it as decoration."
             }
           }
         ]
@@ -357,7 +350,7 @@
     <div class="hero-copy">
       <span class="hero-eyebrow">
         <span class="pip"></span>
-        <span data-i18n="pages.index.hero.eyebrow">On-device · iOS 26 · no account needed</span>
+        <span data-i18n="pages.index.hero.eyebrow">Local-first · iOS 26 · no Weft account</span>
       </span>
 
       <h1>
@@ -367,7 +360,7 @@
 
       <p class="hero-foryou reveal-fade" data-i18n="pages.index.hero.forYou">For when you realize it's been months since you talked to someone you love.</p>
 
-      <p class="hero-sub reveal-fade" data-i18n="pages.index.hero.sub" data-i18n-html>Add the <em>5–25 people</em> who matter. Write a line after you talk. Weft quietly surfaces who you've drifted from — on your phone, never in the cloud.</p>
+      <p class="hero-sub reveal-fade" data-i18n="pages.index.hero.sub" data-i18n-html>Add the <em>people who matter</em>. Write a line after you talk. Weft quietly surfaces who you've drifted from — stored in an on-device database.</p>
 
       <div class="hero-ctas reveal-fade">
         <a class="btn btn-primary" href="https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864">
@@ -379,10 +372,10 @@
         <a class="btn-quiet" href="#feel" data-i18n="common.seeHowItFeels">See how it feels →</a>
       </div>
 
-      <p class="hero-microcopy reveal-fade" data-i18n="pages.index.hero.ctaNote">Free for up to 7 people, forever. No account.</p>
+      <p class="hero-microcopy reveal-fade" data-i18n="pages.index.hero.ctaNote">Free for up to 7 people, forever. No Weft account.</p>
 
       <div class="hero-meta reveal-fade">
-        <span><span class="pip"></span> <span data-i18n="pages.index.hero.meta1">No account</span></span>
+        <span><span class="pip"></span> <span data-i18n="pages.index.hero.meta1">No Weft account</span></span>
         <span><span class="pip"></span> <span data-i18n="pages.index.hero.meta2">No analytics</span></span>
         <span><span class="pip"></span> <span data-i18n="pages.index.hero.meta3">No third-party SDKs</span></span>
         <span><span class="pip"></span> <span data-i18n="pages.index.hero.meta4">No AI on your notes</span></span>
@@ -460,8 +453,8 @@
   <div class="wrap glance-grid">
     <div class="glance-copy reveal-fade">
       <span class="eyebrow" data-i18n="pages.index.glance1.eyebrow">A daily moment</span>
-      <h3><span data-i18n="pages.index.glance1.h3Lead">Open. </span><em data-i18n="pages.index.glance1.h3Accent">See two people.</em><br/><span data-i18n="pages.index.glance1.h3Trail">Close.</span></h3>
-      <p data-i18n="pages.index.glance1.p">Today surfaces no more than three names — the people whose rhythm has lapsed. Each card carries the reason: an open thread you left, a date you wanted to remember, a follow-up you said yes to.</p>
+      <h3><span data-i18n="pages.index.glance1.h3Lead">Open. </span><em data-i18n="pages.index.glance1.h3Accent">See who matters.</em><br/><span data-i18n="pages.index.glance1.h3Trail">Close.</span></h3>
+      <p data-i18n="pages.index.glance1.p">Today surfaces a short, ranked list based on due threads, birthdays, and each person's rhythm. Each card carries the reason: an open thread you left, a date you wanted to remember, or time quietly passing.</p>
       <p class="pull" data-i18n="pages.index.glance1.pull" data-i18n-html>"If everyone's been seen recently, Weft says <em>nothing pressing</em>. Enjoy your day."</p>
     </div>
 
@@ -562,7 +555,7 @@
       <span class="eyebrow" data-i18n="pages.index.glance3.eyebrow">Open threads</span>
       <h3><span data-i18n="pages.index.glance3.h3Lead">Tomorrow,</span><br/><span data-i18n="pages.index.glance3.h3Trail">the app </span><em data-i18n="pages.index.glance3.h3Accent">remembers.</em></h3>
       <p data-i18n="pages.index.glance3.p1" data-i18n-html>Anything you marked <em>Follow up</em> re-surfaces on its date. Coffee plans, a book recommendation, a job interview you should ask about — held quietly until it's time, then folded into Today as a soft reason.</p>
-      <p data-i18n="pages.index.glance3.p2">Resolve a thread by writing the next note. The chain closes itself.</p>
+      <p data-i18n="pages.index.glance3.p2">Threads stay open until you mark them caught up. Resolved follow-ups remain in the history, and you can reopen one whenever you need it.</p>
     </div>
 
     <div class="phone-stage reveal-fade">
@@ -646,11 +639,11 @@
       </div>
       <div class="negation-item reveal-fade">
         <h3 data-i18n="pages.index.negation.items.ai.h">Not AI-powered</h3>
-        <p data-i18n="pages.index.negation.items.ai.p" data-i18n-html>No cloud LLM ever sees your notes. No auto-generated reminders. The whole point is that <em>you</em> wrote it.</p>
+        <p data-i18n="pages.index.negation.items.ai.p" data-i18n-html>No cloud LLM reads or writes your notes. No AI summaries or generated messages. The whole point is that <em>you</em> wrote it.</p>
       </div>
       <div class="negation-item reveal-fade">
         <h3 data-i18n="pages.index.negation.items.web.h">Not on the web</h3>
-        <p data-i18n="pages.index.negation.items.web.p">iPhone only — lock-screen + home-screen widgets, deeply native. We chose depth over reach. Watch face is a v1.1 maybe if anyone asks; Android can wait.</p>
+        <p data-i18n="pages.index.negation.items.web.p">iPhone only — lock-screen + home-screen widgets, deeply native. We chose depth over reach; there is no Android, web, or desktop app.</p>
       </div>
     </div>
   </div>
@@ -675,7 +668,7 @@
           </svg>
         </span>
         <h3 data-i18n="pages.index.features.items.rhythm.h">Gentle rhythm</h3>
-        <p data-i18n="pages.index.features.items.rhythm.p">Pick weekly, biweekly, monthly, or quarterly for each person. The pace bends to the relationship — not the other way around.</p>
+        <p data-i18n="pages.index.features.items.rhythm.p">Pick weekly, biweekly, monthly, or quarterly for each person. An optional generic daily reminder runs locally at the hour you choose.</p>
       </div>
 
       <div class="feature reveal-fade">
@@ -696,7 +689,7 @@
           </svg>
         </span>
         <h3 data-i18n="pages.index.features.items.icloud.h">iCloud, your way</h3>
-        <p data-i18n="pages.index.features.items.icloud.p">Off by default. Switch it on for end-to-end-encrypted sync across your iPhones — never anyone else's server.</p>
+        <p data-i18n="pages.index.features.items.icloud.p">Premium can sync through your private CloudKit database, encrypted in transit and at rest. Weft has no notes backend and cannot access those records.</p>
       </div>
 
       <div class="feature reveal-fade">
@@ -705,8 +698,8 @@
             <path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/>
           </svg>
         </span>
-        <h3 data-i18n="pages.index.features.items.export.h">Export, always</h3>
-        <p data-i18n="pages.index.features.items.export.p">One tap to PDF or Markdown. Your words are yours; the app is just a place to keep them. Leaving should never be sticky.</p>
+        <h3 data-i18n="pages.index.features.items.export.h">Export with Premium</h3>
+        <p data-i18n="pages.index.features.items.export.p">Premium exports every note to PDF or Markdown in one tap. The files stay yours; the app is just a place to keep your words.</p>
       </div>
 
       <div class="feature reveal-fade">
@@ -742,13 +735,13 @@
         <ul>
           <li data-i18n="pages.index.pricing.free.f1">Up to 7 people</li>
           <li data-i18n="pages.index.pricing.free.f2">Notes, threads, and a daily Today</li>
-          <li data-i18n="pages.index.pricing.free.f3">Lock-screen widget (one-person)</li>
-          <li class="off" data-i18n="pages.index.pricing.free.f4">iCloud sync across devices</li>
-          <li class="off" data-i18n="pages.index.pricing.free.f5">Apple Shortcuts integration</li>
-          <li class="off" data-i18n="pages.index.pricing.free.f6">PDF & Markdown export</li>
+          <li data-i18n="pages.index.pricing.free.f3">All widget sizes (large shows a preview)</li>
+          <li class="off" data-i18n="pages.index.pricing.free.f4">Premium only: iCloud sync across devices</li>
+          <li data-i18n="pages.index.pricing.free.f5">Three Siri & Shortcuts actions</li>
+          <li class="off" data-i18n="pages.index.pricing.free.f6">Premium only: PDF & Markdown export</li>
         </ul>
         <a class="tier-cta" href="https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864" data-i18n="pages.index.pricing.free.cta">Start free</a>
-        <span class="tier-foot" data-i18n="pages.index.pricing.free.foot">Local-only. No account.</span>
+        <span class="tier-foot" data-i18n="pages.index.pricing.free.foot">Local-only. No Weft account.</span>
       </div>
 
       <div class="tier lifetime reveal-fade">
@@ -762,8 +755,8 @@
         <ul>
           <li data-i18n="pages.index.pricing.lifetime.f1">Everything in Premium</li>
           <li data-i18n="pages.index.pricing.lifetime.f2">Unlimited people</li>
-          <li data-i18n="pages.index.pricing.lifetime.f3">End-to-end encrypted iCloud sync</li>
-          <li data-i18n="pages.index.pricing.lifetime.f4">Home-screen widgets (all sizes)</li>
+          <li data-i18n="pages.index.pricing.lifetime.f3">Private iCloud sync</li>
+          <li data-i18n="pages.index.pricing.lifetime.f4">Full large-widget reasons + caught-up action</li>
           <li data-i18n="pages.index.pricing.lifetime.f5">Photo memories on notes</li>
           <li data-i18n="pages.index.pricing.lifetime.f6">PDF & Markdown export</li>
         </ul>
@@ -781,11 +774,11 @@
         <div class="tier-yearly" data-i18n="pages.index.pricing.premium.yearlyNote">or $2.99/month · 7-day free trial on yearly</div>
         <ul>
           <li data-i18n="pages.index.pricing.premium.f1">Unlimited people</li>
-          <li data-i18n="pages.index.pricing.premium.f2">End-to-end encrypted iCloud sync</li>
-          <li data-i18n="pages.index.pricing.premium.f3">Home-screen widgets (all sizes)</li>
+          <li data-i18n="pages.index.pricing.premium.f2">Private iCloud sync</li>
+          <li data-i18n="pages.index.pricing.premium.f3">Full large-widget reasons + caught-up action</li>
           <li data-i18n="pages.index.pricing.premium.f4">Photo memories on notes</li>
           <li data-i18n="pages.index.pricing.premium.f5">PDF & Markdown export</li>
-          <li data-i18n="pages.index.pricing.premium.f6">Apple Shortcuts + custom accent</li>
+          <li data-i18n="pages.index.pricing.premium.f6">Everything in Free</li>
         </ul>
         <a class="tier-cta" href="https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864" data-i18n="pages.index.pricing.premium.cta">Start the trial</a>
         <span class="tier-foot" data-i18n="pages.index.pricing.premium.foot">Family sharing enabled. Cancel anytime.</span>
@@ -811,7 +804,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.data.a" data-i18n-html>By default, no. Weft writes to your phone's local database — that's it. If you switch on iCloud sync, Apple's private database encrypts each note end-to-end with your iCloud key. Weft has no servers, no analytics endpoint, and no third-party SDKs that phone home.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.data.a" data-i18n-html>Weft stores notes in an on-device database. When Premium iCloud sync is enabled in Weft, Apple processes synced records in the user's private CloudKit database and encrypts them in transit and at rest. Weft has no notes backend, analytics endpoint, or third-party SDKs, and cannot access private CloudKit records.</div>
       </details>
 
       <details class="faq-item">
@@ -821,7 +814,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.ai.a" data-i18n-html>Because the value is in <em>you</em> writing the sentence. An AI that auto-summarizes your last text exchange may be technically possible, but it'd hollow the app out. v2 may quietly use on-device Apple Intelligence for tiny things — never to write notes for you.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.ai.a" data-i18n-html>Because the value is in <em>you</em> writing the sentence. Weft does not auto-summarize conversations or generate messages, and no cloud LLM reads or writes your notes.</div>
       </details>
 
       <details class="faq-item">
@@ -841,7 +834,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.stopPaying.a" data-i18n-html>Your data stays. The app reverts to the free tier limits — seven people visible, sync paused — but you keep every note ever written, and you can export the lot to PDF or Markdown with one tap. Subscriptions buy features, not your words.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.stopPaying.a" data-i18n-html>Your existing people, notes, and attached photos remain. If you already have seven or more people, you cannot add another, and adding new photo attachments requires Premium. iCloud sync, PDF/Markdown export, and the full large-widget reasons and caught-up action are unavailable until you restore Premium. Subscriptions buy features, not your words.</div>
       </details>
 
       <details class="faq-item">
@@ -861,7 +854,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.import.a" data-i18n-html>v1 imports from Apple Contacts only, and only the names you pick. CSV / Notion / Google import are on the maybe pile for v1.1 — but Weft is intentionally small, and most people who try to import a thousand contacts realize halfway in that they meant fifteen.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.import.a" data-i18n-html>Weft does not import from Apple Contacts, Google Contacts, CSV, or Notion. You add each person manually, so the app never needs Contacts permission and your small circle stays intentional.</div>
       </details>
 
       <details class="faq-item">
@@ -871,7 +864,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.gift.a" data-i18n-html>Open Weft, tap the gear icon to open Settings, then <em>Redeem a gift code</em>. (Or on the paywall: <em>Have a code? Redeem</em>.) Paste your code into Apple's redemption sheet — if it's a Lifetime gift, Premium activates immediately. No account, no signup. Gift codes come from us directly to people we want to hand the app to (press, friends, occasional giveaways); we don't sell them through the site.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.gift.a" data-i18n-html>Open Weft, tap the gear icon to open Settings, then <em>Redeem a gift code</em>. (Or on the paywall: <em>Have a code? Redeem</em>.) Paste your code into Apple's redemption sheet — if it's a Lifetime gift, Premium activates immediately. No Weft account or signup is required. Gift codes come from us directly to people we want to hand the app to (press, friends, occasional giveaways); we don't sell them through the site.</div>
       </details>
 
       <details class="faq-item">
@@ -891,7 +884,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.bestPrivate.a" data-i18n-html>If "private" matters more than "powerful," Weft is built for exactly that. It keeps notes on the 5–25 people who matter most — on-device by default, with optional end-to-end-encrypted iCloud sync, no analytics, and no cloud AI ever reading your words. Free for up to 7 people, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime. iPhone, iOS 26+.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.bestPrivate.a" data-i18n-html>If "private" matters more than "powerful," Weft is built for exactly that. It keeps notes for a small circle in an on-device database, with private iCloud sync for Premium, no analytics, and no cloud AI reading or writing your words. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+.</div>
       </details>
 
       <details class="faq-item">
@@ -901,7 +894,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.noAi.a" data-i18n-html>Yes — Weft. No cloud LLM ever reads your notes, and nothing is auto-summarized or enriched; you write the sentence, the app simply remembers it. It's a small, on-device notebook for 5–25 close people. Free for up to 7, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime, on iPhone with iOS 26+.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.noAi.a" data-i18n-html>Yes — Weft. No cloud LLM reads or writes your notes, and nothing is auto-summarized or enriched; you write the sentence, the app simply remembers it. It is a small-circle, local-first notebook. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+.</div>
       </details>
 
       <details class="faq-item">
@@ -911,7 +904,7 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.keepInTouch.a" data-i18n-html>Add the 5–25 people who matter most, write a line after you talk, and let Weft quietly surface who you've drifted from — no streaks, no pressure. It's a calm, on-device notebook for friends and family, not a network of thousands. Free for up to 7 people, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime. iPhone, iOS 26+.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.keepInTouch.a" data-i18n-html>Add the people who matter most, write a line after you talk, and let Weft quietly surface who you may have drifted from — no streaks, no pressure. An optional generic daily reminder can run locally at the hour you choose. Free for up to 7 people; Premium supports unlimited people. iPhone, iOS 26+.</div>
       </details>
 
       <details class="faq-item">
@@ -921,18 +914,9 @@
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
           </span>
         </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.calmerDex.a" data-i18n-html>Weft. Where Dex is built for networkers keeping up with thousands of professional contacts, Weft caps at 25 close people, uses journal vocabulary instead of sales vocabulary, and stays on-device with no cloud AI. It's far cheaper too: free for up to 7 people, then $2.99/mo, $18.99/yr (7-day trial), or $39.99 lifetime. See the full <a href="/vs/dex">Weft vs Dex comparison</a>.</div>
+        <div class="faq-a" data-i18n="pages.index.faq.items.calmerDex.a" data-i18n-html>Weft. Where Dex is built for networkers keeping up with thousands of professional contacts, Weft is designed around a small circle, uses journal vocabulary instead of sales vocabulary, and stores notes in an on-device database without cloud AI. Free supports 7 people and Premium is unlimited. See the full <a href="/vs/dex">Weft vs Dex comparison</a>.</div>
       </details>
 
-      <details class="faq-item">
-        <summary class="faq-q">
-          <span data-i18n="pages.index.faq.items.watch.q">When will the Apple Watch app ship?</span>
-          <span class="marker">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v10M3 8h10" stroke-linecap="round"/></svg>
-          </span>
-        </summary>
-        <div class="faq-a" data-i18n="pages.index.faq.items.watch.a" data-i18n-html>It's on the v1.1 roadmap — demand-driven. We'd rather ship a Watch face that surfaces one person at a time well than ship it as decoration. If you'd genuinely use it, email <a href="mailto:hello@getweft.xyz">hello@getweft.xyz</a> with a sentence — we keep a tally. Once enough people are waiting, we'll build it.</div>
-      </details>
     </div>
   </div>
 </section>
@@ -970,7 +954,7 @@
       <article class="learn-block reveal-fade">
         <h3 data-i18n="pages.index.learn.vs.h">How Weft differs from Dex, Clay, Folk, and other personal CRMs</h3>
         <p data-i18n="pages.index.learn.vs.p1">The personal CRM market splits into two patterns. <strong>Networker tools</strong> like Dex and Clay are designed for thousands of contacts, LinkedIn-style enrichment, and broadcast follow-ups — useful if you're a founder building a Rolodex, less so if you just want to remember your closest twenty people. <strong>Workplace CRM spillover</strong> like Folk CRM repackages sales pipelines for personal use; pipelines feel like work even when relabeled.</p>
-        <p data-i18n="pages.index.learn.vs.p2">Weft sits in a third lane. The cap is intentional (five to twenty-five people). The vocabulary is borrowed from journaling, not from sales — notes, threads, rhythm — never "lead," "stage," "engagement." Nothing is shared, nothing is public, nothing is auto-summarized by AI. The whole product is sized around a single idea: that the small circle deserves a calmer, more private surface than the networker apps offer.</p>
+        <p data-i18n="pages.index.learn.vs.p2">Weft sits in a third lane. It is designed around a small circle, with seven people free and unlimited people in Premium. The vocabulary is borrowed from journaling, not from sales — notes, threads, rhythm — never "lead," "stage," "engagement." Nothing is shared, nothing is public, nothing is auto-summarized by AI.</p>
         <p data-i18n="pages.index.learn.vs.p3">If you want auto-pulled contact feeds, LinkedIn integration, or shared workspaces, those products are excellent at it. If you want a quiet, on-device notebook that remembers what you can't, that's Weft.</p>
         <p style="margin-top:16px; font-size: 14.5px;">
           Read the full comparisons:
@@ -982,8 +966,8 @@
 
       <article class="learn-block reveal-fade">
         <h3 data-i18n="pages.index.learn.platform.h">Why iOS-only, why iOS 26</h3>
-        <p data-i18n="pages.index.learn.platform.p1">Weft is built for iOS 26 specifically — native Liquid Glass surfaces, lock-screen + home-screen widgets, Apple Shortcuts, end-to-end-encrypted CloudKit sync. We chose depth over reach: an app that feels like part of the operating system instead of a cross-platform shell that feels like part of none. An Apple Watch face is on the v1.1 roadmap if there's demand.</p>
-        <p data-i18n="pages.index.learn.platform.p2">Practically: no Android, no web app, no desktop client. Your private notes stay in your iCloud private database, never on a Weft server (because there is no Weft server).</p>
+        <p data-i18n="pages.index.learn.platform.p1">Weft is built for iOS 26 specifically — native Liquid Glass surfaces, lock-screen + home-screen widgets, Apple Shortcuts, and private CloudKit sync for Premium. We chose depth over reach: an app that feels like part of the operating system instead of a cross-platform shell that feels like part of none.</p>
+        <p data-i18n="pages.index.learn.platform.p2">Practically: no Android, web, or desktop app. Notes live in an on-device database; when Premium iCloud sync is enabled in Weft, synced records use your private CloudKit database. Weft has no notes backend and cannot access private CloudKit records.</p>
       </article>
     </div>
   </div>
@@ -994,7 +978,7 @@
 <section class="cta-strip" id="download">
   <div class="wrap">
     <h2 class="reveal-fade"><span data-i18n="pages.index.cta.h2Line1">Keep the people</span><br/><em data-i18n="pages.index.cta.h2Accent">who keep you.</em></h2>
-    <p class="reveal-fade" data-i18n="pages.index.cta.p">Free for up to seven. Forever. No account, no card, no email.</p>
+    <p class="reveal-fade" data-i18n="pages.index.cta.p">Free for up to seven. Forever. No Weft account, no card, no email.</p>
     <div class="btn-pair reveal-fade">
       <a class="btn btn-primary" href="https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

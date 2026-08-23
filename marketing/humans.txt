@@ -7,7 +7,7 @@
 
 /* SITE */
 
-  Last update: 2026/05/16
+Last update: 2026/08/24
   Language: English, 日本語
   Doctype: HTML5
   Hosting: Vercel
@@ -23,6 +23,6 @@
 
   Calm over productive.
   Content over chrome.
-  On-device by default.
+  On-device storage.
   No analytics, no AI training on user data.
-  Made for the 5–25 people who matter, not the network you wish you had.
+  Made for the people who matter, not the network you wish you had.
