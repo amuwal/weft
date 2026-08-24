@@ -5,6 +5,36 @@ in `LOG.md` with the date and what came back.
 
 **Status legend:** `TODO` · `SUBMITTED (date)` · `LIVE (url)` · `REJECTED (reason)`
 
+> **Status 2026-08-24 — owner-gated for the 13th consecutive run.** Everything below §0 is a
+> publishing action taken in the owner's name: creating a directory listing, posting to HN or
+> Product Hunt, sending the crm.org correction. A scheduled run with nobody present is not the
+> place to take them, so no submission has been made. The copy is written and, as of today, matches
+> the new positioning. GSC on 2026-08-24: 33 external links from 3 domains — apple.com 28,
+> reddit.com 3 (our own self-posts), appagg.com 2. **Zero third-party links, unchanged for 13
+> runs.** This file is the only lever left that changes that number.
+
+---
+
+## v1.1 App Store release notes
+
+### English
+
+Getting started is smoother, and privacy-sensitive features now wait for your choice.
+
+- Guided setup helps you add your first person and first note.
+- iCloud sync and the daily reminder stay off until you turn them on.
+- Deletion and privacy wording is clearer.
+- Small fixes and polish throughout.
+
+### 日本語
+
+はじめの設定をわかりやすくし、プライバシーに関わる機能を自分で選べる初期設定に整えました。
+
+- 最初の人と最初のメモを追加するガイドを追加しました。
+- iCloud同期と1日1回の通知は、自分でオンにするまでオフです。
+- 削除とプライバシーの説明をより明確にしました。
+- 細かな修正と仕上げを行いました。
+
 ---
 
 ## 0. Blocked on the owner — do these first, they gate everything
@@ -178,11 +208,12 @@ Notion. High domain authority, and it is a common source for AI answer engines.
 > **Name:** Weft: Personal CRM Journal
 > **Category:** Personal CRM / Productivity · **Platform:** iOS
 > **License:** Freemium
-> **Short description:** A private, on-device personal CRM for iOS. Weft holds the 5-25 people you
-> actually want to stay close to — not a contact database. You write one line about someone after
-> you talk; the app remembers it and quietly reminds you who you have not spoken to in a while.
-> There is no account, no server, and no cloud AI. Notes stay on your phone unless you turn on
-> Apple's end-to-end-encrypted iCloud sync. Free for 7 people forever; $18.99/year or $39.99 once.
+> **Short description:** A private, local-first personal CRM for iOS, designed for the small circle
+> you actually want to stay close to — not a contact database. Write one line after you talk; Weft
+> keeps it in context and surfaces a short Today list. There is no Weft account or notes backend,
+> and no cloud AI reads or writes your notes. Premium users can explicitly enable private iCloud
+> sync; synced records are encrypted in transit and at rest. Free for 7 people forever; Premium
+> supports unlimited people for $18.99/year or $39.99 once.
 
 ### Other directories — `TODO`
 - **Product Hunt** — see §2, needs a scheduled date.
@@ -200,7 +231,7 @@ Google you lose most of the compounding benefit.
 ### Show HN — `TODO`
 Post Tue-Thu, 8-10am ET. Title must start `Show HN:`. No marketing voice; HN punishes it.
 
-> **Title:** Show HN: Weft – an on-device personal CRM for the 25 people you actually care about
+> **Title:** Show HN: Weft – a local-first personal CRM for your small circle
 >
 > **Body:**
 > I built this because I realised I had not called my closest friend in four months, and I only
@@ -208,13 +239,14 @@ Post Tue-Thu, 8-10am ET. Title must start `Show HN:`. No marketing voice; HN pun
 >
 > Every personal CRM I tried was built for networkers — thousands of contacts, LinkedIn
 > enrichment, pipeline views. I did not want a pipeline for my friends. I wanted somewhere to
-> write "she is worried about her mum's surgery on the 14th" and be reminded of it before I next
-> called her.
+> write "she is worried about her mum's surgery on the 14th" and see that open thread when I next
+> checked who was on my mind.
 >
-> So Weft caps you at ~25 people on purpose. There is no account and no server — I cannot see your
-> notes because there is nowhere for them to go. Storage is on-device, with optional iCloud sync
-> that is end-to-end encrypted by Apple. No cloud LLM anywhere in the product; I think an
-> auto-generated summary of a friend defeats the point.
+> So Weft is designed around a small circle: free supports seven people, and Premium supports
+> unlimited people. Notes stay local by default. Premium users can explicitly
+> enable private CloudKit sync, where records are encrypted in transit and at rest. There is no
+> Weft notes backend, and Weft cannot access those private records. No cloud LLM reads or writes
+> your notes; I think an auto-generated summary of a friend defeats the point.
 >
 > Trade-offs, honestly: iOS 26 only, so most of the world cannot run it. No web app. No import,
 > so you type the names in yourself. If you need to track 500 people, Dex or Mesh will serve you
@@ -243,7 +275,7 @@ and often earns a mention.
 > Pro at $10/month billed annually.
 >
 > Unrelated, and entirely up to you: I make a small iOS personal CRM called Weft
-> (https://getweft.xyz) — on-device, no account, capped at ~25 people by design. It is a
+> (https://getweft.xyz) — local-first, no Weft account, and designed around a small circle. It is a
 > deliberately narrow tool and not a fit for every roundup, but if you ever cover the
 > privacy-first end of the category I would be glad to answer questions.
 >
@@ -259,15 +291,38 @@ Four live "best personal CRM" roundups that already rank and that periodically r
 entries. A mention in any of them is a real third-party link — currently the site has **zero**.
 These are *inclusion* requests, not attempts to outrank the page.
 
-- **Dex — "Personal CRMs in 2026: The Complete List (60+ Apps Compared)"**
-  `getdex.com/blog/personal-crm-list/` — a competitor, but the page's whole premise is
-  exhaustiveness, which makes inclusion a reasonable ask rather than a favour.
-- **`yourpond.io/blog/best-personal-crm-apps-2026`**
-- **`blablanote.com/blog/best-personal-crm-apps/`**
-- **iGeeksBlog — "Best CRM Apps for iPhone and iPad in 2026"**
-  `igeeksblog.com/best-iphone-crm-apps/` *(found 2026-08-23 during the third-party-mention
-  check — iOS-specific, so a better fit than the generic lists above. Confirm it still lists
-  apps before writing.)*
+**⚠️ Target list re-verified 2026-08-25 — two of the four were wrong.**
+
+- **🔴 Dex — "Personal CRMs in 2026: The Complete List (60+ Apps Compared)"**
+  `getdex.com/blog/personal-crm-list/` — **DEAD, HTTP 404** as of 2026-08-25. Dex serves its own
+  "Page not found". Removed as a target. The live replacement is
+  `getdex.com/blog/personal-crm-for-networking/` (16 Jan 2026, Kevin Sun), which lists Dex, Clay
+  (noted as now Mesh), Monica, Covve, Notion, Airtable, folk, Regards, Contacts+, Orvo and a
+  "Shut-Down Personal CRMs" section. Competitor-owned and realistically unpitchable — keep it as
+  competitive intel, not as an outreach target.
+- **🟢 `yourpond.io/blog/best-personal-crm-apps-2026`** — live, still a roundup ("The 5 Best
+  Personal CRM Apps in 2026, Tested Hands-On"), covers Dex, Clay, Monica, Cloze. Contact
+  `hello@yourpond.io`; solo founder Emily Hyeamang (LilyPadLabs), per `yourpond.io/about`.
+  Competitor-owned but indie-to-indie — **highest odds of a human reply.**
+- **🟢 `blablanote.com/blog/best-personal-crm-apps/`** — live, still a roundup, covers Dex, Clay,
+  Monica, folk, Covve, Notion. Contact `hello@blablanote.com` or the form at
+  `blablanote.com/contact/`.
+- **🟡 iGeeksBlog — "Best CRM Apps for iPhone and iPad in 2026"**
+  `igeeksblog.com/best-iphone-crm-apps/` — live, but **it is a sales-CRM roundup, not a personal
+  CRM roundup**: the actual list is Zendesk Sell, Contacts Journal CRM, Zoho, Nimble, Salesmate,
+  MS Dynamics, Insightly, OnePageCRM, Capsule. Dex, Clay/Mesh and Monica are not on it. An
+  inclusion ask would be a category mismatch. If pitched at all, pitch it as a *review request*
+  via `igeeksblog.com/contact/` (the form has a "Review Request" subject option), not as an
+  addition. Note `/contact-us/` returns HTTP 410 — use `/contact/`.
+- **🟢 `intriq.app/blog/best-personal-crm-apps-for-iphone/`** — live, covers Dex, Monica, Covve.
+  Contact `support@intriq.app` or `intriq.app/feedback/`. Competitor-owned (iPhone personal CRM).
+- **🟢 `dextr.app/articles/best-personal-crm-apps-in-2026/`** — live, covers Dex, Clay, Monica,
+  folk, Notion, Airtable, Contacts+. Contact `support@dextr.app` (per `dextr.app/support/`).
+  Competitor-owned (iOS personal CRM).
+
+**Pattern worth naming:** five of the seven live personal-CRM roundups are published by direct
+competitors. The only genuinely independent, pitchable outlet in the set is **crm.org** — and
+iGeeksBlog, which does not actually cover this category. That is the shape of the niche.
 
 Draft — keep it short, factual, and easy to say yes to. Send as the owner.
 
@@ -276,8 +331,9 @@ Draft — keep it short, factual, and easy to say yes to. Send as the owner.
 > Hi — I build Weft, a personal CRM for iOS. I saw your roundup of personal CRM apps and
 > wondered whether it's worth a line.
 >
-> The short version: it's on-device only, no account and no sync server, so notes about people
-> never leave the phone. Free, iOS 26+. It's a one-person project, released May 2026.
+> The short version: notes stay local by default, there is no Weft account or notes backend, and
+> no cloud AI reads or writes them. Premium users can explicitly enable private CloudKit sync.
+> Free for up to 7 people, iOS 26+. It's a one-person project, released May 2026.
 >
 > https://getweft.xyz · https://apps.apple.com/us/app/weft-personal-crm-journal/id6770074864
 >
@@ -288,6 +344,27 @@ Draft — keep it short, factual, and easy to say yes to. Send as the owner.
 
 **Rules:** one email each, no follow-up chasing, and never offer anything in exchange for a link.
 Log what comes back.
+
+### 📨 Gmail drafts created 2026-08-25 — `DRAFTED, NOT SENT`
+
+Four drafts are sitting in the owner's Gmail Drafts folder. **Nothing was sent** — sending is the
+owner's call and takes one click each. They are one click from being the first real outreach in
+15 runs.
+
+| Draft | To | Subject |
+|---|---|---|
+| crm.org correction (§3) | `info@crm.org` | Correction for your personal CRM roundup — Clay is now Mesh |
+| Pond inclusion | `hello@yourpond.io` | Weft (iOS) for your personal CRM roundup |
+| BlaBlaNote inclusion | `hello@blablanote.com` | Weft (iOS) for your personal CRM roundup |
+| Dextr inclusion | `support@dextr.app` | Weft (iOS) for your "Best Personal CRM Apps in 2026" list |
+
+Not drafted: **intriq.app** (`support@intriq.app`) — duplicate the BlaBlaNote draft if wanted;
+**iGeeksBlog** — wrong category, see above.
+
+Each draft states where Weft is worse (iOS 26 only, iPhone only, no import, no reviews) before it
+states anything good. That is deliberate: it is true, it is the site's voice, and it makes the
+email easy to act on rather than easy to delete.
+
 
 ## 4. Indie iOS press — `TODO`
 
@@ -304,31 +381,113 @@ name `Weft: Personal CRM Journal` · v1.0.2 (2026-08-04) · first released 2026-
 requires iOS 26.0 · free with IAP · Lifestyle / Productivity · 0 ratings.
 
 > **Pitch (keep it this short):**
-> Weft is a personal CRM for iOS that caps you at ~25 people on purpose. No account, no server, no
-> cloud AI — notes live on device, with optional E2EE iCloud sync. Built by one person in Tokyo.
-> Free for 7 people; $18.99/yr or $39.99 once. Happy to send a promo code.
+> Weft is a local-first personal CRM for iOS, designed for a small circle. There is no Weft account
+> or notes backend, and no cloud AI reads or writes notes. Premium users can explicitly enable
+> private CloudKit sync. Built by one person in Tokyo. Free for 7 people; Premium supports unlimited
+> people for $18.99/yr or $39.99 once. Happy to send a promo code.
 > https://getweft.xyz
 
 ---
 
-## 5. Reddit — `TODO`, read the rules first
+## 5. Reddit — `TODO`, rules read first-hand 2026-08-25
 
 **Cold start, corrected 2026-08-13.** The 3 Reddit links GSC reports are **our own** — two
 self-posts by `u/Cold-Tear-968` in **r/apps** (1 upvote, 0 comments) and **r/sideprojects**. An
 earlier note claimed these were unprompted third-party mentions and a warm entry point. They are
 not; there is no existing thread to join.
 
-**Treat the r/apps result as a test that failed.** "[iOS] I made Weft — a calm personal CRM for
-the 5–25 people you actually care about (no AI, no streaks)" earned 1 upvote and no comments.
-Do not recycle that framing. The problem-story approach below is untested and is the next thing
-to try.
+**Treat the r/apps result as a test that failed.** The small-circle product framing earned 1
+upvote and no comments. Do not recycle it.
 
-**~39% of the obvious subreddits ban self-promotion outright. A ban is permanent and public.**
-Check each subreddit's rules page and posting history before writing anything.
+### 🔴 Do not post. Rules read directly from each sub's `/about/rules.json`, 2026-08-25.
 
-Plausible, in rough order of tolerance: r/iosapps (has a promo thread), r/apple (very strict),
-r/productivity (strict), r/digitalminimalism (topical fit, strict), r/SideProject (permissive),
-r/iOSProgramming (dev-angle post, permissive).
+Every one of these bans self-promotion outright; several name app promotion specifically and
+state that violations are permanent bans. The playbook's "~39% ban it" estimate was, if anything,
+optimistic for the obvious subs.
 
-Best approach is a story post about the *problem* that mentions the app once at the end, not a
-launch announcement.
+`r/productivity` · `r/ADHD` · `r/Journaling` · `r/digitalminimalism` · `r/NoteTaking` ·
+`r/privacy` · `r/simpleliving` · `r/Anticonsumption` · `r/selfimprovement` · `r/Productivitycafe`
+
+Specifics worth remembering:
+- **r/ADHD** — "No ads or app promotion… Violations = permanent ban. NO EXCEPTIONS."
+- **r/Journaling** — the rule title is literally "App promotion will get you banned."
+- **r/productivity** — bans self-promotion "even if asked for recommendations."
+- **r/NoteTaking** — bans paid *and freemium* apps; open source only. Weft is freemium.
+- **r/privacy** — bans closed-source privacy software, and app posts are on hold entirely.
+- **r/selfhosted** — wrong audience, not just a rules problem: mobile apps are allowed only as
+  companions to a self-hosted backend. Weft has no backend at all.
+
+**🔴 `r/PersonalCRM` is dead.** 9 subscribers, `subreddit_type: restricted`,
+`restrict_posting: true`. Build nothing on it. (It looks like the obvious target; it is not.)
+
+### 🟢 The three that have no self-promotion rules at all
+
+Verified: each returns **zero rules** from `/about/rules.json`.
+
+- **`r/CRMSoftware`** — 12,592 subs. Small, but perfectly qualified, and it is where the live
+  conversation actually is. Dex's own founder posts there.
+- **`r/CRM`** — 56,574 subs.
+- **`r/SideProject`** — 817,732 subs. Big and promo-tolerant by design.
+
+### 🟡 Conditional — real hoops, worth clearing
+
+- **`r/iosapps`** — needs **10 points of local karma** earned by commenting in the sub first;
+  self-promotion capped at once per developer per 30 days; non-qualifiers are confined to the
+  monthly App Shelf Megathread; flair required (Freemium). **Notable: the sub bans generative-AI
+  and AI-wrapped apps, which makes Weft's no-AI-on-notes stance an asset rather than a
+  liability here.** This is the best-fit large sub, and the karma requirement is a week of
+  genuine commenting, not a trick.
+- **`r/apple`** — developer self-promotion allowed **on Sundays only** (California time),
+  self-post only, with organic-participation requirements enforced.
+- **`r/ProductivityApps`** — once a month, needs 10 community karma.
+- **`r/iphone`** — must modmail the mods first.
+- **`r/PKMS`** — for-profit systems go in the monthly self-promotion thread or you get banned.
+- **`r/macapps`** — same shape as r/iosapps, but **Weft has no Mac app**, so it is a poor fit.
+
+### Two live threads worth an honest reply
+
+These are real, open, and in a zero-rules sub. A reply is not a launch — it is answering someone
+who asked, with the disclosure up front and the limitations stated.
+
+1. **r/CRMSoftware, 2026-07-26** — "Best Personal CRM for Relationship Management and Contact
+   Reminders", 9 points / 40 comments.
+   `reddit.com/r/CRMSoftware/comments/1v6rzm7/`
+   The clearest switching signal found anywhere: a user tried Dex, liked it, and will not pay
+   $144/year — and says they are *still looking*. Dex's founder is in the thread.
+2. **r/CRMSoftware, 2026-08-20** — "Need a Personal CRM That Helps Me Remember People",
+   8 points / 14 comments. `reddit.com/r/CRMSoftware/comments/1vtisvm/`
+   A former Dex user objects to the price and to Dex auto-appending data to every contact. Dex's
+   team replies in-thread; someone else drops a Mesh affiliate link.
+
+**Paste-ready reply — use as a comment, not a post. Owner sends it, from an account that has
+commented elsewhere first.**
+
+> Disclosure up front: I make one of these, so discount accordingly.
+>
+> If you want the thing that remembers your whole network — job changes, last email, LinkedIn —
+> Dex and Mesh genuinely do that and nothing I've built comes close. That's worth the money if
+> your network is your work.
+>
+> The thing neither of them does well is the *small* version. I wanted somewhere to write "she's
+> worried about her mum's surgery on the 14th" and see that again next time I thought about her.
+> Seven people, not seven hundred. So I built Weft for that. Notes stay on the phone, there's no
+> account, and no AI reads them — which is a feature to me and a missing feature to plenty of
+> other people.
+>
+> Honestly, the reasons not to: iOS 26 or newer only, iPhone only, no import at all, and it's
+> three months old with no reviews. If any of those are dealbreakers, Dex is the safer answer and
+> I'd rather you used it than were disappointed.
+>
+> https://getweft.xyz
+
+**Rules for this, and they are not negotiable:** disclose in the first line, state the
+limitations before the pitch, recommend the competitor where the competitor is genuinely better,
+one comment per thread, and no follow-up if it lands badly. If it reads like marketing in a
+zero-rules sub, the sub gets rules.
+
+### The lifetime-pricing signal
+
+Two separate threads — r/macapps 2026-06-12 (25 comments) and r/iosapps 2026-03-29 (36
+comments) — show active resentment of *subscriptions* for apps that sync via the user's own
+iCloud, and people explicitly asking for a lifetime option. Weft's $39.99 one-time tier answers
+a complaint the category keeps generating. Lead with it, not with the yearly price.

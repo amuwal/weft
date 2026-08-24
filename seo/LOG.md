@@ -4,6 +4,576 @@ Newest entries at the top. One entry per run. Be specific and be honest about fl
 
 ---
 
+## 2026-08-25 — 🟢 GSC DOES EXPOSE THE INDEXED-URL LIST. Natural discovery has fired TWICE, not once. And the first outreach is drafted.
+
+Two standing beliefs corrected today, both by looking rather than inferring. And for the first
+time in fifteen runs there is outreach sitting somewhere a human can send it.
+
+### 🟢 CORRECTION 1: the indexed-URL list exists, and it answers yesterday's open question
+
+Yesterday's entry recorded *"13th URL identity NOT ESTABLISHED (GSC exposes no indexed-URL list
+for a domain property)"*. **That is wrong.** Page indexing → **"View data about indexed pages"**
+→ `/index/drilldown?resource_id=…&pages=ALL_URLS` returns an **Examples** table of every indexed
+URL with its last-crawled date, and it paginates to the full 13. It works fine on a domain
+property. **Eighth inherited blocking-negative to dissolve on re-test** — and the third caused by
+not clicking something rather than by anything being broken.
+
+The full indexed set, read directly, sorted by last crawl:
+
+| URL | Last crawled |
+|---|---|
+| `/about?lang=ja` | **Aug 21** |
+| `/feature-requests?lang=ja` | Aug 17 |
+| `/` | Aug 17 |
+| `/about` | Aug 17 |
+| `/feature-requests` | Aug 17 |
+| `/press` | Aug 17 |
+| `/vs/folk` | Aug 17 |
+| `/vs/notion` | Aug 16 |
+| `/vs/dex` | Aug 16 |
+| `/52-weeks` | Aug 16 |
+| `/blog/why-another-personal-crm` | Aug 16 |
+| `/vs` | Aug 16 |
+| `/vs/clay` | Aug 16 |
+
+= the 9 requested on 08-16, plus `/`, plus `/feature-requests`, `/feature-requests?lang=ja` and
+`/about?lang=ja`. **The 13th URL is `/about?lang=ja`.** Open item closed by observation.
+
+### 🟢 CORRECTION 2: natural discovery has fired TWICE. "One page, once" is no longer true.
+
+Four consecutive runs (08-21 → 08-24) carried the finding *"natural discovery works but is not
+sustained — one page, once."* The indexed list disproves it. `/about?lang=ja` was **never
+requested** and was crawled **Aug 21**, four days after the Aug 17 `/feature-requests` event.
+
+So the correct statement is now: **natural discovery is running at roughly one new page every
+four days, and it is working the `?lang=ja` long tail first.** That is slow, but it is a rate,
+not a one-off. Practical consequence: a new page will get found without manual filing — the
+08-20 read was right and the three runs that narrowed it were over-correcting on the controls.
+
+The controls stay dark and stay useful: `/support`, `/feedback`, `/privacy`, `/terms` appear in
+**neither** the 13 indexed **nor** the 5 not-indexed. They are unknown to Google entirely, 9 days
+after the internal-link deploy. Known total is 18.
+
+**Also established:** the single **"Crawled – currently not indexed"** page is
+`https://getweft.xyz/?lang=ja`, last crawled **May 26 2026**. Not a control page, not a content
+page — a homepage language variant. All 5 not-indexed URLs are variants/redirects. Nothing in
+that bucket needs fixing.
+
+### 🔴 CLICKS 3 → 1. It is window ageing. Do not report it as a decline.
+
+Headline: **116 impressions / 1 click / 0.9% CTR / position 20.1** (was 119 / 3 / 2.5% / 18.4).
+
+Decomposition, exact for the **7th straight day**, and this time the per-page table proves it
+rather than arithmetic alone:
+
+- Window advanced **May 22–Aug 21 → May 23–Aug 22**. Aug 22 entered with **3 impressions, 0
+  clicks, position 50.3**. Last update 6h ago.
+- Per-page deltas: **homepage −5 impressions and −2 clicks**; `/vs` **+2**; `/about` **+1**.
+  Net −2 on the row sum (124 → 122), and the two lost clicks are **entirely on the homepage**,
+  on old brand queries, from a day that aged out of the window. Nothing new broke.
+- **Every day from Aug 11 to Aug 22 logged zero clicks.** There has not been a new click in
+  12 days. That is the real, unflattering statement — not "clicks fell."
+- Derived, **not directly observed**: the day that aged off (May 22) carried 6 impressions and
+  2 clicks. GSC ignored `start_date`/`end_date` URL params, so the custom range was not read.
+  Recorded as derived. May 22 is day 2 after the App Store release, so a small launch bump is
+  the plausible source.
+
+**Aug 22 is the third day on record where 100% of impressions came from non-homepage pages**
+(after Aug 18 and Aug 19). `/vs` took 2 of the 3.
+
+### Per-page, with position
+
+| Page | Clicks | Impr | Position | vs 08-24 |
+|---|---|---|---|---|
+| `/` | 1 | 92 | 12.8 | −2c, −5i, 12.3 → 12.8 |
+| `/vs` | 0 | 11 | 57.6 | +2i, 54.1 → 57.6 |
+| `/vs/folk` | 0 | 8 | 61.6 | flat |
+| `/vs/clay` | 0 | 2 | 4.5 | flat |
+| `/?lang=ja` | 0 | 2 | 5.0 | flat |
+| `/52-weeks` | 0 | 2 | 7.0 | flat |
+| `/about` | 0 | 2 | 7.0 | +1i, 3.0 → 7.0 |
+| `/vs/notion` | 0 | 1 | 1.0 | flat |
+| `/press` | 0 | 1 | 5.0 | flat |
+| `/vs/dex` | 0 | 1 | 8.0 | flat |
+
+Position weight 2365.0 over 122 rows = **19.39**; over the stated 116 = **20.39**; GSC reports
+**20.1** — bracketed, same as every prior run. Rows-sum gap now **+6** (was +5, +2, +1) —
+growing steadily, worth naming but not chasing.
+
+**Counterfactual moved slightly the wrong way.** Strip `/vs` and `/vs/folk` and the site reads
+**12.02** (was 11.62 yesterday, 12.36 for the three days before). Cause is legible: homepage
+12.3 → 12.8 and `/about` 3.0 → 7.0. The homepage has now printed 12.7, 12.8, 12.8, 12.3, 12.8
+across five runs — **it is oscillating in a 12.3–12.8 band, not drifting.** The 18.4 → 20.1
+headline step is still the two deep pages: 19 of 122 impressions (15.6%) carrying 47.6% of the
+position weight.
+
+### Queries: 8 → 9 rows, but the new one is junk
+
+New: **`fullcontact resolve vs bdex identity graph`** — 1 impression. FullContact Resolve and
+BDEX are B2B identity-graph vendors. This is not a personal-CRM query; it is the `X vs Y` pattern
+catching an unrelated B2B comparison, almost certainly on `/vs`. **Not filtered to PAGES this
+run — the hub match is assumed from the cross-product rule, not verified.** Recorded as
+assumption.
+
+So the honest count is **four real category queries, not five**: `dex crm alternative` (4th
+consecutive day), `folk crm pricing` (2 impr), `clay vs dex`, `folk tool`. Plus brand: `weft app`
+16 → 17, `w0yft` 7, `welft` 1, `weft` 1. Still zero clicks from any of them.
+
+### 🔴 LINKS UNCHANGED, 14TH RUN
+
+33 external / 3 domains (apple 28, reddit 3 = **our own** self-posts, appagg 2) / 1 internal.
+**Zero third-party links.** Read directly. Fourteen runs. This is still the entire story and
+every other number in this file is downstream of it.
+
+### Page indexing report: FROZEN AGAIN at 8/21
+
+Indexed 13, not indexed 5, composition identical. **Last update 8/21/26 — same as yesterday.**
+Applying the 08-19 rule: this is a **stale** reading, not a flat one, and contains no information
+about today. It unfroze once (8/17 → 8/21) and has stopped again. If still 8/21 on 08-27, treat
+as an anomaly.
+
+### 🟢 THE ACTUAL WORK: four outreach emails drafted, none sent
+
+Fifteen runs of "LAUNCH-KIT is owner-gated" produced zero outreach. The gate is real — creating
+accounts, sending mail and posting publicly are all the owner's to do — but *drafting* is not
+gated. Four emails now sit in the owner's Gmail **Drafts**, one click from sending:
+
+| To | Subject |
+|---|---|
+| `info@crm.org` | Correction for your personal CRM roundup — Clay is now Mesh |
+| `hello@yourpond.io` | Weft (iOS) for your personal CRM roundup |
+| `hello@blablanote.com` | Weft (iOS) for your personal CRM roundup |
+| `support@dextr.app` | Weft (iOS) for your "Best Personal CRM Apps in 2026" list |
+
+**Nothing was sent.** Each states where Weft is worse — iOS 26 only, iPhone only, no import, no
+reviews — before it states anything good.
+
+The crm.org correction was verified first-hand this run by fetching
+`crm.org/crmland/personal-crm`: last updated 19 Jan 2026, **still leads with "Clay" and still
+links to `clay.earth`**, comparison chart still says $10/month. So the correction is true and
+current, which is the only reason to send it.
+
+### 🔴 The §3b target list was 50% wrong. Fixed.
+
+- **`getdex.com/blog/personal-crm-list/` is DEAD — HTTP 404.** It has been a LAUNCH-KIT target
+  since 08-17. Removed.
+- **`igeeksblog.com/best-iphone-crm-apps/` is a SALES-CRM roundup**, not a personal-CRM one —
+  the list is Zendesk Sell, Zoho, Nimble, Salesmate, Dynamics, Insightly, OnePageCRM, Capsule.
+  Dex, Clay/Mesh and Monica are not on it. Category mismatch; re-scoped to a review request.
+- Confirmed live and correct: yourpond.io, blablanote.com, intriq.app, dextr.app, crm.org.
+- **Five of the seven live roundups are published by direct competitors.** crm.org is the only
+  independent one that actually covers this category. That is the shape of the niche and it
+  explains why inclusion has been slow: there is almost no neutral press here.
+
+### 🟢 Reddit rules read first-hand for the first time — and r/PersonalCRM is dead
+
+Ten obvious subs ban self-promotion outright, read from each `/about/rules.json`:
+r/productivity, r/ADHD, r/Journaling, r/digitalminimalism, r/NoteTaking, r/privacy,
+r/simpleliving, r/Anticonsumption, r/selfimprovement, r/Productivitycafe. Several name *app*
+promotion specifically and call it a permanent ban. r/NoteTaking bans freemium apps, which
+excludes Weft by definition. r/selfhosted is the wrong audience, not just closed: mobile apps are
+allowed only as companions to a self-hosted backend, and Weft has none.
+
+**`r/PersonalCRM` — the obvious target — has 9 subscribers and is `restricted` with
+`restrict_posting: true`.** Build nothing on it.
+
+**Three subs return zero rules:** `r/CRMSoftware` (12,592), `r/CRM` (56,574),
+`r/SideProject` (817,732). And `r/iosapps` is reachable with 10 points of local karma — notably
+it **bans AI-wrapped apps**, which makes Weft's no-AI-on-notes stance an asset there.
+
+Two live threads in r/CRMSoftware are worth an honest, disclosed reply; a paste-ready comment is
+in LAUNCH-KIT §5. The 2026-07-26 thread contains the clearest switching signal found anywhere: a
+user who tried Dex, liked it, will not pay $144/year, and is still looking.
+
+### Competitor intelligence — the switching moment does not exist yet
+
+Checked against primary sources this run:
+
+- **Mesh shipped Android on 2026-08-12** (`library.me.sh/2026/08/12/introducing-mesh-for-android/`,
+  corroborated by TechCrunch same day). Nexus AI in early access; ~70% of Mesh customers use it
+  for business. **Mesh is moving toward AI and business networking, away from the calm personal
+  use case.** That is Weft's opening, but it is positioning drift, not a user-hostile trigger.
+- **Mesh pricing unchanged** — Personal free *with credit card* up to 1,000 contacts, Pro
+  $10/mo, Team $40/seat/mo. Wayback snapshots at 2026-03-20, 06-06 and 08-18 all match.
+- **Mesh privacy policy unchanged** — a diff of the 2026-06-26 and 2026-08-20 snapshots of
+  `library.me.sh/knowledge-base/security-and-privacy/` shows **zero text difference**.
+- **Dex pricing unchanged** — Premium $12/mo, Professional $20/mo, 7-day trial.
+- **Dex's public changelog is 25 months stale** (newest entry July 2024) while it ships monthly
+  App Store builds. Anyone checking "is this maintained?" sees 2024.
+- **Dex's own team opened an "Opt out of AI Features" request on 2026-08-04**, still Open.
+- Dex's public Featurebase board has an **"end-to-end, client-side encryption"** request open
+  **13 months** with 11 upvotes, plus open requests for **offline access** and sync-failure
+  alerts. All three are things Weft does structurally.
+
+**Stated plainly: there is no price hike, no sunsetting, no forced-AI rollout and no policy
+change at either vendor in the last 60 days. Do not manufacture a switching moment.** The
+durable angles are the ones that have been true for years — Mesh's card-on-file free tier is its
+single most-repeated App Store complaint, and both vendors have review threads about support
+non-response.
+
+**No competitor facts were due for re-verification today** (Dex/Mesh 08-12 = 13 days, Folk
+08-24, Notion 08-23; the rule is ~30 days). Nothing on the site was changed on the basis of the
+above.
+
+### 🟡 Handover: a pricing discrepancy the owner should resolve
+
+The live site advertises a **$2.99/month** option alongside $18.99/year and $39.99 lifetime.
+LAUNCH-KIT copy and every prior log entry say only "$18.99/year or $39.99 once". Not changed —
+pricing is owner-gated — but the drafted emails deliberately omit the monthly price rather than
+state a number that may be stale. **Owner: confirm which tiers are current.**
+
+Also still open from 08-24: `/vs/index.html` and `/vs/notion.html` still stamp *"Updated May
+2026"* while clay/dex/folk say August 2026, and both were substantively corrected on 08-11/08-12.
+
+### Crawl Stats — the 08-25 recheck came due, and the arithmetic finally says something
+
+Two dated conditions fell due today. Both handled.
+
+**(a) The internal-link fix recheck (set 08-17, due 08-25).** Read directly:
+
+| | 08-14 | 08-15 | 08-17 | **08-25** |
+|---|---|---|---|---|
+| Total crawl requests (90d) | 495 | 454 | 486 | **551** |
+| 200 / 404 / 301 | 56/19/20 | — | 55/20/20 | **56 / 21 / 19** |
+| Discovery | 2% | 2% | 3% | **3%** |
+| Avg response | — | 259 ms | 251 ms | **242 ms** |
+
+Crawl requests are up **13% since 08-17** and response time is the best recorded. The 301 share
+moved **20% → 19%**.
+
+**That one point is not a shrug — it is what the arithmetic predicts, and it is worth writing the
+prediction down properly instead of re-checking blind.** Crawl Stats is a trailing 90-day window
+and the root-absolute link deploy is 9 days old. If the fix works perfectly, post-deploy days
+contribute zero 301s, so the expected share today is 20% × (81/90) ≈ **18%**. If the fix did
+nothing, it stays at **20%**. Observed **19%** sits between and resolves neither — exactly as the
+08-17 note warned.
+
+**Set a date the instrument can actually answer.** At 30 days post-deploy (≈ **2026-09-15**) the
+predictions separate cleanly: **~13% if working, ~20% if not.** Recheck then, not weekly. The
+window does not fully clear the pre-deploy period until ~2026-11-14.
+
+**(b) The page-indexing freeze condition (set 08-23, due 08-25): DISCHARGED, not tripped.** The
+condition was "if `Last update` has still not moved on 2026-08-25, treat the freeze itself as the
+anomaly." It **did** move — 8/17 → 8/21 on 08-24. The current freeze at 8/21 is only two days old
+and is a fresh, unremarkable one. Do not carry the old anomaly trigger forward; the new one is
+08-27.
+
+**Also confirmed:** `www.getweft.xyz` shows as a separate host with **4 crawl requests** and
+status "No problems", which is the source of the "DNS error <1%" line. Google is trying `www`
+because this is a `sc-domain` property, and there is still no `www` DNS record. Impact remains
+small; a CNAME to the apex would silence it. Owner's to change. AdsBot is still 34% of crawl —
+closed on 08-15, still irrelevant at this volume.
+
+### Nothing shipped to the site
+
+No page changes, no IndexNow ping, no sitemap touch, no re-requests, no content. Controls
+preserved. Bing deliberately not read — the 08-18 closure schedules it for ~08-26.
+
+### 🟡 Git: seo/ is uncommitted on disk, by design
+
+`origin/main` has advanced to **4b4dda4** ("Correct website claims and product entitlements") —
+the owner shipped the positioning rewrite that 08-24 flagged as undeployed. Local `main` is at
+7d4544d and the checkout is on `codex/is-agentic-100` with 85 modified paths.
+
+Per the 08-24 standing rule, **no git command that writes to `.git` was run** — the container
+cannot delete files under the mount, so a stranded lock costs the owner a manual `rm`. Yesterday's
+and today's `seo/` changes are on disk, uncommitted. Owner:
+
+```
+git add seo/ && git commit -m "SEO 2026-08-24..25"
+```
+
+Stale files the container cannot remove, still present and still the owner's to delete:
+`.git/.wtest`, `.git/objects/maintenance.lock`, `.scratch/w`, `seo/.w`.
+
+### CONTENT: HOLD, ZERO PAGES — and the revised flip condition is still unmet
+
+Both clauses checked. **Clause A (a page reaching position ~11–30 on a non-brand query): NO** —
+`/vs` is 57.6 and `/vs/folk` is 61.6, both page 6. **Clause B (first third-party link): NO** —
+14th run at zero. Hold stands.
+
+Today does lower the future cost of publishing: natural discovery is confirmed as a *rate*, so a
+new page gets found on its own. But finding is not ranking, and a tenth page would land at ~60
+next to the others. The four category queries produced zero clicks because positions 54–62
+produce zero clicks. **Nothing on this site's to-do list beats one real inbound link, and the
+four drafts are the closest anything has come to producing one.**
+
+### Next run
+
+1. Index status from GSC, not WebSearch — the tool ignores `site:` and quoted phrases and its
+   negatives are weak evidence only (established 08-12 and 08-17, re-confirmed today).
+2. **Did the owner send any of the four drafts?** If yes, that is the lead finding.
+3. Bing scheduled re-read (~08-26 per the 08-18 closure).
+4. Watch whether natural discovery fires a third time — the rate hypothesis predicts a new
+   unrequested URL in the indexed list around Aug 25–26. **The indexed-URL drilldown is now the
+   instrument for this.**
+5. Page indexing report: if Last update is still 8/21, treat as an anomaly rather than a plateau.
+
+---
+
+## 2026-08-24 — 🟢 TWO MORE CATEGORY QUERIES, THREE MORE PAGES SURFACE, AND THE FIVE-BRANCH BACKLOG IS CLEARED
+
+Three things moved today and one of them had been red for five straight runs.
+
+### 🟢 GREEN, first: every unpushed branch has landed
+
+`origin/main` = `cd1b456`. Every `seo/` branch from 08-12 through 08-23 reports **0 commits ahead
+of `origin/main`**, and `origin/seo/2026-08-23` (7d4544d) exists on GitHub. The 08-19 → 08-23
+memory — five days that four consecutive runs flagged as at-risk — **is shipped.** Closing that
+item loudly because it was opened loudly.
+
+### 🟢 Non-brand queries: 1 → 2 → **4**, and one of them recurred
+
+QUERIES, 90 days, **eight rows** (was six). Window May 22 – Aug 21, 2026; Last update 6h ago.
+
+| Query | Clicks | Impr | Position | |
+|---|---|---|---|---|
+| weft app | 0 | 16 | 7.4 | brand |
+| w0yft | 0 | 7 | 79.6 | brand typo |
+| **folk crm pricing** | 0 | **2** | **61.0** | ← was 1 impr @ 74.0 — **recurred and improved** |
+| **clay vs dex** | 0 | 1 | 58.0 | ← **NEW** |
+| **folk tool** | 0 | 1 | 60.0 | ← **NEW** |
+| dex crm alternative | 0 | 1 | 61.0 | persists, 3rd day |
+| welft | 0 | 1 | 77.0 | brand typo |
+| weft | 0 | 1 | 99.0 | brand |
+
+Four distinct category queries, five impressions, 4.2% of the window. On 08-22 there was one; on
+08-23, two. `folk crm pricing` is the first non-brand query to **recur**, and its average position
+went 74.0 → 61.0, meaning the second impression landed around ~48.
+
+Note also `weft app` reads **7.4** at query level — the brand term is not the problem.
+
+### 🟢 The 08-22 hub-targeting condition TRIPPED — and the answer is still "no defect"
+
+08-22 set the reopening condition: *"reopen targeting only if a category query recurs and again
+prefers the hub."* `clay vs dex` is the second hub-preferring query, so the condition is
+technically met. Both new queries were filtered to PAGES individually:
+
+- `clay vs dex` → **`https://getweft.xyz/vs`** (the hub), 1 impr, 58.0
+- `folk tool` → **`https://getweft.xyz/vs/folk`** (the specific page), 1 impr, 60.0
+
+With four data points the rule is now legible, and it is a sensible one:
+
+| Query shape | Example | Matched |
+|---|---|---|
+| Cross-product ("X vs Y", "X alternative") | `clay vs dex`, `dex crm alternative` | `/vs` hub |
+| Single-product ("X pricing", "X tool") | `folk crm pricing`, `folk tool` | that product's page |
+
+**Google is matching correctly.** The hub is not cannibalising the specific pages; it is winning
+the queries a hub should win. Thread **closed with a reason**, not merely deferred. Do not reopen
+on hub-matching alone — reopen only if a *single-product* query starts matching the hub.
+
+### 🟢 PAGES: 7 rows → 10. Three new pages surfaced.
+
+| Page | Clicks | Impr | Position | Δ vs 08-23 |
+|---|---|---|---|---|
+| `/` | 3 | 97 | 12.3 | 96 impr @ 12.8 — **position improved** |
+| `/vs` | 0 | 9 | 54.1 | 6 @ 59.3 |
+| `/vs/folk` | 0 | 8 | 61.6 | 6 @ 64.2 |
+| `/vs/clay` | 0 | 2 | 4.5 | 1 @ 7.0 |
+| `/?lang=ja` | 0 | 2 | 5.0 | — |
+| `/52-weeks` | 0 | 2 | 7.0 | — |
+| `/vs/notion` | 0 | 1 | 1.0 | — |
+| **`/about`** | 0 | 1 | 3.0 | **NEW** |
+| **`/press`** | 0 | 1 | 5.0 | **NEW** |
+| **`/vs/dex`** | 0 | 1 | 8.0 | **NEW** |
+
+**Eight of the nine pages requested on 08-16 have now earned impressions.** Only
+`/blog/why-another-personal-crm` has not. On 08-19 it was two of nine.
+
+Arithmetic, per the standing method: rows sum **124** vs stated total **119** — the systematic gap
+is now **+5** (was +2 on 08-23, +1 before). Growing; still not worth chasing, but record it.
+
+Position weight = 2222.8. Over 124 rows = 17.93; over the stated 119 = 18.68. GSC reports **18.4**
+— bracketed, as every run since 08-21.
+
+**The counterfactual moved for the first time in four days.** Stripping `/vs` + `/vs/folk` gives
+**11.62**, where 08-21, 08-22 and 08-23 all gave exactly 12.36. Two causes, both real: the
+homepage improved 12.8 → 12.3, and three new pages entered at 3.0 / 5.0 / 8.0. So the headline
+17.8 → 18.4 is still the two deep pages — they now carry **14.3% of impressions but 44.1% of
+position weight** — while the underlying baseline **improved slightly for the first time**.
+
+### 🟢 Aug 21 ties the best day on record, at a much better position
+
+DAYS, window advanced Aug 20 → Aug 21:
+
+| Day | Impr | Position |
+|---|---|---|
+| **Aug 21** | **8** | **31.1** |
+| Aug 20 | 3 | 70.7 |
+| Aug 19 | 8 | 45.2 |
+| Aug 18 | 1 | 64.0 |
+| Aug 17 | 3 | 41.0 |
+| Aug 16 | 3 | 37.0 |
+| Aug 15 | 1 | 2.0 |
+| Aug 14 | 1 | 7.0 |
+| Aug 13 | 0 | — |
+| Aug 12 | 2 | 1.0 |
+
+Aug 21 ties Aug 19's record of 8 impressions **and does it at position 31.1 versus 45.2** — the
+best position of any multi-impression post-index day. The six post-index days run
+3, 3, 1, 8, 3, 8 = **mean 4.3/day against a pre-index baseline of about 1/day.** That is now
+enough days to call it a level shift rather than two spikes.
+
+Headline decomposition, exact for the **sixth** straight day:
+119 = 112 + 8 (Aug 21 enters) − 1 (May 20–21 age off). Clicks 3 = 3 + 0 − 0.
+CTR 2.5% is the same three clicks over a larger denominator. **Not a decline.**
+
+### 🟢 The Page indexing report unfroze: Indexed 12 → 13
+
+**Last update advanced 8/17/26 → 8/21/26** after four consecutive frozen days. Applying the 08-19
+rule (read the date caption before comparing numbers): this is genuinely new data.
+
+- **Indexed 13** (was 12)
+- Not indexed **5**, unchanged, identical composition: Page-with-redirect 2, Alternate-canonical 2,
+  Crawled-not-indexed 1
+- Known total 17 → **18**
+
+**Which URL is the 13th is NOT established.** GSC exposes no indexed-URL list for a domain
+property. What *is* established, by individual inspection today, is that it is **none of the
+control pages**:
+
+| URL | Verdict today |
+|---|---|
+| `/support` | URL is unknown to Google · no referring sitemap · Referring page **None detected** · Last crawl N/A |
+| `/feedback` | identical |
+| `/privacy` | identical |
+
+Each was inspected one-per-round-trip with the header verified, per the 08-17 methodology note.
+Recorded as **unknown**, not guessed.
+
+### Natural discovery: day 8, still dark
+
+Both controls remain unknown to Google eight days after the root-absolute internal-link deploy.
+The 08-20 finding — `/feature-requests` was genuinely crawled unrequested on Aug 17, with the
+homepage named as referrer — still stands, and still has not extended to one further page in five
+days. The accurate statement remains the narrow one from 08-21: **natural discovery works but is
+not sustained. One page, once.**
+
+### 🔴 LINKS: unchanged for the THIRTEENTH run
+
+Read directly, not inherited: **33 external / 3 domains / 1 internal.**
+apple.com 28 · reddit.com 3 (**our own self-posts**) · appagg.com 2. **Zero third-party links.**
+
+Thirteen runs. This is still the entire story, and everything above is what a site does when its
+content is right and its authority is zero.
+
+WebSearch for the domain returns nothing for a 12th run — recorded as a **weak** negative only,
+since 08-12 and 08-17 established this tool ignores both `site:` and quoted phrases. GSC is the
+authoritative instrument and it says indexed.
+
+### Competitor facts — Folk re-verified first-hand (out of turn, deliberately)
+
+Folk was last checked 08-12, so it was not due under the ~30-day rule. Checked anyway because
+`/vs/folk` is now the site's **#2 page by impressions** and catches **two** of the four category
+queries — a wrong price there is the highest-cost error currently available.
+
+`folk.app/pricing`, read today:
+
+- Standard **$24/member/month billed yearly**, shown on the page as **$288 billed yearly**; or
+  **$30/member/month** billed monthly.
+- Live `/vs/folk` says *"$288/year per member (Standard)"* — **correct. No change needed.** ✅
+- New facts not currently used anywhere: Premium $48/mo yearly ($576 billed yearly), Enterprise
+  from $80/mo yearly ($960 billed yearly), trial is **14 days** with **no credit card required**.
+- **Ambiguity logged, not asserted:** the pricing page shows no Free plan card, yet the page title
+  and a FAQ answer both reference a free plan. Do not claim either way without a better source.
+
+Live-site staleness sweep across `/`, `/vs`, `/vs/clay`, `/vs/dex`, `/vs/folk`, `/vs/notion`:
+no `Mac-first`, no `$216`, no `$144/year`, no `Limited trial`. The single `clay.earth` occurrence
+is the deliberate mention on `/vs/clay`, still not an href. **Clean.**
+
+15/15 sitemap URLs return 200 with no redirects. App Store `userRatingCount` **still 0** —
+v1.0.2, released 2026-05-21 (3.1 months), current version 2026-08-04, min iOS 26.0, free,
+`trackName` "Weft: Personal CRM Journal". Confirmed via iTunes Lookup, not carried forward.
+
+### 🔴 NEW: a large uncommitted marketing rewrite is sitting in the working tree, undeployed
+
+The checkout is on branch `codex/is-agentic-100` with **103 modified paths**, including a
+positioning rewrite across all five `/vs` pages, `home.html`, `llms.txt`, `llms-full.txt`,
+`feed.xml`, `about.html`, `press.html` and both i18n files. The direction is consistent —
+"caps at 25 people" → "designed around a small circle", "on-device" → "local by default",
+"no account" → "no Weft account", plus explicit CloudKit-sync wording.
+
+**None of it is deployed.** Verified against the live site: `/vs` still serves "caps at 25
+people" while the working copy reads "designed around a small circle".
+
+Also untracked, created today ~04:00: `GROWTH-PLAN.md`, `CAROUSEL-PACK.md`, `VIDEO-PACK.md`,
+`ASO-KEYWORDS.md`, plus edits to `seo/LAUNCH-KIT.md` (v1.1 release notes; AlternativeTo and
+Show HN copy rewritten to the new positioning).
+
+**This run deliberately did not touch `marketing/`.** One real fix was found and is being handed
+over rather than made, because editing files in the middle of someone else's uncommitted rewrite
+is how you lose their work: `/vs/index.html` and `/vs/notion.html` still stamp
+**"Updated May 2026"** while `/vs/clay`, `/vs/dex` and `/vs/folk` correctly say August 2026. The
+May stamp is wrong — those pages were substantively corrected on 08-11/08-12 — and a stale
+freshness date on a comparison page costs both readers and answer engines. Logged in BACKLOG as a
+one-line fix to fold into the rewrite already in flight.
+
+### ⚠️ Git: this container can create files under the repo but cannot delete them
+
+`rm` returns `Operation not permitted` everywhere under the mount, including `.git/`. That is the
+direct cause of the stale-lock incidents that ran from 08-12 to 08-19: any git command needing to
+release a lock strands it. **No git operations were run after this was established, and nothing
+was committed.** `seo/` changes are written to disk and left uncommitted alongside the owner's
+other work.
+
+**Three files need deleting by hand on the Mac** (two pre-existing, one mine):
+
+```
+.git/index.lock
+.git/objects/maintenance.lock
+.git/.wtest          ← created by this run's writability probe. My fault; sorry.
+.scratch/w           ← same probe
+seo/.w               ← same probe
+```
+
+**Standing rule for future runs: do not probe writability by creating files under the mount, and
+do not run git commands that write to `.git`.** Write the memory files, report, and let the owner
+commit.
+
+### Content: HOLD, zero pages — and the flip condition tripped, which must be recorded
+
+The 08-22 condition was: *"category queries recurring across several days, or any page moving
+from the 50-60 band toward page 2-3."*
+
+- **Clause one is satisfied.** Four category queries, one recurring across days and improving
+  74.0 → 61.0.
+- **Clause two is not.** `/vs` 54.1 and `/vs/folk` 61.6 are page 6. Better than 59.3 and 64.2, but
+  the same band.
+
+Holding anyway, and the reason is unchanged and better evidenced than yesterday: **inventory is
+demonstrably right and rank is the constraint.** Five category queries produced zero clicks
+because positions 54–62 produce zero clicks. A tenth page would index within a day and land in
+the same band. Rank at this point is bought with external links, of which there are still zero
+after thirteen runs.
+
+Revised flip condition, narrower and more useful: **publish when any existing page reaches page
+2–3 (position ~11–30) on a non-brand query, or when the first third-party link lands.** Query
+recurrence alone is now proven insufficient — it has been satisfied and it changed nothing.
+
+### Nothing shipped to the site
+
+No page changes, therefore no IndexNow ping, no sitemap touch, no re-indexing requests. Only
+`seo/` memory changed. Controls preserved — `/support` and `/feedback` deliberately not requested.
+
+**Bing: not read.** The 08-18 closure scheduled the next read for ~08-26 and nothing changed on
+our side; reading today would produce a number, not a decision.
+
+**LAUNCH-KIT: still owner-gated, 13th run.** AlternativeTo, Show HN, Product Hunt and the crm.org
+email are all publishing actions taken in the owner's name. A scheduled run with nobody present is
+not the place to take them. The copy is written and now matches the new positioning.
+
+### Next run
+
+1. Index check; read the **Last update** caption on the Page indexing report before comparing it.
+2. Watch whether the Aug 21 level (8 impr @ 31.1) holds — two days at ~8 is a level, one is not.
+3. Non-brand query count: 4 today. Track the count and the best non-brand position, not the total.
+4. Bing scheduled read (~08-26).
+5. Competitor facts due next: Mesh and Dex (~09-11, both verified 08-12).
+6. Links: still the only thing that matters.
+
+---
+
 ## 2026-08-23 — 🟢 THE SECOND NON-BRAND QUERY ARRIVED, and it matched the right page
 
 The 08-22 run set one condition for its own reversal: *"One is an anecdote; two on different days
