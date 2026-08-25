@@ -4,18 +4,31 @@ Ordered by value. Move items to `LOG.md` when done.
 
 ## Blocked on the owner (highest value, cannot be agent-executed)
 
-- [ ] 🔴 **Push FOUR unpushed branches — the only thing genuinely at risk right now.**
-      `seo/2026-08-19` (`9591970`), `seo/2026-08-20` (`8102301`), `seo/2026-08-21` (`6faeb5c`)
-      and `seo/2026-08-22` exist **only in the local checkout.** GitHub `main` is still
-      **`716d524`** (the 08-18 work).
-      **Nothing site-facing is at risk** — all four touch `seo/` only, and production is current
-      (`favicon.ico` 200, 15/15 URLs 200). **What is at risk is four days of memory**, including
-      two of the three most informative findings this project has produced: natural discovery
-      firing (08-20) and the first non-brand query (08-22). One command:
-      ```
-      cd ~/Developer/weft && git push origin seo/2026-08-22:main
-      ```
-      **Reported for a third consecutive run.**
+- [x] ~~🔴 **Push five unpushed branches (08-19 … 08-23).**~~ 🟢 **CLEARED BY THE OWNER —
+      verified 2026-08-26.** GitHub `main` is now **`4b4dda4`** and *contains* the owner's local
+      `main` (`7d4544d`, the 08-23 work); `git merge-base --is-ancestor` returns YES. All five
+      branches are pushed and the memory backlog reported for three consecutive runs is gone.
+      The owner also landed ten commits of site work on top (agent-readiness package,
+      `index.html` → `home.html` with vercel routing, a claims-correction pass) — **verified live
+      on 08-26: 15/15 URLs 200 with no redirects, favicon 200, homepage has title, canonical, one
+      `<h1>` and JSON-LD, `/home.html` 308s, and a default `Accept: */*` returns HTML rather than
+      markdown.** Nothing broken.
+      *Standing note: base new branches on GitHub's `main`, and compare it against the mounted
+      checkout before assuming either is newest.*
+
+- [ ] 🟡 **Open question, do NOT act on one observation: `?lang=ja` URLs are being indexed as
+      separate pages.** `/feature-requests?lang=ja` and, as of Aug 21, `/about?lang=ja` are in
+      the indexed set rather than excluded as alternate-canonical — while the `ja` variant serves
+      **byte-identical English** (the 08-14 finding). That is duplicate content by any normal
+      reading. Two observations is not enough to justify touching canonicals or hreflang on a site
+      this small. **Watch whether more `?lang=ja` URLs get indexed; decide then.**
+
+- [ ] 🟡 **Retire or repair the position-reconstruction method.** The PAGES-rows-vs-headline gap
+      jumped from +1/+2 to **+31** on 08-26 and the position weight stopped bracketing the reported
+      average for the first time in five runs. Hypothesis: GSC dedupes site-level impressions when
+      several URLs of the same site share a SERP. **Test: does the gap track the number of
+      surfacing pages?** Until answered, do not quote the "strip the deep pages and it is 12.36"
+      counterfactual.
 
 - [x] ~~🔴 **Remove the stale git locks.**~~ 🟢 **CLEARED BY THE OWNER — verified gone
       2026-08-19.** Neither `.git/index.lock` (ours, dated Aug 12, reported for **seven**

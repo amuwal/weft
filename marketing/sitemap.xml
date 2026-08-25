@@ -23,6 +23,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <url>
+    <loc>https://getweft.xyz/vs/dex-vs-mesh</loc>
+    <lastmod>2026-08-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://getweft.xyz/vs/clay</loc>
     <lastmod>2026-08-24</lastmod>

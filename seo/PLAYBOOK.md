@@ -7,7 +7,7 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 
 ---
 
-## Diagnosis (as of 2026-08-22) — discovery is SOLVED; the constraint is RANK. Read the top block first
+## Diagnosis (as of 2026-08-26) — discovery is SOLVED; the constraint is RANK. Read the top block first
 
 > **🟢 2026-08-17 — THE DISCOVERY PROBLEM IS SOLVED, AND THE SITEMAP WAS NEVER THE ANSWER.**
 > Indexed pages went **1 → 10 in 24 hours.** All nine URLs filed through **URL Inspection →
@@ -109,6 +109,43 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >     `Indexed 12 / Not indexed 5` is a stale reading, not a flat one. It says nothing about
 >     today. Do not infer a plateau. Re-judge when `Last update` passes 8/19.
 
+> **2026-08-26 update — 🟢 THE CONTENT HOLD IS OVER, and the "frozen at 60" reading was wrong:**
+> (a) 🟢 **NON-BRAND QUERIES 2 → 5.** `folk crm pricing` **recurred and improved 74.0 → 61.0**,
+>     `dex crm alternative` persists for a third run, and `clay vs dex` (61.5) and `folk tool`
+>     (60.0) are new. Seven of 126 impressions are now category intent. **Flip condition (a) —
+>     "category queries recur across several days" — is MET.** Content resumed today at one page.
+> (b) 🟢 **THE DEEP PAGES ARE CLIMBING, WITH THE LINK GRAPH COMPLETELY STATIC.** `/vs` went
+>     **59.3 → 47.9** and `/vs/folk` **64.2 → 55.8** in three days. Three consecutive runs recorded
+>     these two as pinned at 54–64 and called them "indexed, eligible and invisible." **That reading
+>     is now falsified.** Flip condition (b) is *partially* met — `/vs` is out of the 50–60 band, but
+>     page 5 is not page 2. 🔴 **Do not over-read it:** nine positions at rank ~50 is worth zero
+>     clicks, on 1–15 impressions per page.
+> (c) 🟢 **All nine originally-requested pages have now surfaced** (PAGES 7 → 12 rows).
+>     `/about` 4.6, `/press` 3.6, `/feature-requests` 8.3, `/vs/dex` 8.0, `/blog/...` 9.0 are new.
+> (d) 🟢 **The daily level genuinely stepped up.** Aug 14–23: `1, 1, 3, 3, 1, 8, 3, 8, 3, 10`.
+>     08-22 called Aug 19's 8 a spike and 08-23 said it "did not hold" — **both are superseded**;
+>     8 has been matched twice more. **Aug 23 is the best day on record on both axes: 10 impressions
+>     at position 9.1.**
+> (e) 🔴 **Zero clicks on every day from Aug 11 to Aug 23.** Thirteen-plus days. The headline
+>     `126 / 1 / 0.8% / 19.2` is rolling-window ageing on the click side, not a decline — but the
+>     underlying fact is that impression growth has produced no click at all. **This is the honest
+>     headline of the project right now.**
+> (f) ⚠️ **THE RECONSTRUCTION METHOD HAS BROKEN — retire the counterfactual.** PAGES rows now sum
+>     to **157 against a stated 126 (+31)**, where the gap was +1/+2 for four runs, and the
+>     position weight **fails to bracket the reported 19.2** for the first time in five runs.
+>     **"Strip `/vs` and `/vs/folk` and the site averages 12.36" is no longer sound and must not be
+>     quoted as if it reconciles.** Working hypothesis: GSC dedupes site-level impressions when
+>     several URLs of the same site appear in one SERP, and twelve URLs now surface where seven did.
+>     Test it by checking whether the gap tracks the surfacing-page count.
+> (g) 🟢 **Indexed 12 → 13, and `Last update` unfroze 8/17 → 8/21** after four frozen days — it was
+>     lag, not anomaly. The thirteenth page is **`/about?lang=ja`, crawled Aug 21, never requested**:
+>     a **second** natural-discovery event. Amend 08-21's "one page, once" to **"twice in ten days,
+>     both `?lang=ja`-adjacent"** — still not sustained, still not general. Control `/support` is
+>     `URL is unknown to Google` on day 10.
+> (h) 🟡 **New, unresolved:** two `?lang=ja` URLs are now *indexed* rather than excluded as
+>     alternate-canonical, while the `ja` variant serves byte-identical English. Logged as a
+>     duplicate-content question. **Not acted on** — do not "fix" it on one observation.
+
 > **Two standing corollaries:**
 > 1. ~~**Request Indexing is the discovery mechanism on this site.**~~ **RETIRED 2026-08-20 —
 >    it was the only path, and it no longer is.** Google now follows internal links from the
@@ -116,8 +153,15 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >    named as the referring page. Request Indexing is still the *fastest* path and is still worth
 >    spending on a genuinely new or genuinely changed page, but it is no longer a prerequisite for
 >    a page existing in the index. Still do not wait on, or debug, the sitemap.
-> 2. **The remaining problem is authority, not discovery.** Twelve indexed pages, **zero
->    third-party links for a tenth consecutive run.** Only links move that, and none of the link
+> 2. **The remaining problem is authority, not discovery — but SHARPENED 2026-08-26, because the
+>    strong form of this claim was wrong.** Thirteen indexed pages, **zero third-party links for a
+>    thirteenth consecutive run.**
+>    🟢 **On 08-26, `/vs` moved 59.3 → 47.9 and `/vs/folk` 64.2 → 55.8, four new category queries
+>    appeared, five more pages surfaced and daily impressions tripled — all with the link graph
+>    completely unchanged.** So links are the lever for getting from page 5 to page 1; they were
+>    **not** what was holding these pages at 60. That was youth and under-evaluation, and it
+>    resolved on its own with time. Stop attributing every flat reading to missing authority
+>    without checking whether the page has simply not been evaluated yet. Only links move that, and none of the link
 >    work is agent-executable.
 >    🔴 **Sharpened 2026-08-21, and this is the number to quote from now on:** the pages that got
 >    indexed rank at **position 58.5 and 64.0** — page six or seven of the results. They are
@@ -255,7 +299,17 @@ The problem was never "Google does not know this site exists." It is:
    days**. That ~50-position gap is what "no authority" means concretely. Every item is
    owner-gated; **untouched for eleven runs.**
 6. **Keep existing pages factually correct.** Competitor facts decay fast in this category.
-7. **Content last, and still zero. 🔴 The 08-22 reassessment RAN and resolved to HOLD — but the
+7. **🟢 CONTENT RESUMED 2026-08-26 at one page/day — the hold is over.** The 08-22 flip
+   condition met limb (a) outright: category queries now recur *and* improve (`folk crm pricing`
+   74.0 → 61.0 across three reads, plus three new ones). Limb (b) is moving too: `/vs` left the
+   50–60 band. **The ceiling is ONE genuinely new page per day and the bar is a measured query**
+   — publish only where GSC already shows demand we have no page for. `/vs/dex-vs-mesh` was
+   chosen that way, off the logged `clay vs dex` query. **Do not publish a second page on the
+   strength of one good day**, and do not resume batch publishing.
+
+   *(Historical hold reasoning kept below.)*
+
+   **Content last, and still zero. 🔴 The 08-22 reassessment RAN and resolved to HOLD — but the
    reason changed, and the change matters.**
 
    **08-21's reason was "the pages earn nothing worth having." That is now false.** Five of nine

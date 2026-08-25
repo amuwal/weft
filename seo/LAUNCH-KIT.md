@@ -9,6 +9,21 @@ in `LOG.md` with the date and what came back.
 
 ## 0. Blocked on the owner — do these first, they gate everything
 
+> **2026-08-26 status of this file: still untouched, thirteenth consecutive run.** Zero third-party
+> referring domains. Every item below is owner-gated.
+>
+> 🟢 **But the framing has changed and it matters for prioritisation.** This run measured `/vs`
+> moving 59.3 → 47.9 and `/vs/folk` 64.2 → 55.8, four new category queries, and daily impressions
+> tripling — **all with the link graph completely static.** Links are still the lever for page 5 →
+> page 1. They are **not** what was holding these pages at 60. So the honest pitch for doing this
+> work is no longer "nothing can move until we get a link"; it is **"the pages are climbing on
+> their own and a single real referring domain would compound that."**
+>
+> 🔴 **The number to lead with when asking the owner for ten minutes: zero clicks on every single
+> day from Aug 11 to Aug 23.** Impressions have tripled and produced no click. Distribution is what
+> closes that gap, and none of it is agent-executable.
+
+
 ### 0a. Google Search Console — `DONE (2026-08-12)` ✅ · indexing requested 2026-08-16 ✅
 **The 08-11 entry here was wrong.** The property has existed all along under the owner's
 **second** Google account — console URL `/u/1/`. Sitemap submitted 2026-08-12
