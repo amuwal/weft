@@ -26,6 +26,27 @@
    ```
 
 
+0c. **Check ancestry in BOTH directions before you branch. Added 2026-08-28, after a real fork.**
+   Rule 0 tells you to find the real head, which is usually not GitHub. That is necessary but not
+   sufficient: it makes you *pick a winner*, and picking is only correct when one head is genuinely
+   *behind* the other. On 2026-08-28 they were **divergent** — `origin/main` `b1f1553` (the 08-26
+   run) and the owner's local `main` `e563c0f` ("SEO 2026-08-24..25") both descended from
+   `4b4dda4` and **neither contained the other.** Two days of memory existed only on one side and
+   one day only on the other, and the 08-26 run had re-derived findings 08-25 had already settled.
+
+   ```bash
+   git merge-base --is-ancestor <mount-main> <github-main> && echo "mount is contained"
+   git merge-base --is-ancestor <github-main> <mount-main> && echo "github is contained"
+   ```
+
+   One "contained" → branch from the other. **Neither → it is a fork: merge both parents into
+   today's branch. Never branch from one side of a fork.**
+
+   The cause is structural and will recur, so expect it: runs deliberately leave `seo/` **on disk
+   uncommitted** (rule in *Shipping*), the owner commits it later, and meanwhile the next run
+   clones GitHub — which does not have it yet — and writes on the older base. Nobody did anything
+   wrong; the ancestry check is the whole fix.
+
 0b. **Write scratch files inside your own clone, never to bare `/tmp`.** Added 2026-08-23.
    `/tmp` persists between runs with a **different uid**, so `cat > /tmp/foo.md` can fail with
    `Permission denied` while a later step happily reads the *previous run's* file of that name.

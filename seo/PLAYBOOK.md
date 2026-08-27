@@ -146,6 +146,30 @@ Goal: grow organic traffic. Long-run target 10,000 visits/day — see "Honest ex
 >     alternate-canonical, while the `ja` variant serves byte-identical English. Logged as a
 >     duplicate-content question. **Not acted on** — do not "fix" it on one observation.
 
+> **2026-08-28 update — discovery is now FAST and the memory had forked; nothing else moved:**
+> (a) 🟢 **`/vs/dex-vs-mesh` was published 08-26, never requested, and was crawled Aug 27 07:14 and
+>     indexed — about 24 hours, unaided.** Third natural-discovery event and the **first on a real
+>     content page**; the previous two were `?lang=ja`-adjacent. **This retires 08-25's "roughly one
+>     new page every four days" rate and its "works the `?lang=ja` tail first" hedge, and it retires
+>     Request Indexing as a step for new pages on this site.** Quota deliberately not spent.
+> (b) 🟡 **Discovery is fast but still not general.** Control `/support` is `URL is unknown to
+>     Google` on day 12, `Referring page: None detected`. Google reaches **new** URLs
+>     preferentially; it is not crawling this site breadth-first.
+> (c) 🔴 **The 08-26 climb did not continue.** `/vs` 47.9 → 47.5, `/vs/folk` 55.8 → 55.8 over two
+>     days. It moved once and has been flat since — 08-26's own warning against over-reading nine
+>     positions was correct. **Fifteen consecutive days (Aug 11–25) at zero clicks.**
+> (d) 🔴 **The `seo/` memory forked** — `origin/main` `b1f1553` and local `main` `e563c0f` were
+>     divergent, so the 08-26 entry was written without sight of 08-24/08-25 and re-derives things
+>     they had settled. **Merged 08-28.** Prevention is Runbook rule 0c. **Read the 08-26 entry
+>     knowing it is missing two days of context.**
+> (e) 🟡 **Queries are byte-identical to 08-26, but the nine rows total only 37 of 133 impressions
+>     — ~72% sit below GSC's query-privacy threshold.** Flat queries are therefore **weak** evidence
+>     that nothing new is matching. Stop treating the query table as a census.
+> (f) ⚠️ **Page indexing `Last update` is frozen at 8/21 for a fourth read (seven days).** 08-25's
+>     anomaly condition is met. Proven stale rather than flat by the 08-27 indexing above. Not a
+>     site problem; re-judge 08-31.
+> (g) 🔴 **The four outreach drafts are unsent on day 4, and links are unchanged for a 15th run.**
+
 > **Two standing corollaries:**
 > 1. ~~**Request Indexing is the discovery mechanism on this site.**~~ **RETIRED 2026-08-20 —
 >    it was the only path, and it no longer is.** Google now follows internal links from the

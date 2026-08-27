@@ -4,6 +4,50 @@ Ordered by value. Move items to `LOG.md` when done.
 
 ## Blocked on the owner (highest value, cannot be agent-executed)
 
+- [ ] 🔴 **SEND THE FOUR GMAIL DRAFTS — day 4, and still the single highest-value action in this
+      project.** Verified unsent again on 2026-08-28 by reading Gmail directly: all four are still
+      labelled `DRAFT`, and a search of **Sent** for the four recipients returns nothing.
+      `info@crm.org` · `hello@yourpond.io` · `hello@blablanote.com` · `support@dextr.app`.
+      Fifteen days at zero clicks and fifteen runs at zero third-party links are both downstream
+      of this. One click each. *(Detail and rationale in the original item below.)*
+
+- [ ] 🔴 **Delete the stale git lock — the sandbox cannot.** `.git/index.lock` is present again in
+      the mounted checkout, dated **Aug 27 07:18** (a run that started and did not finish; there is
+      no `seo/2026-08-27` branch and no 08-27 log entry). It blocks *your* git commands, not the
+      agent's.
+      ```
+      rm -f ~/Developer/weft/.git/index.lock
+      ```
+
+- [x] ~~🔴 **The `seo/` memory has forked.**~~ 🟢 **RESOLVED 2026-08-28 by merging.** `origin/main`
+      (`b1f1553`, the 08-26 run) and local `main` (`e563c0f`, "SEO 2026-08-24..25") were
+      **divergent** — neither contained the other. `seo/2026-08-28` is a true merge of both and
+      nothing was dropped. **The 08-26 entry was written without sight of 08-24/08-25 and
+      re-derives things they had settled; read it with that in mind.**
+      *Prevention is now Runbook rule 0c: check ancestry in both directions before branching.*
+
+- [ ] 🟡 **Page indexing report: anomaly trigger tripped, do not act yet.** `Last update` has read
+      `8/21/26` on four consecutive reads (08-24 → 08-28) and is seven days stale. Independently
+      confirmed stale, not flat: `/vs/dex-vs-mesh` was indexed Aug 27 while the report and the
+      `ALL_URLS` drilldown both still show 13 URLs with a newest crawl of Aug 21. Every page-level
+      instrument is green. **If it still reads 8/21 on 2026-08-31, treat it as a GSC reporting
+      fault worth reporting to Google — not as a site problem to debug.**
+
+- [x] ~~🟡 **Fix the "Updated May 2026" stamp on `/vs` and `/vs/notion`.**~~ 🟢 **DONE 2026-08-28.**
+      Both now read *Updated August 2026*, matching the other three comparison pages. Deferred on
+      08-24 and 08-25 for the right reason — the files sat inside the owner's uncommitted rewrite,
+      which has since shipped.
+
+- [x] ~~🔴 **Commit the 2026-08-24 and 2026-08-25 `seo/` changes.**~~ 🟢 **DONE BY THE OWNER** as
+      `e563c0f`. *(This is what created the fork; see above. No fault — the fix is the ancestry
+      check, not a change to this habit.)*
+
+- [ ] 🟢 **Recorded, no action: the App Store listing was renamed.** `trackName` is now
+      **"Weft: Personal CRM Journal"** (was "Weft: Stay Close"), version **1.1.0**. Read from the
+      iTunes Lookup API on 2026-08-28. Good change — the old name carried no category term.
+      **Every earlier log entry's product-name reference is now stale.** `userRatingCount` is
+      still **0** at ~3.2 months.
+
 - [x] ~~🔴 **Push five unpushed branches (08-19 … 08-23).**~~ 🟢 **CLEARED BY THE OWNER —
       verified 2026-08-26.** GitHub `main` is now **`4b4dda4`** and *contains* the owner's local
       `main` (`7d4544d`, the 08-23 work); `git merge-base --is-ancestor` returns YES. All five
@@ -29,6 +73,93 @@ Ordered by value. Move items to `LOG.md` when done.
       several URLs of the same site share a SERP. **Test: does the gap track the number of
       surfacing pages?** Until answered, do not quote the "strip the deep pages and it is 12.36"
       counterfactual.
+- [ ] 🟢 **Send the four Gmail drafts. This is the single highest-value action available.**
+      Created 2026-08-25 and sitting in Drafts, **unsent**. One click each. Fifteen runs have now
+      ended with "links are the entire story" and zero links; these four emails are the first
+      thing that has ever been one action away from changing that.
+
+      | To | Subject |
+      |---|---|
+      | `info@crm.org` | Correction for your personal CRM roundup — Clay is now Mesh |
+      | `hello@yourpond.io` | Weft (iOS) for your personal CRM roundup |
+      | `hello@blablanote.com` | Weft (iOS) for your personal CRM roundup |
+      | `support@dextr.app` | Weft (iOS) for your "Best Personal CRM Apps in 2026" list |
+
+      Read them first — each states where Weft is worse before anything good, on purpose.
+      One email each, **no follow-up chasing**, never offer anything in exchange for a link.
+
+- [ ] 🟡 **Confirm which pricing tiers are current.** The live site advertises **$2.99/month**
+      alongside $18.99/year and $39.99 lifetime. LAUNCH-KIT copy and every prior log entry mention
+      only the latter two. Not changed — pricing is owner-gated — and the drafted emails omit the
+      monthly price rather than state a number that may be stale. Found 2026-08-25.
+
+- [ ] 🟡 **Reply to the two live r/CRMSoftware threads** (paste-ready comment in LAUNCH-KIT §5).
+      `r/CRMSoftware` has **zero rules**, and the 2026-07-26 thread contains a user who tried Dex,
+      liked it, will not pay $144/year and says they are still looking. Disclose in the first line,
+      state the limitations before the pitch, recommend Dex where Dex is better, one comment per
+      thread, no follow-up. Added 2026-08-25.
+
+- [ ] 🟡 **Commit the 2026-08-24 *and* 2026-08-25 `seo/` changes** — both days are on disk and
+      uncommitted for the same reason (no git command may write to `.git`; see Process).
+      `git add seo/ && git commit -m "SEO 2026-08-24..25"`
+
+- [ ] 🔴 **Delete five stranded files by hand — the sandbox cannot.** Established
+      2026-08-24: `rm` returns `Operation not permitted` **everywhere under the mount**, including
+      `.git/`. Files can be created and modified but never deleted. This is the direct cause of
+      the stale-lock incidents that ran 08-12 → 08-19.
+      ```
+      cd ~/Developer/weft
+      rm -f .git/index.lock .git/objects/maintenance.lock .git/.wtest .scratch/w seo/.w
+      ```
+      The last three were created by the 08-24 run's writability probe. That was my mistake and it
+      will not be repeated — see the standing rule in **Process**.
+
+- [ ] 🔴 **Commit and merge the 2026-08-24 `seo/` changes.** `LOG.md`, `metrics.csv` and
+      this file were written to disk and **deliberately left uncommitted**: the checkout is on
+      `codex/is-agentic-100` with 103 modified paths, and no git command was run once it was clear
+      the sandbox strands locks. Stage `seo/` only — the rest of the tree is your in-flight work.
+      ```
+      cd ~/Developer/weft && git add seo/ && git commit -m "SEO run 2026-08-24"
+      ```
+
+- [ ] 🟡 **The marketing rewrite in the working tree is not deployed.** 103 modified paths
+      on `codex/is-agentic-100` — a positioning rewrite across all five `/vs` pages, `home.html`,
+      `llms.txt`, `llms-full.txt`, `feed.xml`, `about.html`, `press.html` and both i18n files
+      ("caps at 25 people" → "designed around a small circle", "on-device" → "local by default",
+      "no account" → "no Weft account", explicit CloudKit sync wording). Verified against the live
+      site on 2026-08-24: `/vs` still serves the old copy. Nothing is broken — production is
+      simply older than the checkout. Ship when you are ready; run
+      `python3 marketing/scripts/update_sitemap.py` if any page set changes, then
+      `sh marketing/scripts/indexnow.sh` with **only** the changed paths.
+
+- [ ] 🟡 **Fold this one-line fix into that rewrite:** `marketing/vs/index.html` (line ~99)
+      and `marketing/vs/notion.html` (line ~95) still stamp **"Updated May 2026"**, while
+      `/vs/clay`, `/vs/dex` and `/vs/folk` correctly say **August 2026**. All five were
+      substantively corrected on 08-11/08-12, so the May stamp is factually wrong and understates
+      freshness — which costs both readers and answer engines on comparison pages. **Not edited by
+      the 08-24 run on purpose**, because editing files inside someone else's uncommitted rewrite
+      is how that rewrite gets lost.
+
+- [x] ~~🔴 **Push FOUR unpushed branches**~~ 🟢 **CLEARED — verified 2026-08-24.**
+      `origin/main` = **`cd1b456`**, `origin/seo/2026-08-23` = `7d4544d` exists on GitHub, and
+      **every** `seo/` branch from 08-12 to 08-23 reports **0 commits ahead of `origin/main`**.
+      All five days of memory (08-19 → 08-23) are shipped. Flagged 🔴 for five consecutive
+      runs; closing it as loudly as it was opened.
+
+- [ ] 🔴 ~~**Push FOUR unpushed branches — superseded, see above.**~~ Original text kept
+      for the record:
+      🔴 **Push FOUR unpushed branches — the only thing genuinely at risk right now.**
+      `seo/2026-08-19` (`9591970`), `seo/2026-08-20` (`8102301`), `seo/2026-08-21` (`6faeb5c`)
+      and `seo/2026-08-22` exist **only in the local checkout.** GitHub `main` is still
+      **`716d524`** (the 08-18 work).
+      **Nothing site-facing is at risk** — all four touch `seo/` only, and production is current
+      (`favicon.ico` 200, 15/15 URLs 200). **What is at risk is four days of memory**, including
+      two of the three most informative findings this project has produced: natural discovery
+      firing (08-20) and the first non-brand query (08-22). One command:
+      ```
+      cd ~/Developer/weft && git push origin seo/2026-08-22:main
+      ```
+      **Reported for a third consecutive run.**
 
 - [x] ~~🔴 **Remove the stale git locks.**~~ 🟢 **CLEARED BY THE OWNER — verified gone
       2026-08-19.** Neither `.git/index.lock` (ours, dated Aug 12, reported for **seven**
@@ -187,12 +318,16 @@ Ordered by value. Move items to `LOG.md` when done.
 - [x] ~~🟡 **Crawl rate is falling.**~~ **Recovered 2026-08-17.** 495 (08-14) → 454 (08-15) →
       **486 (08-17)**, +7%, reversing the decline. **Discovery 2% → 3%.** Hosts "No problems",
       251 ms. The prediction that it would recover post-deploy held.
-- [ ] ⏳ **The internal-link fix is NOT yet testable — recheck 2026-08-25.** The 08-14 prediction
-      was that the 301 share would fall well below 20% once the `index.html` links deployed. On
-      08-17 the mix is **unchanged at 200=55% / 404=20% / 301=20%**. **This is not evidence of
-      failure:** Crawl Stats is a trailing **90-day** window and the deploy is one day old — a
-      single clean day cannot move a 90-day average. Written down explicitly so a future run does
-      not call the fix failed on this data.
+- [ ] ⏳ **Internal-link fix: 08-25 recheck done, STILL NOT RESOLVABLE — next read 2026-09-15.**
+      Read 2026-08-25: 200/404/301 = **56 / 21 / 19** (was 55/20/20 on 08-17). The 301 share moved
+      one point. Crawl Stats is a trailing **90-day** window and the deploy is 9 days old, so the
+      predicted share today is 20% x (81/90) = **~18% if the fix works** and **20% if it does
+      nothing** — observed 19% sits between and resolves neither. **Stop re-checking weekly.** At
+      30 days post-deploy (**2026-09-15**) the predictions separate cleanly: **~13% if working,
+      ~20% if not.** The window does not fully clear until ~2026-11-14.
+      Same read: crawl requests **486 -> 551 (+13%)**, Discovery holding at **3%**, avg response
+      **242 ms** (best recorded), hosts "No problems". `www.getweft.xyz` appears as a separate host
+      with 4 requests — that is the source of the "DNS error <1%" line.
 
 - [ ] 🟡 **`www.getweft.xyz` has no DNS record.** Found 2026-08-16: `dig +short www.getweft.xyz`
       returns nothing and `curl` reports "Could not resolve host". Not a sandbox artifact — plain
@@ -384,6 +519,23 @@ Ordered by value. Move items to `LOG.md` when done.
 
 ## Maintenance
 
+- [ ] **Folk facts verified 2026-08-24, out of turn** (was not due until ~09-11) because
+      `/vs/folk` is now the #2 page by impressions and catches two of the four category queries.
+      `folk.app/pricing`: Standard **$24/member/mo billed yearly, shown as $288 billed yearly**, or
+      $30/mo monthly. **The live `/vs/folk` claim "$288/year per member (Standard)" is correct —
+      no change needed.** Facts confirmed but *not* currently used anywhere, available if the page
+      is ever expanded: Premium $48/mo yearly ($576 billed yearly), Enterprise from $80/mo yearly
+      ($960 billed yearly), trial is **14 days with no credit card required**.
+
+- [ ] **Ambiguity, logged not asserted:** `folk.app/pricing` shows **no Free plan card**, yet the
+      page title ("Free, Standard & Premium Plans") and a FAQ answer ("downgrade to the free plan")
+      both reference one. Do not state either way on `/vs/folk` without a better source. The
+      comparison table currently has no Folk free-tier row at all, which is the safe position.
+
+- [ ] **Next competitor checks due ~2026-09-11:** Mesh (me.sh) and Dex (getdex.com), both last
+      verified 08-12. Notion cleared 08-23. Folk cleared 08-24.
+
+
 - [x] ~~Re-verify `/vs/notion` claims against notion.so/pricing.~~ **Done 2026-08-12** —
       Free $0, Plus $10/member/mo, Business $20. Page claims are correct; no edit needed.
 - [x] ~~Re-verify App Store rating count directly.~~ **Done 2026-08-12** — iTunes Lookup API
@@ -437,6 +589,23 @@ Ordered by value. Move items to `LOG.md` when done.
       alternates for every URL.
 
 ## Process — read this before running again
+
+- **Never probe writability by creating files under the mount, and never run git commands that
+  write to `.git`.** Added 2026-08-24 after a probe stranded three files that the sandbox then
+  could not delete. The mount is create-and-modify only. Write the memory files, report, and let
+  the owner commit. Checking `find .git -name '*.lock'` is read-only and still fine.
+
+- **Read the `Last update` caption on the Page indexing report before comparing its numbers**
+  (08-19 rule, still earning its keep — the report was frozen at 8/17 for four days and unfroze to
+  8/21 on 08-24).
+
+- **Inspect URLs one per round trip and verify the header**, per 08-17. The URL Inspection box is
+  the sidebar item plus the top search field; the `.../inspect?...&id=<url>` deep link 404s.
+
+- **GSC deep links that work:** append `&metrics=CLICKS,IMPRESSIONS,POSITION` for per-row position,
+  `&breakdown=page` / `&breakdown=date` for the PAGES and DAYS tabs, and `&query=!<exact phrase>`
+  to filter one query to its matching pages. Clicking those tabs is unreliable; the URLs are not.
+
 
 - [x] ~~**Never write scratch files to bare `/tmp`.**~~ **Learned the hard way 2026-08-23.**
       `/tmp/entry.md` still existed from the **08-22** run, owned by a different uid, so
@@ -514,19 +683,66 @@ produces measurement. A twice-weekly cadence would lose little until a link land
 
 ## Open instrument watch
 
-- [ ] **Page indexing `Last update` has been frozen at `8/17/26` for four consecutive days**
-      (08-20, 08-21, 08-22, 08-23) while `Indexed 12 / Not indexed 5` stays put. Per the 08-19
-      rule this is a **stale** reading, not a flat one, and must not be read as a plateau.
-      **If it has still not moved on 2026-08-25, treat the freeze itself as the anomaly** and
-      check whether the report is genuinely stuck rather than the site.
-- [ ] **`/support` remains the natural-discovery control — do not request indexing on it.**
-      Day 7 (2026-08-23): still "URL is unknown to Google", no referring sitemap, **referring
-      page none detected**. Natural discovery fired exactly once (`/feature-requests`, 08-20)
-      and has not fired since.
-- [ ] **Watch for a third non-brand query.** Two now exist and both matched the right page
-      (`dex crm alternative` → `/vs`, `folk crm pricing` → `/vs/folk`). A third — especially any
-      landing above position 40 — would be the first evidence that **rank**, not just matching,
-      is moving. The 08-22 hub-targeting worry is **closed**; reopen only on a genuine mismatch.
+- **Content flip condition, REVISED 2026-08-24.** The 08-22 condition ("category queries recurring
+  across several days, or any page reaching page 2-3") had **clause one satisfied** — four category
+  queries, one recurring and improving 74.0 → 61.0 — **and it changed nothing**, because positions
+  54-62 produce zero clicks. Recurrence is therefore proven insufficient as a trigger. New
+  condition, narrower: **publish when any existing page reaches position ~11-30 on a non-brand
+  query, or when the first third-party link lands.**
+
+- **Hub vs specific-page matching: CLOSED with a reason 2026-08-24.** Four datapoints show a
+  coherent rule — cross-product queries (`clay vs dex`, `dex crm alternative`) match `/vs`;
+  single-product queries (`folk crm pricing`, `folk tool`) match that product's page. No
+  cannibalisation. **Reopen only if a single-product query starts matching the hub.**
+
+- **Is the Aug 21 level real?** Aug 21 logged 8 impressions at position 31.1, tying Aug 19's record
+  at a much better position. Post-index days now run 3, 3, 1, 8, 3, 8 — mean 4.3/day against a
+  pre-index ~1/day. Two days at ~8 would make it a level; one is still a spike.
+
+- **~~Which URL is the 13th indexed page?~~ ANSWERED AND CLOSED 2026-08-25: `/about?lang=ja`,
+  last crawled Aug 21, never requested.** Read directly from the indexed-URL list. The premise of
+  the 08-24 note was also wrong: **GSC does expose an indexed-URL list for a domain property** —
+  Page indexing -> "View data about indexed pages" -> `/index/drilldown?...&pages=ALL_URLS` returns
+  an Examples table of every indexed URL with last-crawled dates, paginated. Use it every run; it
+  is now the best instrument on this property. The single "Crawled - currently not indexed" page is
+  `/?lang=ja` (last crawled May 26) — a variant, not a control page, nothing to fix.
+
+- **Rows-sum gap is growing:** PAGES rows summed 124 against a stated total of 119 on 08-24. The
+  gap has gone +1 → +2 → +5 over three runs. Still not worth chasing; worth watching.
+
+
+- [x] ~~**Page indexing `Last update` frozen at `8/17/26`, anomaly trigger 2026-08-25.**~~
+      **DISCHARGED 2026-08-25 — it moved.** `Last update` went 8/17 -> 8/21 on 08-24, so the freeze
+      was never an anomaly. It has frozen again at **8/21** for two days (08-24, 08-25), which is
+      fresh and unremarkable. **New trigger: if still 8/21 on 2026-08-27, then treat it as stuck.**
+      The 08-19 rule still applies meanwhile — read the `Last update` date before comparing the
+      numbers, and call a frozen report **stale**, never **flat**.
+
+- **Natural discovery is a RATE, not a one-off — the "one page, once" finding is RETIRED
+  2026-08-25.** It has fired twice: Aug 17 (`/feature-requests` + its `?lang=ja` variant) and
+  Aug 21 (`/about?lang=ja`). Roughly one new unrequested page every four days, working the
+  `?lang=ja` long tail first. **Prediction to test: a new unrequested URL should appear in the
+  indexed list around Aug 25-26.** Check the drilldown, not the controls — the controls
+  (`/support`, `/feedback`, `/privacy`, `/terms`) remain unknown to Google entirely and are a much
+  slower instrument.
+
+- **Rows-sum gap is still growing: +1 -> +2 -> +5 -> +6.** PAGES rows summed 122 against a stated
+  total of 116 on 08-25. Almost certainly GSC's own aggregation/anonymisation rather than an error
+  in the decomposition, which has reconstructed the headline exactly seven runs running. Name it
+  each run; do not chase it unless it starts distorting a conclusion.
+
+- **Homepage position is oscillating, not drifting.** Five runs: 12.7, 12.8, 12.8, 12.3, 12.8. The
+  08-21 "honest residual" and the 08-22 "resolved as noise" both hold. Stop reopening it.
+
+- **Junk `X vs Y` matches.** `fullcontact resolve vs bdex identity graph` (2026-08-25, 1 impr) is a
+  B2B identity-graph query caught by the `/vs` pattern. **Not filtered to PAGES, so the hub match
+  is assumed, not verified.** Harmless at n=1. If irrelevant B2B queries start outnumbering real
+  category queries on `/vs`, the hub's title and description are attracting the wrong intent and
+  should be looked at.
+
+- **Clicks: no new click since 2026-08-10.** Every day from Aug 11 to Aug 22 logged zero. The
+  headline click count has only ever fallen because old launch-week days age out of the 90-day
+  window (5 -> 4 -> 3 -> 1). **Report the zero-streak, not the headline delta.**
 
 ## Competitive watch
 
